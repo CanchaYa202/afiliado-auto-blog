@@ -683,22 +683,25 @@
     {
       "producto": "Lavavajillas Philco PHLJ05 5 cubiertos sobremesa, blanco",
       "precio_28_11_2026": "$379.999",
-      "url": "https://www.mercadolibre.com.ar/p/MLA45721602",
+      "url": "https://meli.la/2ZwXYXX",
       "pagina": "https://www.mercadolibre.com.ar/p/MLA45721602",
-      "estado": "ML_LINK_PENDING",
-      "seller": "Tienda oficial Philco (según comparador Ofertón 28/11/2026; a confirmar en ML)",
-      "stock": "a confirmar",
-      "nota": "ML_LINK_PENDING: generar meli.la en el generador oficial para esta página de producto y reemplazar url acá y en el post. La página de producto bloqueó curl/WebFetch (account-verification / 403) el 29/11/2026. Precio $379.999 tomado de Ofertón (chequeado 28/11/2026 19:33 ART); MejoresCompras lo leyó a $399.999 el 22/11. Falta confirmar buy box, vendedor tienda oficial/MercadoLíder, stock y precio actual."
+      "estado": "OK",
+      "seller": "Tienda oficial Philco",
+      "stock": "+50 disponibles",
+      "nota": "meli.la generado con la barra de Afiliados el 29/11/2026 10:2x ART; curl 301 matt_tool=59878850. Ítem MLA4140123176, nuevo.",
+      "precio_29_11_2026": "$379.999",
+      "precio_antes_ml": "$765.599 (50% OFF)"
     },
     {
       "producto": "Lavavajillas Whirlpool WLV14BY inverter 14 cubiertos, blanco",
       "precio_22_11_2026": "$971.999",
-      "url": "https://www.mercadolibre.com.ar/p/MLA10849863",
+      "url": "https://meli.la/21MYSuz",
       "pagina": "https://www.mercadolibre.com.ar/p/MLA10849863",
-      "estado": "ML_LINK_PENDING",
-      "seller": "ELECTROPREMIUMHOME según Precialo (reputación/tienda oficial a confirmar)",
-      "stock": "a confirmar",
-      "nota": "ML_LINK_PENDING: generar meli.la en el generador oficial para esta página de producto y reemplazar url acá y en el post. La página de producto bloqueó curl/WebFetch el 29/11/2026. Precio $971.999 de MejoresCompras (snapshot 22/11/2026; mínimo nov $743.999). Falta confirmar buy box, vendedor MercadoLíder/tienda oficial, stock y precio actual."
+      "estado": "OK",
+      "seller": "Tienda oficial Electro Premium Home",
+      "stock": "4 unidades (29/11/2026)",
+      "nota": "meli.la generado con la barra de Afiliados el 29/11/2026 10:2x ART; curl 301 matt_tool=59878850. Ítem MLA1104752728, nuevo, sin precio tachado.",
+      "precio_29_11_2026": "$971.999"
     }
   ]
 }

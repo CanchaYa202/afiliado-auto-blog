@@ -97,10 +97,10 @@ Según el manual y la ficha de Whirlpool:
 
 ## Sobre el precio
 
-Mercado Libre no nos dejó leer las páginas de producto de forma automática hoy, así que te pasamos las referencias más recientes que encontramos en comparadores de precios, **para que las verifiques antes de comprar**:
+Estos son los precios de contado que vimos en Mercado Libre el 29/11/2026 a la mañana. **Pueden cambiar en cualquier momento**, así que confirmalos antes de comprar:
 
-- **Philco PHLJ05 blanco:** alrededor de **$379.999** al 28/11/2026, vendido por la tienda oficial de Philco según el comparador Ofertón. Ojo: el precio "antes" tachado que muestra la publicación es mucho más alto que lo que el producto valió en los últimos meses.
-- **Whirlpool WLV14BY:** alrededor de **$971.999** al 22/11/2026 según MejoresCompras, con un mínimo registrado de $743.999 en noviembre.
+- **Philco PHLJ05 blanco:** **$379.999** de contado, vendido por la **tienda oficial de Philco**. Mercado Libre lo marca antes a $765.599 (50% OFF), pero ojo: según los comparadores de precios, en las últimas semanas se vendió alrededor de $380.000-$400.000, así que el precio "antes" tachado está bastante inflado.
+- **Whirlpool WLV14BY:** **$971.999** de contado, vendido por la **tienda oficial Electro Premium Home**. Según MejoresCompras, en noviembre llegó a estar en $743.999.
 
 Mirá siempre que el vendedor sea **tienda oficial o MercadoLíder**, que el producto sea **nuevo** y que tenga **garantía oficial**. Y si ves un descuento enorme, revisalo con nuestra guía de [cómo verificar un descuento en Mercado Libre](/posts/como-verificar-descuento-mercado-libre-black-friday-real).
 
@@ -114,7 +114,7 @@ Mirá siempre que el vendedor sea **tienda oficial o MercadoLíder**, que el pro
 
 ## Productos recomendados
 
-- [Lavavajillas Philco PHLJ05 5 cubiertos sobremesa, blanco](https://www.mercadolibre.com.ar/p/MLA45721602) — Precio de referencia (28/11/2026, comparador Ofertón): $379.999 · tienda oficial Philco (a confirmar) · verificá precio y stock en Mercado Libre
-- [Lavavajillas Whirlpool WLV14BY inverter 14 cubiertos, blanco](https://www.mercadolibre.com.ar/p/MLA10849863) — Precio de referencia (22/11/2026, comparador MejoresCompras): $971.999 · verificá precio, vendedor y stock en Mercado Libre
+- [Lavavajillas Philco PHLJ05 5 cubiertos sobremesa, blanco](https://meli.la/2ZwXYXX) — $379.999 de contado (29/11/2026) · Vende: Tienda oficial Philco · Precio al momento de publicar
+- [Lavavajillas Whirlpool WLV14BY inverter 14 cubiertos, blanco](https://meli.la/21MYSuz) — $971.999 de contado (29/11/2026) · Vende: Tienda oficial Electro Premium Home · Precio al momento de publicar
 
 *Este sitio puede recibir una comisión por compras realizadas a través de algunos enlaces, sin costo extra para vos.*
