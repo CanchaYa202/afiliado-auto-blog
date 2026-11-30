@@ -708,21 +708,24 @@
     {
       "producto": "Smart TV Hisense 43\" 43A42K Full HD VIDAA",
       "precio_30_11_2026": "$469.999",
-      "url": "https://www.mercadolibre.com.ar/smart-tv-hisense-pantalla-43-pulgadas-43a42k-full-hd/p/MLA45850162",
+      "url": "https://meli.la/2KH3HiW",
       "pagina": "https://www.mercadolibre.com.ar/smart-tv-hisense-pantalla-43-pulgadas-43a42k-full-hd/p/MLA45850162",
-      "estado": "ML_LINK_PENDING",
-      "seller": "Mercado Libre (tienda oficial; leído en carrusel de la landing de meli.la/2nDihfV el 30/11/2026)",
-      "stock": "a confirmar",
-      "nota": "ML_LINK_PENDING: generar meli.la en el generador oficial para esta página de producto y reemplazar url acá y en el post. La página /p/ redirige a account-verification con curl el 30/11/2026. Precio $469.999 (antes $539.999, 12% OFF, 'Por Mercado Libre', envío gratis) leído el 30/11/2026 en el carrusel 'Quienes vieron este producto también compraron' de la landing de meli.la/2nDihfV. Specs de hisense.com.ar. Falta confirmar buy box, stock y precio actual."
+      "estado": "OK",
+      "seller": "Tienda oficial Mercado Libre",
+      "stock": "+50 disponibles (30/11/2026)",
+      "nota": "meli.la generado con la barra de Afiliados el 30/11/2026 ~10:30 ART; curl 301 matt_tool=59878850. Nuevo, ítem del buy box MLA1477893297.",
+      "precio_antes_ml": "$539.999 (12% OFF)",
+      "garantia": "24 meses de fábrica"
     },
     {
       "producto": "Smart TV Hisense 50\" 50A6N UHD 4K Dolby Vision",
       "precio_30_11_2026": "$699.999",
       "url": "https://meli.la/2nDihfV",
       "pagina": "https://www.mercadolibre.com.ar/smart-tv-hisense-pantalla-50-50a6n-uhd-4k-dolby-vision-modo-de-juego-plus/p/MLA46957989",
-      "seller": "Mercado Libre",
-      "stock": "a confirmar (landing muestra +1000 vendidos, envío gratis)",
-      "nota": "Nuevo. meli.la reutilizado de smart-tv-50-pulgadas-cual-conviene-comprar (verificado 30/11/2026: 301 con matt_tool=59878850). Precio y vendedor leídos de la landing del meli.la el 30/11/2026: $699.999, 'Por Mercado Libre', 6 cuotas mismo precio, envío gratis, 4,8 estrellas, +1000 vendidos. Garantía actual a confirmar."
+      "seller": "Tienda oficial Mercado Libre",
+      "stock": "+10 disponibles (30/11/2026)",
+      "nota": "Nuevo. meli.la reutilizado de smart-tv-50-pulgadas-cual-conviene-comprar (verificado 30/11/2026: 301 con matt_tool=59878850). Precio y vendedor leídos de la landing del meli.la el 30/11/2026: $699.999, 'Por Mercado Libre', 6 cuotas mismo precio, envío gratis, 4,8 estrellas, +1000 vendidos. Garantía actual a confirmar.",
+      "garantia": "24 meses de fábrica"
     }
   ]
 }

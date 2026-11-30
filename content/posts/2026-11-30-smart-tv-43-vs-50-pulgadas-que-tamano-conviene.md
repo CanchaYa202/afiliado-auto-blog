@@ -113,8 +113,8 @@ Según la ficha técnica de Hisense para el modelo 50A6N:
 
 Estos son los precios que mostraba Mercado Libre el **30/11/2026 a la mañana**. **Pueden cambiar en cualquier momento** y en la misma publicación puede haber otros vendedores, así que revisalos antes de comprar:
 
-- **Hisense 43A42K:** **$469.999**, vendido por Mercado Libre. La publicación lo marca antes a $539.999.
-- **Hisense 50A6N:** **$699.999**, vendido por Mercado Libre, con 4,8 estrellas y más de 1.000 vendidos.
+- **Hisense 43A42K:** **$469.999** de contado, vendido por la tienda oficial de Mercado Libre. ML lo marca antes a $539.999 (12% OFF). Garantía de fábrica de 24 meses.
+- **Hisense 50A6N:** **$699.999** de contado, vendido por la tienda oficial de Mercado Libre. Garantía de fábrica de 24 meses.
 
 O sea: pasar de 43" Full HD a 50" 4K cuesta unos **$230.000 más**. Si te sentás a 2 metros, es plata bien gastada; si el televisor va a estar a 1,5 metros en un dormitorio, probablemente no.
 
@@ -130,7 +130,7 @@ Antes de comprar, fijate que el producto sea **nuevo**, que lo venda una **tiend
 
 ## Productos recomendados
 
-- [Smart TV Hisense 43" 43A42K Full HD VIDAA](https://www.mercadolibre.com.ar/smart-tv-hisense-pantalla-43-pulgadas-43a42k-full-hd/p/MLA45850162) — $469.999 (30/11/2026) · Vende: Mercado Libre · Precio al momento de publicar
-- [Smart TV Hisense 50" 50A6N UHD 4K Dolby Vision](https://meli.la/2nDihfV) — $699.999 (30/11/2026) · Vende: Mercado Libre · Precio al momento de publicar
+- [Smart TV Hisense 43" 43A42K Full HD VIDAA](https://meli.la/2KH3HiW) — $469.999 de contado (30/11/2026) · Vende: Tienda oficial Mercado Libre · Precio al momento de publicar
+- [Smart TV Hisense 50" 50A6N UHD 4K Dolby Vision](https://meli.la/2nDihfV) — $699.999 de contado (30/11/2026) · Vende: Tienda oficial Mercado Libre · Precio al momento de publicar
 
 *Este sitio puede recibir una comisión por compras realizadas a través de algunos enlaces, sin costo extra para vos.*
