@@ -35,13 +35,13 @@ Las dos necesitan un **piso parejo y sin piedras, raíces ni astillas**. Si la b
 
 En general, la estructural es la que más temporadas aguanta: la lona es más gruesa y el armazón no depende del aire. Además, los fabricantes como Pelopincho venden **repuestos** (trabas, esquineros, tapones) por separado, algo que alarga la vida útil.
 
-La inflable es más vulnerable: un pinchazo en el aro o un perro con ganas de jugar puede dejarla fuera de servicio en plena temporada. La mayoría trae **parche de reparación**, y conviene tenerlo a mano.
+La inflable es más vulnerable: un pinchazo en el aro o un perro con ganas de jugar puede dejarla fuera de servicio en plena temporada. La mayoría trae **parche de reparación**, y conviene tenerlo a mano: la Intex 57495, por ejemplo, incluye un kit de parches.
 
 ### 4. Mantenimiento del agua
 
 Una pileta de cientos o miles de litros no se vacía y se vuelve a llenar todos los días: el agua se mantiene con **cloro y, si podés, con un filtro**. Acá la estructural tiene ventaja: la Pelopincho 1055 incluye **acoples para filtro estándar**, según el fabricante. En las inflables depende del modelo: algunas vienen preparadas para conectar filtro y otras no, así que revisalo en la ficha antes de comprar.
 
-También fijate en la **válvula de desagüe**: con miles de litros, vaciar a baldazos es imposible. Las estructurales la traen (por algo el tapón es uno de los repuestos de Pelopincho) y en las inflables familiares es cada vez más común, pero confirmalo en la publicación.
+También fijate en la **válvula de desagüe**: con miles de litros, vaciar a baldazos es imposible. Las estructurales la traen (por algo el tapón es uno de los repuestos de Pelopincho) y en las inflables familiares es cada vez más común: la Intex 57495 incluye una, con conexión a manguera de jardín.
 
 ### 5. Seguridad con chicos
 
@@ -79,7 +79,7 @@ Una cosa más: lo que hace cara una pileta no es solo el precio de la caja. Sum�
 
 ## Productos recomendados
 
-- [Pileta estructural Pelopincho 1055 rectangular 4.500 L, 3 x 2 m, con válvula](https://www.mercadolibre.com.ar/pileta-estructural-pelopincho-1055-rectangular-4500l-lona-azul-2x3m-con-valvula/p/MLA8961672) — Precio de referencia al 01/12/2026: $230.000 (confirmalo en la publicación)
-- [Pileta inflable cuadrada Intex 57495 de 2,29 x 2,29 m x 56 cm, 1.250 L](https://www.mercadolibre.com.ar/pileta-inflable-cuadrada-intex-57495-de-229m-x-229m-x-56cm-1250l-amarilla-y-azul-caja/p/MLA15555389) — Precio a confirmar en la publicación
+- [Pileta estructural Pelopincho 1055 rectangular 4.500 L, 3 x 2 m, con válvula](https://meli.la/19WPro5) — $309.000 de contado (01/12/2026) · Vende: BELGRANOHOGARYMUEBLES (MercadoLíder) · Precio al momento de publicar
+- [Pileta inflable cuadrada Intex 57495 de 2,29 x 2,29 m x 56 cm, 1.250 L](https://meli.la/2N9hbb7) — $148.750 de contado (01/12/2026). ML la marca antes a $175.000 (15% OFF) · Vende: Tienda oficial My Toys · Incluye válvula de desagüe (conexión a manguera de jardín) y kit de parches · Precio al momento de publicar
 
 *Este sitio puede recibir una comisión por compras realizadas a través de algunos enlaces, sin costo extra para vos.*
