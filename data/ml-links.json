@@ -727,5 +727,27 @@
       "nota": "Nuevo. meli.la reutilizado de smart-tv-50-pulgadas-cual-conviene-comprar (verificado 30/11/2026: 301 con matt_tool=59878850). Precio y vendedor leídos de la landing del meli.la el 30/11/2026: $699.999, 'Por Mercado Libre', 6 cuotas mismo precio, envío gratis, 4,8 estrellas, +1000 vendidos. Garantía actual a confirmar.",
       "garantia": "24 meses de fábrica"
     }
+  ],
+  "pileta-estructural-vs-inflable-cual-conviene": [
+    {
+      "producto": "Pileta estructural Pelopincho 1055 rectangular 4.500 L, 3 x 2 m, con válvula",
+      "precio_01_12_2026": "$230.000 (referencia ProductosVirales, a confirmar)",
+      "url": "https://www.mercadolibre.com.ar/pileta-estructural-pelopincho-1055-rectangular-4500l-lona-azul-2x3m-con-valvula/p/MLA8961672",
+      "pagina": "https://www.mercadolibre.com.ar/pileta-estructural-pelopincho-1055-rectangular-4500l-lona-azul-2x3m-con-valvula/p/MLA8961672",
+      "estado": "ML_LINK_PENDING",
+      "seller": "a confirmar (buy box no leída)",
+      "stock": "a confirmar",
+      "nota": "ML_LINK_PENDING: generar meli.la en el generador oficial para esta página de producto y reemplazar url acá y en el post. La página /p/ redirige a account-verification con curl y WebFetch el 01/12/2026. URL de producto tomada del enlace de productosvirales.com.ar; precio de referencia $230.000 leído ahí el 01/12/2026. En el listado de ML (vía WebSearch) figura como MÁS VENDIDO, 4,8 (~2.090 calificaciones), envío gratis. Specs de pelopincho.com (3x2x0,75 m, 4.500 L, espacio 3,60x2,60 m, acoples filtro). Falta confirmar buy box (tienda oficial/MercadoLíder), stock, precio actual y actualizar el precio en el post."
+    },
+    {
+      "producto": "Pileta inflable cuadrada Intex 57495 de 2,29 x 2,29 m x 56 cm, 1.250 L",
+      "precio_01_12_2026": "sin dato",
+      "url": "https://www.mercadolibre.com.ar/pileta-inflable-cuadrada-intex-57495-de-229m-x-229m-x-56cm-1250l-amarilla-y-azul-caja/p/MLA15555389",
+      "pagina": "https://www.mercadolibre.com.ar/pileta-inflable-cuadrada-intex-57495-de-229m-x-229m-x-56cm-1250l-amarilla-y-azul-caja/p/MLA15555389",
+      "estado": "ML_LINK_PENDING",
+      "seller": "a confirmar",
+      "stock": "a confirmar",
+      "nota": "ML_LINK_PENDING: generar meli.la en el generador oficial para esta página de producto y reemplazar url acá y en el post. Página de producto hallada por WebSearch el 01/12/2026; WebFetch/curl muestran login/account-verification. Specs (2,29x2,29x0,56 m, 1.250 L) tomadas del título de la publicación. Falta confirmar precio, vendedor (tienda oficial/MercadoLíder), stock, si trae válvula de desagüe/parche, y cargar el precio en el post. Se eligió Intex 57495 porque no se encontró la URL /p/ de la Bestway Fast Set 57448 sin navegador; si al generar el link se prefiere la Fast Set, reemplazar producto."
+    }
   ]
 }
