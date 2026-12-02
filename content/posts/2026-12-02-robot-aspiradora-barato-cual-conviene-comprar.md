@@ -1,12 +1,12 @@
 ---
 title: "Robot aspiradora barato: cuál conviene comprar y qué esperar de cada precio"
-description: "¿Vale la pena un robot aspiradora barato? Navegación, succión, batería y mantenimiento explicados, con una Fika Nexos y una Gadnic AC800 LiDAR para comparar."
+description: "¿Vale la pena un robot aspiradora barato? Navegación, succión, batería y mantenimiento explicados, con una Fika Nexos y una Gadnic 5000 Pa LIDAR 360 para comparar."
 date: 2026-12-02
 tags: ["hogar", "limpieza", "robot aspiradora", "guía de compra"]
 products: ["robot aspiradora giroscópica", "robot aspiradora LiDAR con base autovaciante"]
 ---
 
-Un robot aspiradora ya no es un lujo: hay modelos que cuestan menos que una aspiradora de trineo de marca. La pregunta es otra: **¿un robot barato sirve de verdad o te vas a pasar el día rescatándolo de abajo del sillón?** La respuesta depende de tu casa más que de la marca. En esta guía te explicamos qué cambia entre un robot de entrada y uno de gama media, en qué fijarte en la publicación y te mostramos dos modelos concretos para comparar: la **Fika Nexos** (giroscópica, de las más económicas) y la **Gadnic AC800** (con mapeo láser LiDAR y base que se vacía sola).
+Un robot aspiradora ya no es un lujo: hay modelos que cuestan menos que una aspiradora de trineo de marca. La pregunta es otra: **¿un robot barato sirve de verdad o te vas a pasar el día rescatándolo de abajo del sillón?** La respuesta depende de tu casa más que de la marca. En esta guía te explicamos qué cambia entre un robot de entrada y uno de gama media, en qué fijarte en la publicación y te mostramos dos modelos concretos para comparar: la **Fika Nexos** (giroscópica, de entrada) y la **Gadnic 5000 Pa LIDAR 360** (con mapeo láser LiDAR y base que se vacía sola).
 
 ## Primero, bajá las expectativas al lugar correcto
 
@@ -48,35 +48,35 @@ Casi todos se manejan con una app por WiFi para programar horarios. Muchos solo 
 
 ### Fika Nexos: la entrada con recorrido ordenado
 
-La **Fika Nexos** es un robot aspirador y trapeador con **navegación giroscópica**, app por WiFi, filtro HEPA, retorno automático a la base y un perfil de 7,4 cm de alto según la publicación. Es de las más vendidas de su rango en Mercado Libre y está pensada para el mantenimiento diario, con buen desempeño juntando pelo de mascota.
+La **Fika Nexos** es un robot aspirador y trapeador con **navegación giroscópica**, app por WiFi, filtro HEPA, retorno automático a la base y un perfil de 7,4 cm de alto según la publicación. Declara una succión de **4 kPa** en **3 niveles** y una autonomía de **hasta 80 minutos** (batería de litio de 2.600 mAh). Está pensada para el mantenimiento diario.
 
 Lo que tenés que saber: al ser giroscópica **no guarda un mapa**, y el depósito de polvo es chico, así que con mascotas lo vas a vaciar seguido. Es una gran opción para monoambientes y departamentos de uno o dos ambientes.
 
-### Gadnic AC800: mapeo láser y base que se vacía sola
+### Gadnic 5000 Pa LIDAR 360: mapeo láser y base que se vacía sola
 
-La **Gadnic AC800** suma lo que más se extraña en los robots de entrada: **mapeo láser LiDAR 360**, **base autolimpiante con bolsa de 3,2 litros**, succión declarada de 5.000 Pa, batería de 3.200 mAh y hasta 140 minutos de autonomía según el fabricante. Se maneja con la app Tuya.
+La **Gadnic 5000 Pa LIDAR 360** suma lo que más se extraña en los robots de entrada: **mapeo láser LiDAR 360**, **base autolimpiante con bolsa de 3,2 litros**, succión declarada de 5.000 Pa, batería de 3.200 mAh y hasta 140 minutos de autonomía según el fabricante. Se maneja con la app Tuya.
 
 Lo que tenés que saber: se conecta solo a WiFi de 2,4 GHz y la configuración inicial de la app puede costar un poco. La bolsa de la base es un consumible. Cuesta bastante más que un robot de entrada, pero es Gadnic, una marca con presencia local, y te da un robot que entiende tu casa.
 
 ## Tabla comparativa
 
-| | Fika Nexos | Gadnic AC800 |
+| | Fika Nexos | Gadnic 5000 Pa LIDAR 360 |
 |---|---|---|
 | Navegación | Giroscópica (sin mapa guardado) | Láser LiDAR 360 (con mapa) |
 | Vaciado | Manual | Base autovaciante, bolsa de 3,2 L |
-| Succión declarada | Revisá la ficha | 5.000 Pa |
-| Autonomía declarada | Revisá la ficha | Hasta 140 min (3.200 mAh) |
+| Succión declarada | 4 kPa (3 niveles) | 5.000 Pa |
+| Autonomía declarada | Hasta 80 min (2.600 mAh) | Hasta 140 min (3.200 mAh) |
 | Trapeado | Sí (mantenimiento) | Sí (mantenimiento) |
 | App | WiFi | Tuya, WiFi 2,4 GHz |
 | Ideal para | Monoambiente o depto de 1-2 ambientes | Casa o depto con varios ambientes, mascotas |
 
-*Datos tomados de los títulos y fichas de cada publicación de Mercado Libre y de la descripción del fabricante. Confirmalos en la publicación antes de comprar.*
+*Datos tomados de las publicaciones de Mercado Libre el 02/12/2026. Los precios y las especificaciones pueden cambiar, así que revisalos antes de comprar.*
 
 ## Cuál te conviene
 
 > **Si vivís en un monoambiente o un departamento chico, con piso liso, y querés probar un robot sin gastar mucho, la Fika Nexos.** Recorre en zigzag (bastante mejor que los que van al azar), entra debajo de los muebles y hace bien el mantenimiento diario.
 
-> **Si tu casa tiene varios ambientes, mascotas o simplemente no querés estar vaciando el depósito, estirate a un robot con LiDAR y base autovaciante como la Gadnic AC800.** Limpia por habitaciones, esquiva obstáculos en lugar de chocarlos y pasás semanas sin tocar el polvo.
+> **Si tu casa tiene varios ambientes, mascotas o simplemente no querés estar vaciando el depósito, estirate a un robot con LiDAR y base autovaciante como la Gadnic 5000 Pa LIDAR 360.** Limpia por habitaciones, esquiva obstáculos en lugar de chocarlos y pasás semanas sin tocar el polvo.
 
 Sea cual sea, el truco para que un robot rinda es el mismo: **levantá cables, medias y juguetes del piso antes de que arranque**, y limpiá los cepillos y el filtro cada tanto. Un robot barato en una casa ordenada rinde más que uno caro en una casa llena de obstáculos.
 
@@ -90,7 +90,9 @@ Sea cual sea, el truco para que un robot rinda es el mismo: **levantá cables, m
 
 ## Productos recomendados
 
-- [Aspiradora robot trapeadora Fika Nexos giroscópica, app WiFi, negra](https://www.mercadolibre.com.ar/aspiradora-robot-trapeadora-fika-nexos-giroscopica-pelos-mascotas-app-wifi-color-negro/p/MLA63784269) — Precio de referencia al 02/12/2026: $129.499 (confirmalo en la publicación)
-- [Aspiradora robot Gadnic AC800 5000 Pa LiDAR 360 con base autolimpiante, bolsa de 3,2 L](https://www.mercadolibre.com.ar/aspiradora-robot-gadnic-5000-pa-lidar-360-base-autolimpiante-bolsa-32-litros-140-min-autonomia-3200-mah-app-tuya/p/MLA62126950) — Precio de referencia al 02/12/2026: $359.999 (confirmalo en la publicación)
+Estos son los precios de contado que mostraba Mercado Libre el **02/12/2026**. **Pueden cambiar en cualquier momento**, así que revisalos antes de comprar:
+
+- [Aspiradora robot trapeadora Fika Nexos giroscópica, app WiFi, negra](https://meli.la/1Lzh88r) — $129.499 de contado (02/12/2026). ML la marca antes a $299.999 (56% OFF) · Vende: Tienda oficial FIKA · Precio al momento de publicar
+- [Aspiradora robot Gadnic 5000 Pa LIDAR 360 con base autolimpiante, bolsa de 3,2 L](https://meli.la/2jxrBfJ) — $359.999 de contado (02/12/2026). ML la marca antes a $1.038.349 (65% OFF) · Vende: Tienda oficial Gadnic · Precio al momento de publicar
 
 *Este sitio puede recibir una comisión por compras realizadas a través de algunos enlaces, sin costo extra para vos.*

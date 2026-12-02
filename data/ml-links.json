@@ -754,23 +754,27 @@
   "robot-aspiradora-barato-cual-conviene-comprar": [
     {
       "producto": "Aspiradora robot trapeadora Fika Nexos giroscópica, app WiFi, negra",
-      "precio_02_12_2026": "$129.499 (referencia productosvirales.com.ar, a confirmar)",
-      "url": "https://www.mercadolibre.com.ar/aspiradora-robot-trapeadora-fika-nexos-giroscopica-pelos-mascotas-app-wifi-color-negro/p/MLA63784269",
+      "precio_02_12_2026": "$129.499",
+      "url": "https://meli.la/1Lzh88r",
       "pagina": "https://www.mercadolibre.com.ar/aspiradora-robot-trapeadora-fika-nexos-giroscopica-pelos-mascotas-app-wifi-color-negro/p/MLA63784269",
-      "estado": "ML_LINK_PENDING",
-      "seller": "a confirmar (buy box no leída)",
-      "stock": "a confirmar",
-      "nota": "ML_LINK_PENDING: generar meli.la en el generador oficial para esta página de producto y reemplazar url acá y en el post. La página /p/ redirige a account-verification con curl el 02/12/2026. URL /p/ tomada del enlace de productosvirales.com.ar; precio de referencia $129.499 leído ahí el 02/12/2026 (4,6 con 3.075 calificaciones). Specs (giroscópica, app WiFi, 2 en 1, 7,4 cm, HEPA) de esa ficha y del título. Falta confirmar vendedor (tienda oficial/MercadoLíder), stock, precio actual, succión y autonomía, y actualizar el precio en el post."
+      "estado": "OK",
+      "seller": "Tienda oficial FIKA",
+      "stock": "disponible (Full)",
+      "precio_antes_ml": "$299.999 (56% OFF)",
+      "succion": "4 kPa, 3 niveles",
+      "autonomia": "Hasta 80 minutos (batería de litio 2600 mAh / 2,6 Ah)",
+      "nota": "meli.la generado con la barra de Afiliados el 02/12/2026; curl 301 matt_tool=59878850. Precio de contado $129.499 verificado en el navegador el 02/12/2026. ML la marca antes a $299.999 (56% OFF), junto al precio de contado (no atado a cuotas). Vende: Tienda oficial FIKA, en stock (Full). La publicación no indica garantía. Succión: presión 4 kPa, 3 niveles (sin figura en Pa). Autonomía: hasta 80 minutos, batería de litio 2600 mAh / 2,6 Ah."
     },
     {
-      "producto": "Aspiradora robot Gadnic AC800 5000 Pa LiDAR 360 con base autolimpiante, bolsa 3,2 L, 140 min, 3200 mAh, app Tuya",
-      "precio_02_12_2026": "$359.999 (referencia productosvirales.com.ar, a confirmar)",
-      "url": "https://www.mercadolibre.com.ar/aspiradora-robot-gadnic-5000-pa-lidar-360-base-autolimpiante-bolsa-32-litros-140-min-autonomia-3200-mah-app-tuya/p/MLA62126950",
+      "producto": "Aspiradora robot Gadnic 5000 Pa LIDAR 360 con base autolimpiante, bolsa 3,2 L, 140 min, 3200 mAh, app Tuya",
+      "precio_02_12_2026": "$359.999",
+      "url": "https://meli.la/2jxrBfJ",
       "pagina": "https://www.mercadolibre.com.ar/aspiradora-robot-gadnic-5000-pa-lidar-360-base-autolimpiante-bolsa-32-litros-140-min-autonomia-3200-mah-app-tuya/p/MLA62126950",
-      "estado": "ML_LINK_PENDING",
-      "seller": "a confirmar (buy box no leída)",
-      "stock": "a confirmar",
-      "nota": "ML_LINK_PENDING: generar meli.la en el generador oficial para esta página de producto y reemplazar url acá y en el post. La página /p/ redirige a account-verification con curl el 02/12/2026. URL /p/ tomada del enlace de productosvirales.com.ar; precio de referencia $359.999 leído ahí el 02/12/2026 (4,8 con 1.256 calificaciones). Specs del título de la publicación (5000 Pa, LiDAR 360, base autolimpiante bolsa 3,2 L, 140 min, 3200 mAh, Tuya); WiFi solo 2,4 GHz según esa ficha. Falta confirmar vendedor (tienda oficial/MercadoLíder, posible tienda oficial Gadnic), stock, precio actual y garantía, y actualizar el precio en el post."
+      "estado": "OK",
+      "seller": "Tienda oficial Gadnic (MercadoLíder Platinum)",
+      "stock": "disponible (Full)",
+      "precio_antes_ml": "$1.038.349 (65% OFF)",
+      "nota": "meli.la generado con la barra de Afiliados el 02/12/2026; curl 301 matt_tool=59878850. Precio de contado $359.999 (Mejor precio, oferta default) verificado en el navegador el 02/12/2026. ML la marca antes a $1.038.349 (65% OFF), junto al precio de contado. No usar la oferta en cuotas a $512.810 de Grupo Micron. Vende: Tienda oficial Gadnic (MercadoLíder Platinum), en stock (Full). La publicación no indica garantía. El título de la publicación no dice AC800; el nombre se unificó con el listing."
     }
   ]
 }
