@@ -776,5 +776,27 @@
       "precio_antes_ml": "$1.038.349 (65% OFF)",
       "nota": "meli.la generado con la barra de Afiliados el 02/12/2026; curl 301 matt_tool=59878850. Precio de contado $359.999 (Mejor precio, oferta default) verificado en el navegador el 02/12/2026. ML la marca antes a $1.038.349 (65% OFF), junto al precio de contado. No usar la oferta en cuotas a $512.810 de Grupo Micron. Vende: Tienda oficial Gadnic (MercadoLíder Platinum), en stock (Full). La publicación no indica garantía. El título de la publicación no dice AC800; el nombre se unificó con el listing."
     }
+  ],
+  "bordeadora-electrica-vs-a-nafta-cual-conviene": [
+    {
+      "producto": "Bordeadora eléctrica Tramontina 1500 W, corte de 28 cm (79634939 / AP1500T), 220 V",
+      "precio_03_12_2026": "a confirmar (referencia productosvirales.com.ar $112.900 al 03/12/2026, no verificado en ML; no publicado en el post)",
+      "url": "https://www.mercadolibre.com.ar/bordeadora-electrica-1500-w-corte-de-28cm-79634939-naranjanegrotramontina220v/p/MLA9096807",
+      "pagina": "https://www.mercadolibre.com.ar/bordeadora-electrica-1500-w-corte-de-28cm-79634939-naranjanegrotramontina220v/p/MLA9096807",
+      "estado": "ML_LINK_PENDING",
+      "seller": "a confirmar (buy box no leída)",
+      "stock": "a confirmar",
+      "nota": "ML_LINK_PENDING: generar meli.la en el generador oficial para esta página de producto y reemplazar url acá y en el post. La página /p/ redirige a account-verification con curl el 03/12/2026. URL /p/ tomada del enlace de productosvirales.com.ar (4,7 con 28.497 calificaciones). Specs (1500 W, 11.000 rpm, corte 28 cm, tanza 1,8 mm automática, 2,62 kg, mango regulable) de la ficha de Tramontina/revendedores. Falta confirmar vendedor (tienda oficial/MercadoLíder), stock, precio actual y si incluye arnés; agregar precio al post al generar el link."
+    },
+    {
+      "producto": "Desmalezadora a nafta Lüsqtoff LD52-7 52 cc 1,7 HP con arnés",
+      "precio_03_12_2026": "a confirmar (no verificado en ML; no publicado en el post)",
+      "url": "https://www.mercadolibre.com.ar/desmalezadora-lusqtoff-ld52-7-52cc-17hp/p/MLA19048476",
+      "pagina": "https://www.mercadolibre.com.ar/desmalezadora-lusqtoff-ld52-7-52cc-17hp/p/MLA19048476",
+      "estado": "ML_LINK_PENDING",
+      "seller": "a confirmar (en búsquedas aparece vendida por Pideweb / JUST SOLUTION; verificar MercadoLíder o tienda oficial)",
+      "stock": "a confirmar",
+      "nota": "ML_LINK_PENDING: generar meli.la en el generador oficial para esta página de producto y reemplazar url acá y en el post. La página /p/ redirige a account-verification con curl el 03/12/2026. URL /p/ tomada del blog de Mercado Libre (mas-vendidos/desmalezadoras-bordeadoras-cesped-combustion). Specs de la ficha oficial lusqtoff.com.ar (2T, 52 cc, 1,7 HP/1,27 kW, tanque 1,2 L, eje cardánico rígido, tanza 2,5 mm, corte cuchilla 255 mm / tanza 430 mm, 8,7 kg, arnés; PVP fabricante $209.199). Falta confirmar vendedor, stock, precio actual y garantía; agregar precio al post al generar el link."
+    }
   ]
 }
