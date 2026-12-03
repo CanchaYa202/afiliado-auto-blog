@@ -53,7 +53,7 @@ Lo que tenés que saber: va con **cable**, así que el alcance depende del alarg
 
 ### Lüsqtoff LD52-7: la naftera para terreno grande y maleza
 
-La **desmalezadora Lüsqtoff LD52-7** es una motoguadaña de **52 cc** y motor de **2 tiempos**. Según la ficha oficial de Lüsqtoff entrega **1,7 HP (1,27 kW)**, tiene **tanque de 1,2 litros**, **transmisión por eje cardánico rígido**, arranque manual a cordel, acepta **tanza de hasta 2,5 mm** y corta hasta **255 mm con cuchilla o 430 mm con tanza**. Pesa **8,7 kg** e **incluye arnés**. El fabricante la define como de **uso semiprofesional**.
+La **desmalezadora Lüsqtoff LD52-7** es una motoguadaña de **52 cc** y motor de **2 tiempos**. Según la ficha oficial de Lüsqtoff entrega **1,7 HP (1,27 kW)**, tiene **tanque de 1,2 litros**, **transmisión por eje cardánico rígido**, arranque manual a cordel, acepta **tanza de hasta 2,5 mm** y corta hasta **255 mm con cuchilla o 430 mm con tanza**. Pesa **8,7 kg** e **incluye arnés y cuchilla**. La publicación indica **12 meses de garantía de fábrica**. El fabricante la define como de **uso semiprofesional**.
 
 Lo que tenés que saber: pesa más de tres veces que la eléctrica, usa **mezcla de nafta y aceite 2T** y hace bastante ruido. A cambio, no depende de ningún enchufe y con la cuchilla entra en yuyales donde una eléctrica no tiene nada que hacer.
 
@@ -92,9 +92,9 @@ Cualquiera que elijas: **anteojos de protección**, calzado cerrado y pantalón 
 
 ## Productos recomendados
 
-Los precios cambian seguido, así que **confirmá el precio, el vendedor y el stock en la publicación** antes de comprar:
+Estos son los precios de contado que mostraba Mercado Libre el **03/12/2026**. **Pueden cambiar en cualquier momento**, así que revisalos antes de comprar:
 
-- [Bordeadora eléctrica Tramontina 1500 W, corte de 28 cm (79634939)](https://www.mercadolibre.com.ar/bordeadora-electrica-1500-w-corte-de-28cm-79634939-naranjanegrotramontina220v/p/MLA9096807) — Precio: confirmalo en la publicación
-- [Desmalezadora a nafta Lüsqtoff LD52-7 52 cc 1,7 HP con arnés](https://www.mercadolibre.com.ar/desmalezadora-lusqtoff-ld52-7-52cc-17hp/p/MLA19048476) — Precio: confirmalo en la publicación
+- [Bordeadora eléctrica Tramontina 1500 W, corte de 28 cm (79634939)](https://meli.la/1i3S22c) — $112.990 de contado (03/12/2026). ML la marca antes a $164.439 (31% OFF) · Vende: HYJ (MercadoLíder) · Precio al momento de publicar
+- [Desmalezadora a nafta Lüsqtoff LD52-7 52 cc 1,7 HP con arnés](https://meli.la/1U7B2Qh) — $202.199 de contado (03/12/2026) · Vende: FIUNAMUNO (MercadoLíder) · Incluye arnés y cuchilla · 12 meses de garantía de fábrica · Precio al momento de publicar
 
 *Este sitio puede recibir una comisión por compras realizadas a través de algunos enlaces, sin costo extra para vos.*

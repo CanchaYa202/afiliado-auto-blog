@@ -780,23 +780,28 @@
   "bordeadora-electrica-vs-a-nafta-cual-conviene": [
     {
       "producto": "Bordeadora eléctrica Tramontina 1500 W, corte de 28 cm (79634939 / AP1500T), 220 V",
-      "precio_03_12_2026": "a confirmar (referencia productosvirales.com.ar $112.900 al 03/12/2026, no verificado en ML; no publicado en el post)",
-      "url": "https://www.mercadolibre.com.ar/bordeadora-electrica-1500-w-corte-de-28cm-79634939-naranjanegrotramontina220v/p/MLA9096807",
+      "precio_03_12_2026": "$112.990",
+      "url": "https://meli.la/1i3S22c",
       "pagina": "https://www.mercadolibre.com.ar/bordeadora-electrica-1500-w-corte-de-28cm-79634939-naranjanegrotramontina220v/p/MLA9096807",
-      "estado": "ML_LINK_PENDING",
-      "seller": "a confirmar (buy box no leída)",
-      "stock": "a confirmar",
-      "nota": "ML_LINK_PENDING: generar meli.la en el generador oficial para esta página de producto y reemplazar url acá y en el post. La página /p/ redirige a account-verification con curl el 03/12/2026. URL /p/ tomada del enlace de productosvirales.com.ar (4,7 con 28.497 calificaciones). Specs (1500 W, 11.000 rpm, corte 28 cm, tanza 1,8 mm automática, 2,62 kg, mango regulable) de la ficha de Tramontina/revendedores. Falta confirmar vendedor (tienda oficial/MercadoLíder), stock, precio actual y si incluye arnés; agregar precio al post al generar el link."
+      "estado": "OK",
+      "seller": "HYJ (MercadoLíder Platinum)",
+      "stock": "disponible (Full)",
+      "precio_antes_ml": "$164.439 (31% OFF)",
+      "arnes": "No incluido (la ficha no lista accesorios ni arnés)",
+      "garantia": "no indicada en la publicación",
+      "nota": "meli.la generado con la barra de Afiliados el 03/12/2026; curl 301 matt_tool=59878850. Precio de contado $112.990 verificado en el navegador el 03/12/2026. ML la marca antes a $164.439 (31% OFF), junto al precio de contado (no atado a cuotas). No usar la otra oferta \"En cuotas\" de MICASASHOP. Vende: HYJ (MercadoLíder Platinum), no tienda oficial; califica por ser MercadoLíder. En stock (Full). No mencionar \"últimas 3 unidades\". La publicación no indica garantía. Características: no incluye accesorios y no mencionan arnés."
     },
     {
       "producto": "Desmalezadora a nafta Lüsqtoff LD52-7 52 cc 1,7 HP con arnés",
-      "precio_03_12_2026": "a confirmar (no verificado en ML; no publicado en el post)",
-      "url": "https://www.mercadolibre.com.ar/desmalezadora-lusqtoff-ld52-7-52cc-17hp/p/MLA19048476",
+      "precio_03_12_2026": "$202.199",
+      "url": "https://meli.la/1U7B2Qh",
       "pagina": "https://www.mercadolibre.com.ar/desmalezadora-lusqtoff-ld52-7-52cc-17hp/p/MLA19048476",
-      "estado": "ML_LINK_PENDING",
-      "seller": "a confirmar (en búsquedas aparece vendida por Pideweb / JUST SOLUTION; verificar MercadoLíder o tienda oficial)",
-      "stock": "a confirmar",
-      "nota": "ML_LINK_PENDING: generar meli.la en el generador oficial para esta página de producto y reemplazar url acá y en el post. La página /p/ redirige a account-verification con curl el 03/12/2026. URL /p/ tomada del blog de Mercado Libre (mas-vendidos/desmalezadoras-bordeadoras-cesped-combustion). Specs de la ficha oficial lusqtoff.com.ar (2T, 52 cc, 1,7 HP/1,27 kW, tanque 1,2 L, eje cardánico rígido, tanza 2,5 mm, corte cuchilla 255 mm / tanza 430 mm, 8,7 kg, arnés; PVP fabricante $209.199). Falta confirmar vendedor, stock, precio actual y garantía; agregar precio al post al generar el link."
+      "estado": "OK",
+      "seller": "FIUNAMUNO (MercadoLíder Platinum)",
+      "stock": "disponible",
+      "garantia": "12 meses de garantía de fábrica",
+      "arnes": "Incluye arnés y cuchilla",
+      "nota": "meli.la generado con la barra de Afiliados el 03/12/2026; curl 301 matt_tool=59878850. Precio de contado $202.199 verificado en el navegador el 03/12/2026. ML no mostró precio anterior ni % OFF en esta oferta de FIUNAMUNO; no inventar descuento y no usar la oferta de FERRETERIA ELSOTANO ($236.399,10 → $208.031,20, 12% OFF). Se reemplazó la referencia no verificada de $209.199. Vende: FIUNAMUNO (MercadoLíder Platinum), no tienda oficial; califica por ser MercadoLíder. En stock. No mencionar \"+50 disponibles\". Pideweb / JUST SOLUTION solo aparecen en publicaciones relacionadas; se mantuvo el vendedor default FIUNAMUNO. Características: Accesorios incluidos: Arnés, Cuchilla. Garantía: 12 meses de garantía de fábrica, mostrada en el buy box."
     }
   ]
 }
