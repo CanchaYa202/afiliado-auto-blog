@@ -803,5 +803,27 @@
       "arnes": "Incluye arnés y cuchilla",
       "nota": "meli.la generado con la barra de Afiliados el 03/12/2026; curl 301 matt_tool=59878850. Precio de contado $202.199 verificado en el navegador el 03/12/2026. ML no mostró precio anterior ni % OFF en esta oferta de FIUNAMUNO; no inventar descuento y no usar la oferta de FERRETERIA ELSOTANO ($236.399,10 → $208.031,20, 12% OFF). Se reemplazó la referencia no verificada de $209.199. Vende: FIUNAMUNO (MercadoLíder Platinum), no tienda oficial; califica por ser MercadoLíder. En stock. No mencionar \"+50 disponibles\". Pideweb / JUST SOLUTION solo aparecen en publicaciones relacionadas; se mantuvo el vendedor default FIUNAMUNO. Características: Accesorios incluidos: Arnés, Cuchilla. Garantía: 12 meses de garantía de fábrica, mostrada en el buy box."
     }
+  ],
+  "mesa-plegable-valija-madera-o-aluminio-cual-conviene": [
+    {
+      "producto": "Mesa plegable Garden Life 180 x 74 cm tipo valija, blanca (T408000)",
+      "precio_04_12_2026": "a confirmar (no verificado en ML; no publicado en el post)",
+      "url": "https://www.mercadolibre.com.ar/mesa-para-jardin-exterior-plegable-camping-portatil-picnic-180-cm-color-blanco-gardenlife/p/MLA25909782",
+      "pagina": "https://www.mercadolibre.com.ar/mesa-para-jardin-exterior-plegable-camping-portatil-picnic-180-cm-color-blanco-gardenlife/p/MLA25909782",
+      "estado": "ML_LINK_PENDING",
+      "seller": "a confirmar",
+      "stock": "a confirmar",
+      "nota": "ML_LINK_PENDING: generar meli.la con la barra de Afiliados y reemplazar url acá y en el post. La página /p/ redirige a account-verification con curl el 04/12/2026. Specs de la ficha (Novogar/ML/Garden Life): 180x74x74,5 cm, polipropileno, 11 kg, carga máx. 150 kg, sin agujero para sombrilla. Falta confirmar vendedor (tienda oficial/MercadoLíder), stock y precio; agregar precio al post al generar el link."
+    },
+    {
+      "producto": "Set mesa plegable de aluminio Kushiro SPALU01 120x60 cm con 4 bancos, plateado",
+      "precio_04_12_2026": "a confirmar (referencia Precialo ~$106.988-$148.153, vendido por PLASTIC ONLINE; no verificado en ML; no publicado en el post)",
+      "url": "",
+      "pagina": "a localizar en ML (título: 'Mesa Plegable Aluminio Camping Con 4 Bancos Valija Playa Color Plateado', marca Kushiro, modelo SPALU01)",
+      "estado": "ML_LINK_PENDING",
+      "seller": "a confirmar (Precialo: PLASTIC ONLINE)",
+      "stock": "a confirmar",
+      "nota": "ML_LINK_PENDING: no se encontró la URL /p/ sin navegador (ML bloquea curl). Ubicar la publicación nueva de vendedor MercadoLíder/tienda oficial, generar meli.la y agregar la línea en ## Productos recomendados del post (hoy el post solo lista la Garden Life; la Kushiro aparece en el cuerpo). Specs (Precialo/ficha y tiendas): aluminio, mesa 120x60 cm, altura 70/61/54 cm, mesa 40 kg, bancos 100 kg, peso 6,1 kg, sin agujero para sombrilla."
+    }
   ]
 }
