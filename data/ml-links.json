@@ -806,24 +806,25 @@
   ],
   "mesa-plegable-valija-madera-o-aluminio-cual-conviene": [
     {
-      "producto": "Mesa plegable Garden Life 180 x 74 cm tipo valija, blanca (T408000)",
-      "precio_04_12_2026": "a confirmar (no verificado en ML; no publicado en el post)",
-      "url": "https://www.mercadolibre.com.ar/mesa-para-jardin-exterior-plegable-camping-portatil-picnic-180-cm-color-blanco-gardenlife/p/MLA25909782",
-      "pagina": "https://www.mercadolibre.com.ar/mesa-para-jardin-exterior-plegable-camping-portatil-picnic-180-cm-color-blanco-gardenlife/p/MLA25909782",
-      "estado": "ML_LINK_PENDING",
-      "seller": "a confirmar",
-      "stock": "a confirmar",
-      "nota": "ML_LINK_PENDING: generar meli.la con la barra de Afiliados y reemplazar url acá y en el post. La página /p/ redirige a account-verification con curl el 04/12/2026. Specs de la ficha (Novogar/ML/Garden Life): 180x74x74,5 cm, polipropileno, 11 kg, carga máx. 150 kg, sin agujero para sombrilla. Falta confirmar vendedor (tienda oficial/MercadoLíder), stock y precio; agregar precio al post al generar el link."
+      "producto": "Mesa plegable Garden Life 180 x 74 cm, blanca",
+      "precio_04_12_2026": "$104.699",
+      "url": "https://meli.la/1rjVgGu",
+      "pagina": "https://www.mercadolibre.com.ar/mesa-plegable-picnic-para-jardin-exterior-180x74-cm-calidad-superior-material-100-virgen-camping-portatil-picnic-unica-blanca-en-el-mercado/p/MLA25599750",
+      "estado": "OK",
+      "seller": "Tienda oficial NOVOGAR",
+      "stock": "disponible",
+      "precio_antes_ml": "$149.999 (30% OFF)",
+      "nota": "meli.la generado con la barra de Afiliados el 04/12/2026; curl 301 matt_tool=59878850. Precio de contado $104.699 (Mejor precio) verificado en el navegador el 04/12/2026. ML la marca antes a $149.999 (30% OFF), junto al precio de contado (no atado a cuotas). No usar las cifras \"En cuotas\" ($159.999 → $116.299, 27% OFF). Vende: Tienda oficial NOVOGAR, en stock. Marca en la publicación: Garden Life. El título y la identidad del producto son 180x74 cm; no publicar el largo erróneo de la tabla de características (\"1,8 cm de largo\"). El título no dice \"tipo valija\" y la publicación no indica estilo valija; no atribuir eso a la ficha. No mencionar \"+100 mil ventas\" ni \"+50 disponibles\". La URL /p/ anterior (MLA25909782) redirigió a /p/MLA25599750. Se eliminó el modelo T408000 (no aparece en esta publicación)."
     },
     {
-      "producto": "Set mesa plegable de aluminio Kushiro SPALU01 120x60 cm con 4 bancos, plateado",
-      "precio_04_12_2026": "a confirmar (referencia Precialo ~$106.988-$148.153, vendido por PLASTIC ONLINE; no verificado en ML; no publicado en el post)",
-      "url": "",
-      "pagina": "a localizar en ML (título: 'Mesa Plegable Aluminio Camping Con 4 Bancos Valija Playa Color Plateado', marca Kushiro, modelo SPALU01)",
-      "estado": "ML_LINK_PENDING",
-      "seller": "a confirmar (Precialo: PLASTIC ONLINE)",
-      "stock": "a confirmar",
-      "nota": "ML_LINK_PENDING: no se encontró la URL /p/ sin navegador (ML bloquea curl). Ubicar la publicación nueva de vendedor MercadoLíder/tienda oficial, generar meli.la y agregar la línea en ## Productos recomendados del post (hoy el post solo lista la Garden Life; la Kushiro aparece en el cuerpo). Specs (Precialo/ficha y tiendas): aluminio, mesa 120x60 cm, altura 70/61/54 cm, mesa 40 kg, bancos 100 kg, peso 6,1 kg, sin agujero para sombrilla."
+      "producto": "Set mesa plegable de aluminio Kushiro SPALU01, 120x60 cm, con 4 bancos",
+      "precio_04_12_2026": "$133.799",
+      "url": "https://meli.la/1LRvznj",
+      "pagina": "https://www.mercadolibre.com.ar/set-plegable-mesa-de-aluminio-4-bancos-para-camping/up/MLAU301987253",
+      "estado": "OK",
+      "seller": "Tienda oficial HOMEWORLD",
+      "stock": "disponible",
+      "nota": "meli.la generado con la barra de Afiliados el 04/12/2026; curl 301 matt_tool=59878850. Publicación calificante (no hizo falta cambiar de listing): título exacto \"Set Plegable Mesa De Aluminio + 4 Bancos Para Camping\". Precio de contado $133.799 verificado en el navegador el 04/12/2026. ML no mostró precio anterior ni % OFF; no inventar descuento. Ignorar cuotas y \"sin impuestos nacionales\". Vende: Tienda oficial HOMEWORLD, en stock. Modelo SPALU01, marca Kushiro, 120 × 60 × 70 cm, kit de 5 piezas (1 mesa + 4 bancos), estructura de aluminio. No mencionar que solo se veían +5 unidades, valoraciones (4.2), cantidad de opiniones ni cantidad de ventas. Se descartó la referencia no verificada de Precialo ($106.988–$148.153, PLASTIC ONLINE)."
     }
   ]
 }
