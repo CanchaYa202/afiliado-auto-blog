@@ -829,24 +829,27 @@
   ],
   "celular-barato-moto-g06-vs-galaxy-a17-vs-zte-blade-a56-pro-cual-conviene": [
     {
-      "producto": "Celular Motorola Moto G06 128 GB, 4 GB RAM",
-      "precio_05_12_2026": "a confirmar (no verificado en ML; no publicado en el post). Referencia iProfesional 27/11/2026: $303.999,24 (antes $399.999)",
-      "url": "https://www.mercadolibre.com.ar/celular-motorola-moto-g06-1284gb-accesorio-de-regalo/p/MLA65091752",
-      "pagina": "https://www.mercadolibre.com.ar/celular-motorola-moto-g06-1284gb-accesorio-de-regalo/p/MLA65091752",
-      "estado": "ML_LINK_PENDING",
-      "seller": "a confirmar",
-      "stock": "a confirmar",
-      "nota": "ML_LINK_PENDING: generar meli.la con la barra de Afiliados y reemplazar url acá y en el post. ID de catálogo /p/MLA65091752 tomado de datos de terceros (browse.sh, título 'Celular Motorola Moto G06 128/4gb + Accesorio De Regalo Verde'); ML bloquea curl (account-verification), no verificado. Confirmar que sea la versión 128 GB, si tiene NFC (Motorola vende variantes con y sin NFC), vendedor tienda oficial/MercadoLíder, stock y precio; si la publicación no califica, elegir otra /p/ del Moto G06 128 GB. Specs (motorola.com.ar): 6,88\" HD+ 120 Hz, Helio G81, 4 GB, microSD 1 TB, 50+8 MP, 5200 mAh 10 W, IP64, Dual SIM, caja: cargador 10 W, cable, funda."
+      "producto": "Motorola Moto G06 128 GB / 4 GB RAM, color Verde",
+      "precio_05_12_2026": "$288.999",
+      "url": "https://meli.la/2gmgJNZ",
+      "pagina": "https://www.mercadolibre.com.ar/telefono-inteligente-motorola-moto-g06/p/MLA61381499",
+      "estado": "OK",
+      "seller": "Tienda oficial Shopnow",
+      "stock": "disponible",
+      "precio_antes_ml": "$399.999 (27% OFF)",
+      "nfc": "No",
+      "nota": "meli.la generado con la barra de Afiliados el 05/12/2026; curl 301 matt_tool=59878850. Precio de contado $288.999 verificado en el navegador el 05/12/2026. ML lo marca antes a $399.999 (27% OFF), junto al precio de contado (no atado a cuotas). Ignorar cuotas y \"sin impuestos nacionales\". Vende: Tienda oficial Shopnow, en stock, Nuevo. Color Verde, 128 GB / 4 GB RAM. Con NFC: No; corregir cualquier implicancia de que este modelo tiene NFC. La URL /p/ anterior (MLA65091752) redirigió a /p/MLA61381499; usar esta pagina. No mencionar cantidad de ventas ni \"+25 disponibles\"."
     },
     {
-      "producto": "Samsung Galaxy A17 128 GB, 4 GB RAM (A175F, 4G, NFC)",
-      "precio_05_12_2026": "a confirmar (no verificado en ML; no publicado en el post). Referencias: iProfesional 27/11/2026 $422.821,23 (antes $539.999); MejoresCompras 22-23/11/2026 desde $304.073",
-      "url": "https://www.mercadolibre.com.ar/samsung-galaxy-a17-a175f-negro-67-4gwi-finfc-android-1-negro/p/MLA65114795",
-      "pagina": "https://www.mercadolibre.com.ar/samsung-galaxy-a17-a175f-negro-67-4gwi-finfc-android-1-negro/p/MLA65114795",
-      "estado": "ML_LINK_PENDING",
-      "seller": "a confirmar",
-      "stock": "a confirmar",
-      "nota": "ML_LINK_PENDING: generar meli.la con la barra de Afiliados y reemplazar url acá y en el post. ID de catálogo /p/MLA65114795 tomado de datos de terceros (Apify, oct/2026; ese snapshot mostraba vendedor ORBEXTECHSTORE, MercadoLíder Silver, no tienda oficial). ML bloquea curl, no verificado. Preferir oferta de Tienda oficial Samsung o MercadoLíder con stock. Specs (samsung.com/ar): 6,7\" Super AMOLED FHD+ 90 Hz, 4/128 GB, 50+5+2 MP con OIS, frontal 13 MP, 5000 mAh, IP54, Gorilla Glass Victus+, Single SIM, 6 actualizaciones de SO. Claro: NFC sí, caja sin cargador."
+      "producto": "Samsung Galaxy A17 4G, 128 GB / 4 GB RAM, color Negro",
+      "precio_05_12_2026": "$398.000",
+      "url": "https://meli.la/32yxYyZ",
+      "pagina": "https://www.mercadolibre.com.ar/samsung-galaxy-a17-4g-negro-128gb/p/MLA65114795",
+      "estado": "OK",
+      "seller": "Kival (MercadoLíder)",
+      "stock": "disponible",
+      "nfc": "Sí",
+      "nota": "meli.la generado con la barra de Afiliados el 05/12/2026; curl 301 matt_tool=59878850. Oferta calificante de Kival (MercadoLíder), envío local, no tienda oficial Samsung (no se encontró); no usar la oferta default de bareydigital. Título de la oferta: \"Samsung Galaxy A17 4g Negro 128GB\". No apoyarse en A175F (aparecía en el slug original, no en el título de esta oferta). Precio de contado $398.000 verificado en el listing de Kival el 05/12/2026. ML no mostró precio anterior ni % OFF en esta oferta; no inventar descuento. La tarjeta social de Afiliados mostró $399.999 (posible default de catálogo); NO publicar $399.999 ni tratarlo como \"antes\". Con NFC: Sí. El cargador (\"sin cargador\") no estaba indicado en el título, las características ni en el tramo de la descripción revisado; no afirmarlo como hecho confirmado. En stock. No mencionar \"+10 disponibles\" ni cantidad de ventas. La oferta de Kival se abrió con pdp_filters=item_id%3AMLA3931246204; se mantiene la URL /p/ limpia como pagina."
     }
   ]
 }
