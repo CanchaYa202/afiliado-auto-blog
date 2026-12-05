@@ -826,5 +826,27 @@
       "stock": "disponible",
       "nota": "meli.la generado con la barra de Afiliados el 04/12/2026; curl 301 matt_tool=59878850. Publicación calificante (no hizo falta cambiar de listing): título exacto \"Set Plegable Mesa De Aluminio + 4 Bancos Para Camping\". Precio de contado $133.799 verificado en el navegador el 04/12/2026. ML no mostró precio anterior ni % OFF; no inventar descuento. Ignorar cuotas y \"sin impuestos nacionales\". Vende: Tienda oficial HOMEWORLD, en stock. Modelo SPALU01, marca Kushiro, 120 × 60 × 70 cm, kit de 5 piezas (1 mesa + 4 bancos), estructura de aluminio. No mencionar que solo se veían +5 unidades, valoraciones (4.2), cantidad de opiniones ni cantidad de ventas. Se descartó la referencia no verificada de Precialo ($106.988–$148.153, PLASTIC ONLINE)."
     }
+  ],
+  "celular-barato-moto-g06-vs-galaxy-a17-vs-zte-blade-a56-pro-cual-conviene": [
+    {
+      "producto": "Celular Motorola Moto G06 128 GB, 4 GB RAM",
+      "precio_05_12_2026": "a confirmar (no verificado en ML; no publicado en el post). Referencia iProfesional 27/11/2026: $303.999,24 (antes $399.999)",
+      "url": "https://www.mercadolibre.com.ar/celular-motorola-moto-g06-1284gb-accesorio-de-regalo/p/MLA65091752",
+      "pagina": "https://www.mercadolibre.com.ar/celular-motorola-moto-g06-1284gb-accesorio-de-regalo/p/MLA65091752",
+      "estado": "ML_LINK_PENDING",
+      "seller": "a confirmar",
+      "stock": "a confirmar",
+      "nota": "ML_LINK_PENDING: generar meli.la con la barra de Afiliados y reemplazar url acá y en el post. ID de catálogo /p/MLA65091752 tomado de datos de terceros (browse.sh, título 'Celular Motorola Moto G06 128/4gb + Accesorio De Regalo Verde'); ML bloquea curl (account-verification), no verificado. Confirmar que sea la versión 128 GB, si tiene NFC (Motorola vende variantes con y sin NFC), vendedor tienda oficial/MercadoLíder, stock y precio; si la publicación no califica, elegir otra /p/ del Moto G06 128 GB. Specs (motorola.com.ar): 6,88\" HD+ 120 Hz, Helio G81, 4 GB, microSD 1 TB, 50+8 MP, 5200 mAh 10 W, IP64, Dual SIM, caja: cargador 10 W, cable, funda."
+    },
+    {
+      "producto": "Samsung Galaxy A17 128 GB, 4 GB RAM (A175F, 4G, NFC)",
+      "precio_05_12_2026": "a confirmar (no verificado en ML; no publicado en el post). Referencias: iProfesional 27/11/2026 $422.821,23 (antes $539.999); MejoresCompras 22-23/11/2026 desde $304.073",
+      "url": "https://www.mercadolibre.com.ar/samsung-galaxy-a17-a175f-negro-67-4gwi-finfc-android-1-negro/p/MLA65114795",
+      "pagina": "https://www.mercadolibre.com.ar/samsung-galaxy-a17-a175f-negro-67-4gwi-finfc-android-1-negro/p/MLA65114795",
+      "estado": "ML_LINK_PENDING",
+      "seller": "a confirmar",
+      "stock": "a confirmar",
+      "nota": "ML_LINK_PENDING: generar meli.la con la barra de Afiliados y reemplazar url acá y en el post. ID de catálogo /p/MLA65114795 tomado de datos de terceros (Apify, oct/2026; ese snapshot mostraba vendedor ORBEXTECHSTORE, MercadoLíder Silver, no tienda oficial). ML bloquea curl, no verificado. Preferir oferta de Tienda oficial Samsung o MercadoLíder con stock. Specs (samsung.com/ar): 6,7\" Super AMOLED FHD+ 90 Hz, 4/128 GB, 50+5+2 MP con OIS, frontal 13 MP, 5000 mAh, IP54, Gorilla Glass Victus+, Single SIM, 6 actualizaciones de SO. Claro: NFC sí, caja sin cargador."
+    }
   ]
 }
