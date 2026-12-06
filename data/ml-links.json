@@ -851,5 +851,27 @@
       "nfc": "Sí",
       "nota": "meli.la generado con la barra de Afiliados el 05/12/2026; curl 301 matt_tool=59878850. Oferta calificante de Kival (MercadoLíder), envío local, no tienda oficial Samsung (no se encontró); no usar la oferta default de bareydigital. Título de la oferta: \"Samsung Galaxy A17 4g Negro 128GB\". No apoyarse en A175F (aparecía en el slug original, no en el título de esta oferta). Precio de contado $398.000 verificado en el listing de Kival el 05/12/2026. ML no mostró precio anterior ni % OFF en esta oferta; no inventar descuento. La tarjeta social de Afiliados mostró $399.999 (posible default de catálogo); NO publicar $399.999 ni tratarlo como \"antes\". Con NFC: Sí. El cargador (\"sin cargador\") no estaba indicado en el título, las características ni en el tramo de la descripción revisado; no afirmarlo como hecho confirmado. En stock. No mencionar \"+10 disponibles\" ni cantidad de ventas. La oferta de Kival se abrió con pdp_filters=item_id%3AMLA3931246204; se mantiene la URL /p/ limpia como pagina."
     }
+  ],
+  "router-wifi-6-vs-sistema-mesh-cual-conviene": [
+    {
+      "producto": "Sistema mesh WiFi 6 TP-Link Deco X20 AX1800, pack de 2 unidades",
+      "precio_06_12_2026": "a confirmar (no verificado en ML; no publicado en el post). Referencia MejoresCompras 22/11/2026: $256.945 (mediana histórica $247.087)",
+      "url": "https://www.mercadolibre.com.ar/access-point-tp-link-deco-x20-pack-2-wifi-mesh-hogar-ax1800/p/MLA16139811",
+      "pagina": "https://www.mercadolibre.com.ar/access-point-tp-link-deco-x20-pack-2-wifi-mesh-hogar-ax1800/p/MLA16139811",
+      "estado": "ML_LINK_PENDING",
+      "seller": "a confirmar",
+      "stock": "a confirmar",
+      "nota": "ML_LINK_PENDING: generar meli.la con la barra de Afiliados y reemplazar url acá y en el post. ID de catálogo /p/MLA16139811 tomado de MejoresCompras (título 'Access point TP-Link Deco X20 Pack 2 WIFI MESH hogar AX1800'); ML bloquea curl (account-verification), no verificado. Confirmar que sea pack de 2, nuevo, tienda oficial/MercadoLíder, stock y precio de contado. Specs (tp-link.com/ar): AX1800 1201+574 Mbps, hasta 370 m² (2-pack), 2 puertos Gigabit por unidad, +150 dispositivos, WPA3, HomeCare, Ethernet backhaul; caja: 2 unidades, 2 fuentes, 1 cable RJ45."
+    },
+    {
+      "producto": "Router WiFi 6 TP-Link Archer AX23 AX1800",
+      "precio_06_12_2026": "a confirmar (no verificado en ML; no publicado en el post)",
+      "url": "",
+      "pagina": "a confirmar: no se encontró la URL /p/MLA por WebSearch; ML bloquea curl. Buscar en el navegador la página de producto 'Router Tp-link Ax23 Ax1800 Archer Dual Band Wifi 6 Color Negro' (vendedores vistos en listado vía WebSearch: PCREGISTRADA, GAMING CITY)",
+      "estado": "ML_LINK_PENDING",
+      "seller": "a confirmar",
+      "stock": "a confirmar",
+      "nota": "ML_LINK_PENDING: encontrar la página /p/ calificante (nuevo, tienda oficial/MercadoLíder, stock), generar meli.la y reemplazar la línea 'Router WiFi 6 TP-Link Archer AX23 AX1800 — Link a Mercado Libre en camino' del post por [nombre](meli.la) — precio. Specs (tp-link.com/ar): AX1800 1201+574 Mbps, 4 antenas externas, beamforming, 1 WAN + 4 LAN Gigabit, WPA3, OneMesh y EasyMesh, app Tether, casas de 3 dormitorios."
+    }
   ]
 }
