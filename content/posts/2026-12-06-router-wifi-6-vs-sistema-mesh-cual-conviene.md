@@ -60,7 +60,7 @@ Hoy en una casa conviven celulares, notebooks, Smart TV, consolas, cámaras de s
 
 ### 5. Presupuesto y posibilidad de crecer
 
-En general, un router WiFi 6 de entrada cuesta bastante menos que un pack de 2 unidades mesh, así que si con un solo equipo te alcanza, es la opción más barata. Y hay un camino intermedio: el **Archer AX23 es compatible con OneMesh y EasyMesh**, así que si más adelante te queda corto podés sumar un extensor compatible y armar una red mesh sin tirar el router. El Deco X20, por su parte, se amplía agregando más unidades Deco.
+El 06/12/2026, el Archer AX23 estaba a $138.438 de contado y el pack de 2 unidades Deco X20 a $276.599 de contado, así que si con un solo equipo te alcanza, el router sale bastante menos. Y hay un camino intermedio: el **Archer AX23 es compatible con OneMesh y EasyMesh**, así que si más adelante te queda corto podés sumar un extensor compatible y armar una red mesh sin tirar el router. El Deco X20, por su parte, se amplía agregando más unidades Deco.
 
 ## Los dos, uno por uno
 
@@ -68,7 +68,7 @@ En general, un router WiFi 6 de entrada cuesta bastante menos que un pack de 2 u
 
 Es un router WiFi 6 AX1800 con **4 antenas externas** y *beamforming* (concentra la señal hacia los dispositivos), **5 puertos Gigabit** y WPA3. Lo configurás en minutos desde la app Tether. Es la opción lógica si tu router actual es viejo (WiFi 4 o WiFi 5) y tu casa no es muy grande.
 
-**A favor:** un solo equipo, 4 puertos LAN, más barato que un mesh, se puede ampliar con OneMesh o EasyMesh.
+**A favor:** un solo equipo, 4 puertos LAN, sale menos que un pack mesh, se puede ampliar con OneMesh o EasyMesh.
 **En contra:** la cobertura depende de dónde lo pongas; en casas grandes o de dos plantas va a quedar corto.
 
 ### TP-Link Deco X20 (2-pack): WiFi parejo en toda la casa
@@ -98,9 +98,9 @@ Un detalle importante: **ninguno de los dos hace más rápido tu plan de interne
 
 ## Productos recomendados
 
-Los precios cambian seguido, así que **confirmá el precio, la versión, el vendedor y el stock en la publicación** antes de comprar:
+Estos son los precios de contado que mostraba Mercado Libre el **06/12/2026**. **Pueden cambiar en cualquier momento**, así que revisalos antes de comprar:
 
-- [Sistema mesh WiFi 6 TP-Link Deco X20 AX1800, pack de 2 unidades](https://www.mercadolibre.com.ar/access-point-tp-link-deco-x20-pack-2-wifi-mesh-hogar-ax1800/p/MLA16139811) — Precio: confirmalo en la publicación
-- Router WiFi 6 TP-Link Archer AX23 AX1800 — Link a Mercado Libre en camino
+- [Sistema mesh WiFi 6 TP-Link Deco X20 AX1800, pack de 2 unidades](https://meli.la/2kzpACA) — $276.599 de contado (06/12/2026). ML lo marca antes a $401.927 (31% OFF) · Vende: Tienda oficial GAUSSONLINE · Precio al momento de publicar
+- [Router WiFi 6 TP-Link Archer AX23 AX1800](https://meli.la/2qaNpqY) — $138.438 de contado (06/12/2026) · Vende: Tienda oficial TANYX · Precio al momento de publicar
 
 *Este sitio puede recibir una comisión por compras realizadas a través de algunos enlaces, sin costo extra para vos.*

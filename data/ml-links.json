@@ -855,23 +855,24 @@
   "router-wifi-6-vs-sistema-mesh-cual-conviene": [
     {
       "producto": "Sistema mesh WiFi 6 TP-Link Deco X20 AX1800, pack de 2 unidades",
-      "precio_06_12_2026": "a confirmar (no verificado en ML; no publicado en el post). Referencia MejoresCompras 22/11/2026: $256.945 (mediana histórica $247.087)",
-      "url": "https://www.mercadolibre.com.ar/access-point-tp-link-deco-x20-pack-2-wifi-mesh-hogar-ax1800/p/MLA16139811",
+      "precio_06_12_2026": "$276.599",
+      "url": "https://meli.la/2kzpACA",
       "pagina": "https://www.mercadolibre.com.ar/access-point-tp-link-deco-x20-pack-2-wifi-mesh-hogar-ax1800/p/MLA16139811",
-      "estado": "ML_LINK_PENDING",
-      "seller": "a confirmar",
-      "stock": "a confirmar",
-      "nota": "ML_LINK_PENDING: generar meli.la con la barra de Afiliados y reemplazar url acá y en el post. ID de catálogo /p/MLA16139811 tomado de MejoresCompras (título 'Access point TP-Link Deco X20 Pack 2 WIFI MESH hogar AX1800'); ML bloquea curl (account-verification), no verificado. Confirmar que sea pack de 2, nuevo, tienda oficial/MercadoLíder, stock y precio de contado. Specs (tp-link.com/ar): AX1800 1201+574 Mbps, hasta 370 m² (2-pack), 2 puertos Gigabit por unidad, +150 dispositivos, WPA3, HomeCare, Ethernet backhaul; caja: 2 unidades, 2 fuentes, 1 cable RJ45."
+      "estado": "OK",
+      "seller": "Tienda oficial GAUSSONLINE",
+      "stock": "disponible",
+      "precio_antes_ml": "$401.927 (31% OFF)",
+      "nota": "meli.la generado con la barra de Afiliados el 06/12/2026; curl 301 matt_tool=59878850. Confirmado pack de 2 (no pack de 3). Título en la página: \"TP-Link Deco X20 2-Pack Sistema WiFi 6 AX1800 Mesh Doble Banda 1201 Mbps 5 GHz + 574 Mbps 2.4 GHz Gigabit\". Precio de contado $276.599 verificado en el navegador el 06/12/2026. ML lo marca antes a $401.927 (31% OFF), junto al precio de contado (no atado a cuotas). Ignorar cuotas y \"sin impuestos nacionales\". Vende: Tienda oficial GAUSSONLINE, en stock. No mencionar \"+5 disponibles\" ni urgencia o stock bajo. Specs (tp-link.com/ar): AX1800 1201+574 Mbps, hasta 370 m² (2-pack), 2 puertos Gigabit por unidad, +150 dispositivos, WPA3, HomeCare, Ethernet backhaul; caja: 2 unidades, 2 fuentes, 1 cable RJ45."
     },
     {
       "producto": "Router WiFi 6 TP-Link Archer AX23 AX1800",
-      "precio_06_12_2026": "a confirmar (no verificado en ML; no publicado en el post)",
-      "url": "",
-      "pagina": "a confirmar: no se encontró la URL /p/MLA por WebSearch; ML bloquea curl. Buscar en el navegador la página de producto 'Router Tp-link Ax23 Ax1800 Archer Dual Band Wifi 6 Color Negro' (vendedores vistos en listado vía WebSearch: PCREGISTRADA, GAMING CITY)",
-      "estado": "ML_LINK_PENDING",
-      "seller": "a confirmar",
-      "stock": "a confirmar",
-      "nota": "ML_LINK_PENDING: encontrar la página /p/ calificante (nuevo, tienda oficial/MercadoLíder, stock), generar meli.la y reemplazar la línea 'Router WiFi 6 TP-Link Archer AX23 AX1800 — Link a Mercado Libre en camino' del post por [nombre](meli.la) — precio. Specs (tp-link.com/ar): AX1800 1201+574 Mbps, 4 antenas externas, beamforming, 1 WAN + 4 LAN Gigabit, WPA3, OneMesh y EasyMesh, app Tether, casas de 3 dormitorios."
+      "precio_06_12_2026": "$138.438",
+      "url": "https://meli.la/2qaNpqY",
+      "pagina": "https://www.mercadolibre.com.ar/router-tp-link-ax23-ax1800-archer-dual-band-wifi-6-color-negro/up/MLAU3038504401",
+      "estado": "OK",
+      "seller": "Tienda oficial TANYX",
+      "stock": "disponible",
+      "nota": "meli.la generado con la barra de Afiliados el 06/12/2026; curl 301 matt_tool=59878850. Título: \"Router Tp-link Ax23 Ax1800 Archer Dual Band Wifi 6 Color Negro\". Usar pagina MLAU3038504401 (barra de direcciones), no MLAUI3038504401. Precio de contado $138.438 verificado en el navegador el 06/12/2026. ML no mostró precio anterior ni % OFF; no inventar descuento. Vende: Tienda oficial TANYX, Nuevo, en stock. No mencionar \"+10 disponibles\" ni cantidad de ventas. Specs (tp-link.com/ar): AX1800 1201+574 Mbps, 4 antenas externas, beamforming, 1 WAN + 4 LAN Gigabit, WPA3, OneMesh y EasyMesh, app Tether, casas de 3 dormitorios."
     }
   ]
 }
