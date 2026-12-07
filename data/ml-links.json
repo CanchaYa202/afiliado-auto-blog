@@ -874,5 +874,27 @@
       "stock": "disponible",
       "nota": "meli.la generado con la barra de Afiliados el 06/12/2026; curl 301 matt_tool=59878850. Título: \"Router Tp-link Ax23 Ax1800 Archer Dual Band Wifi 6 Color Negro\". Usar pagina MLAU3038504401 (barra de direcciones), no MLAUI3038504401. Precio de contado $138.438 verificado en el navegador el 06/12/2026. ML no mostró precio anterior ni % OFF; no inventar descuento. Vende: Tienda oficial TANYX, Nuevo, en stock. No mencionar \"+10 disponibles\" ni cantidad de ventas. Specs (tp-link.com/ar): AX1800 1201+574 Mbps, 4 antenas externas, beamforming, 1 WAN + 4 LAN Gigabit, WPA3, OneMesh y EasyMesh, app Tether, casas de 3 dormitorios."
     }
+  ],
+  "rotomartillo-sds-plus-vs-taladro-percutor-cual-conviene": [
+    {
+      "producto": "Taladro percutor Bosch GSB 13 RE 750 W, mandril 13 mm (caja de cartón)",
+      "precio_07_12_2026": "a confirmar (no verificado en ML; no publicado en el post). Referencia WebSearch del snippet de la publicación: $139.000 (FERRETERIAGRUPOCKAP); TallerLab 07/12/2026 (DGM Maquinarias, fuera de ML): $217.805,28",
+      "url": "https://www.mercadolibre.com.ar/taladro-bosch-con-percusion-gsb-13-re-750w-13mm-caja-carton/up/MLAU3078795710",
+      "pagina": "https://www.mercadolibre.com.ar/taladro-bosch-con-percusion-gsb-13-re-750w-13mm-caja-carton/up/MLAU3078795710",
+      "estado": "ML_LINK_PENDING",
+      "seller": "a confirmar (snippet de WebSearch: FERRETERIAGRUPOCKAP, MercadoLíder)",
+      "stock": "a confirmar",
+      "nota": "ML_LINK_PENDING: generar meli.la con la barra de Afiliados y reemplazar url acá y en el post. No se encontró página /p/MLA por WebSearch; se usa /up/MLAU3078795710 (título 'Taladro Bosch Con Percusión Gsb 13 Re 750w 13mm Caja Cartón Azul'). ML bloquea curl (captcha web-risk-verification) y WebFetch (login), no verificado. Confirmar nuevo, tienda oficial/MercadoLíder, 220V, stock y precio de contado. Specs (bosch-professional.com/ar, 0 601 2B8 0H3): 750 W, 1,7 kg, 0-57.000 ipm, 3.800 rpm, portabrocas 1,5-13 mm, concreto 13 / madera 25 / acero 10 / ladrillo 15 mm, botón de bloqueo, velocidad variable."
+    },
+    {
+      "producto": "Rotomartillo SDS Plus Bosch GBH 2-24 D 820 W en maletín",
+      "precio_07_12_2026": "a confirmar (no verificado en ML; no publicado en el post). Referencias fuera de ML: centrobulonero $358.160, mellado $335.027",
+      "url": "",
+      "pagina": "a confirmar: no se encontró la URL /p/MLA ni /up/MLAU por WebSearch; ML bloquea curl. Buscar en el navegador 'Rotomartillo Bosch Gbh 2-24 D 820w 220v En Maletín Azul' (vendedor visto vía WebSearch: FERRIMAQ, enviado por BOSCH) o la tienda oficial Bosch Herramientas",
+      "estado": "ML_LINK_PENDING",
+      "seller": "a confirmar",
+      "stock": "a confirmar",
+      "nota": "ML_LINK_PENDING: encontrar la página calificante (nuevo, tienda oficial/MercadoLíder, 220V, stock), generar meli.la y reemplazar la línea 'Rotomartillo SDS Plus Bosch GBH 2-24 D 820 W en maletín — Link a Mercado Libre en camino' del post por [nombre](meli.la) — precio. Specs (bosch-professional.com/ar, 0 611 2A0 0H0): 820 W, 2,7 J EPTA, SDS plus, 0-5.100 ipm, 0-1.300 rpm, 2,8 kg, maletín + empuñadura auxiliar + tope de profundidad, Vario-Lock, embrague de seguridad. Hormigón 24 mm, acero 13, madera 30 (ficha técnica Bosch internacional)."
+    }
   ]
 }
