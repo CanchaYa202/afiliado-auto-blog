@@ -84,9 +84,9 @@ Los dos modelos de esta comparativa son **con cable (220 V)**. Si lo que buscás
 
 ## Productos recomendados
 
-Los precios cambian seguido, así que **confirmá el precio, la versión, el vendedor y el stock en la publicación** antes de comprar:
+Estos son los precios de contado que mostraba Mercado Libre el **07/12/2026**. **Pueden cambiar en cualquier momento**, así que revisalos antes de comprar:
 
-- [Taladro percutor Bosch GSB 13 RE 750 W, mandril 13 mm (caja de cartón)](https://www.mercadolibre.com.ar/taladro-bosch-con-percusion-gsb-13-re-750w-13mm-caja-carton/up/MLAU3078795710) — Precio: confirmalo en la publicación
-- Rotomartillo SDS Plus Bosch GBH 2-24 D 820 W en maletín — Link a Mercado Libre en camino
+- [Taladro percutor Bosch GSB 13 RE 750 W, mandril 13 mm (caja de cartón)](https://meli.la/2Dbzq64) — $140.236,22 de contado (07/12/2026). ML lo marca antes a $200.337,47 (30% OFF) · Vende: Tienda oficial Central de herramientas · Precio al momento de publicar
+- [Rotomartillo SDS Plus Bosch GBH 2-24 D 820 W en maletín](https://meli.la/1iwTg6A) — $380.289 de contado (07/12/2026). ML lo marca antes a $487.550 (22% OFF) · Vende: Tienda oficial CENTRO DE MATERIALES · Precio al momento de publicar
 
 *Este sitio puede recibir una comisión por compras realizadas a través de algunos enlaces, sin costo extra para vos.*
