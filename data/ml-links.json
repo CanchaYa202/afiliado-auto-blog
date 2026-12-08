@@ -898,5 +898,27 @@
       "precio_antes_ml": "$487.550 (22% OFF)",
       "nota": "Confirmado GBH 2-24 D, 820 W, SDS Plus, maletín, 220 V, Nuevo. Precio de contado $380.289 verificado en el navegador el 07/12/2026 (mismo precio en 9 cuotas). ML lo marca antes a $487.550 (22% OFF), junto al precio de contado. meli.la generado con la barra de Afiliados; curl 301 matt_tool=59878850. Vende: CENTRO DE MATERIALES (Tienda oficial), no Bosch Herramientas ni FERRIMAQ. No se usó la oferta más barata de $335.000 de RG20261022085804519 porque su insignia no estaba verificada. Garantía: 24 meses de garantía de fábrica. No publicar \"+5 disponibles\". Specs (bosch-professional.com/ar, 0 611 2A0 0H0): 820 W, 2,7 J EPTA, SDS plus, 0-5.100 ipm, 0-1.300 rpm, 2,8 kg, maletín + empuñadura auxiliar + tope de profundidad, Vario-Lock, embrague de seguridad. Hormigón 24 mm, acero 13, madera 30 (ficha técnica Bosch internacional)."
     }
+  ],
+  "heladera-bajo-mesada-o-frigobar-cual-conviene": [
+    {
+      "producto": "Heladera bajo mesada Drean RDF04LGAS0 103 L inox con congelador",
+      "precio_08_12_2026": "a confirmar (no verificado en ML; no publicado en el post). Referencia WebSearch del snippet de ofertas ML (categoría MLA1576): $366.999 (antes $519.998, 29% OFF), 'Por Drean'. Fuera de ML: drean.com.ar $419.999, Rodo $349.999",
+      "url": "",
+      "pagina": "a confirmar: no se encontró la URL /p/MLA ni /up/MLAU por WebSearch; ML bloquea curl y WebFetch (403). Buscar en el navegador 'Heladera Bajo Mesada 103 L Inox Drean Rdf04lgas0 Inoxidable/negro' (vendedor visto vía WebSearch: Drean, tienda oficial)",
+      "estado": "ML_LINK_PENDING",
+      "seller": "a confirmar (snippet de WebSearch: Por Drean)",
+      "stock": "a confirmar",
+      "nota": "ML_LINK_PENDING: encontrar la página calificante (nuevo, tienda oficial/MercadoLíder, 220V, stock), generar meli.la y reemplazar la línea 'Heladera bajo mesada Drean RDF04LGAS0 103 L inox con congelador — Link a Mercado Libre en camino' del post por [nombre](meli.la) — precio. Specs (drean.com.ar, SKU RDF04LGAS0, EAN 7502271276526): cíclica, deshielo manual, 103 L brutos / 96 L netos (84 L heladera + 12 L congelador netos; 14 L congelador bruto), eficiencia D, R600a, clase climática T, luz LED, 2 estantes de vidrio, 3 anaqueles en contrapuerta, cajón verduras, puertas reversibles, perilla interior, 83,3 x 48,6 x 55,8 cm, 21,3 kg, 220V/50Hz, garantía 12 meses."
+    },
+    {
+      "producto": "Frigobar Vondom RFG72B 78 L blanco con motor compresor",
+      "precio_08_12_2026": "a confirmar (no verificado en ML; no publicado en el post). Snippet WebSearch: 33% OFF, mismo precio en 12 cuotas (monto no visible). Referencia fuera de ML: vondom.com.ar negro 78 L $465.000",
+      "url": "https://www.mercadolibre.com.ar/vondom-white-under-counter-mini-bar-refrigerator-78-liters/p/MLA46160847",
+      "pagina": "https://www.mercadolibre.com.ar/vondom-white-under-counter-mini-bar-refrigerator-78-liters/p/MLA46160847",
+      "estado": "ML_LINK_PENDING",
+      "seller": "a confirmar (snippet de WebSearch: Tienda oficial Vondom, MercadoLíder Platinum)",
+      "stock": "a confirmar",
+      "nota": "ML_LINK_PENDING: generar meli.la con la barra de Afiliados y reemplazar url acá y en el post. ML bloquea curl y WebFetch (403), no verificado. Confirmar nuevo, tienda oficial Vondom, 220V, stock, precio de contado y si tiene o no freezer (ficha ML: 'Con freezer: No'; la versión negra en vondom.com.ar menciona compartimento congelador). Specs (ficha/descr. de la publicación): modelo RFG72B, 78 L brutos / 72 L netos, motor compresor, 5 niveles, enfría a 0 °C con 25 °C ambiente, clase A, 90 W, R600a, puerta reversible, deshielo manual, 48 x 44,5 x 70 cm, 17 kg, 220-240 V."
+    }
   ]
 }
