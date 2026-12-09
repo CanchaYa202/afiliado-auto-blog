@@ -923,24 +923,24 @@
   ],
   "ps5-vs-ps5-pro-cual-conviene-comprar-en-argentina": [
     {
-      "producto": "Sony PlayStation 5 Slim Digital blanca (catálogo MLA29001054; la ficha dice 825 GB)",
-      "precio_09_12_2026": "a confirmar (no verificado en ML; no publicado en el post). Referencias fuera de ML: lista oficial Solutions 2 GO 05/10/2026 PS5 Digital GT7+Astro $1.899.999; soloprecio.com.ar 08/12/2026: PS5 Slim Digital más barata en ML $1.420.000",
-      "url": "https://www.mercadolibre.com.ar/consola-sony-playstation-5-slim-blanco-4k-825-gb-digital/p/MLA29001054",
-      "pagina": "https://www.mercadolibre.com.ar/consola-sony-playstation-5-slim-blanco-4k-825-gb-digital/p/MLA29001054",
-      "estado": "ML_LINK_PENDING",
-      "seller": "a confirmar (snippet de WebSearch: ganador FIT_UP, otra opción JUMAX_OFICIAL; reputación no verificada)",
-      "stock": "a confirmar (snippet de WebSearch: 'ÚLTIMAS 2 UNIDADES')",
-      "nota": "ML_LINK_PENDING: verificar en el navegador que el ganador sea nuevo, tienda oficial o MercadoLíder, con stock; si no, elegir otra publicación calificante de PS5 Slim Digital (ideal tienda oficial PlayStation/Sony). Generar meli.la con la barra de Afiliados y reemplazar url acá y en el post, agregando precio de contado del día. ML redirige curl a account-verification; WebFetch no usado. Confirmar almacenamiento (ficha: 825 GB, modelo alfanumérico CFI-2014B01X, descripción menciona CFI-2115). Ficha: 4.9/5 con 14.010 opiniones, +5 mil vendidos."
+      "producto": "PS5 Slim Digital 825 GB + GTA 6 (combo) — \"Consola Ps5 Slim Digital 825 + Gta 6 Soy Gamer\", blanca, sin lectora",
+      "precio_09_12_2026": "$3.215.000 de contado (ML no mostraba precio tachado). Es un combo con el juego GTA 6: no comparable con la consola sola.",
+      "url": "https://meli.la/1w13Dup",
+      "pagina": "https://www.mercadolibre.com.ar/consola-ps5-slim-digital-825-gta-6-soy-gamer/up/MLAU5884782315",
+      "estado": "OK",
+      "seller": "Tienda oficial Soy Gamer",
+      "stock": "en stock",
+      "nota": "Reemplazo: la página de catálogo MLA29001054 no califica porque el vendedor de contado es bareydigital (ni tienda oficial ni MercadoLíder); se reemplazó por el combo PS5 Slim Digital 825 GB + GTA 6 de Tienda oficial Soy Gamer (/up/MLAU5884782315, oferta MLA2295144965). Verificado en el navegador el 09/12/2026: Nuevo, en stock, $3.215.000 de contado, sin precio tachado. meli.la generado con la barra de Afiliados; curl GET 301 a /social con matt_tool=59878850. El combo incluye el juego GTA 6, así que su precio no es comparable con el de la consola sola."
     },
     {
       "producto": "Sony PlayStation 5 Pro CFI-7020 2 TB Digital blanca",
-      "precio_09_12_2026": "a confirmar (no verificado en ML; no publicado en el post). Referencias: lista oficial Solutions 2 GO 05/10/2026 PS5 Pro $2.799.999; Ámbito/Aire de Santa Fe 27/11/2026: importadores desde $2.119.600",
-      "url": "https://www.mercadolibre.com.ar/sony-playstation-5-pro-pro-cfi-7020-2tb-digital-color-blanco-2024/p/MLA41975964",
+      "precio_09_12_2026": "$3.190.999 de contado (ML no mostraba precio tachado)",
+      "url": "https://meli.la/1zzwnEM",
       "pagina": "https://www.mercadolibre.com.ar/sony-playstation-5-pro-pro-cfi-7020-2tb-digital-color-blanco-2024/p/MLA41975964",
-      "estado": "ML_LINK_PENDING",
-      "seller": "a confirmar",
-      "stock": "a confirmar (snippet de WebSearch: 'ÚLTIMAS 2 UNIDADES')",
-      "nota": "ML_LINK_PENDING: verificar nuevo, tienda oficial o MercadoLíder, stock y garantía oficial; generar meli.la con la barra de Afiliados y reemplazar url acá y en el post, agregando precio de contado del día. Ficha: CFI-7020B01X, 2 TB, Astro's Playroom preinstalado, incluye control, cable USB-C, cable de alimentación, cable HDMI, 2 pies horizontales; 4.9/5 con 4.778 opiniones, +1000 vendidos. Specs Sony: 16,7 TFLOPS, 16 GB GDDR6 576 GB/s + 2 GB DDR5, Wi-Fi 7, sin lectora (CFI-ZDD1 aparte)."
+      "estado": "OK",
+      "seller": "jlbdigital (MercadoLíder)",
+      "stock": "en stock",
+      "nota": "Verificado en el navegador el 09/12/2026: PS5 Pro CFI-7020 2 TB Digital blanca, Nuevo, en stock, jlbdigital (MercadoLíder), $3.190.999 de contado, sin precio tachado. meli.la generado con la barra de Afiliados; curl GET 301 a /social con matt_tool=59878850. Specs Sony: 16,7 TFLOPS, 16 GB GDDR6 576 GB/s + 2 GB DDR5, Wi-Fi 7, sin lectora (CFI-ZDD1 aparte)."
     }
   ]
 }

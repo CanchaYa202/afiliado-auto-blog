@@ -10,7 +10,7 @@ Se vienen las fiestas y, si estás por comprar (o regalar) una PlayStation, la p
 
 ## La respuesta corta
 
-- **Elegí la PS5 (Slim)** si jugás en una tele Full HD o en una 4K "normal", si te importa más el catálogo que los gráficos al máximo, o si el presupuesto es lo que manda. Es la opción con mejor relación precio/diversión.
+- **Elegí la PS5 (Slim)** si jugás en una tele Full HD o en una 4K "normal", si te importa más el catálogo que los gráficos al máximo, o si el presupuesto es lo que manda. Suele ser la opción con mejor relación precio/diversión, aunque conviene comparar los precios del día.
 - **Elegí la PS5 Pro** si tenés (o vas a comprar) una **tele 4K, idealmente de 120 Hz**, jugás mucho a lanzamientos exigentes y querés no tener que elegir entre "modo calidad" y "modo rendimiento". Suma, además, el doble de almacenamiento.
 
 ## Lo primero: los juegos son los mismos
@@ -38,7 +38,7 @@ Esto es clave y mucha gente no lo sabe: **no hay juegos exclusivos de PS5 Pro**.
 
 La gran ventaja de la Pro se aprovecha en **televisores 4K**. Su GPU más potente y el **PSSR** (PlayStation Spectral Super Resolution, un reescalado por inteligencia artificial) le permiten mostrar una imagen 4K más nítida manteniendo 60 cuadros por segundo, o llegar hasta 120 fps en juegos compatibles si tu tele soporta 120 Hz.
 
-En una tele Full HD (1080p) buena parte de esa ventaja se pierde: ahí la Slim es la compra lógica y la plata que ahorrás rinde más en juegos o en un segundo control.
+En una tele Full HD (1080p) buena parte de esa ventaja se pierde: ahí la Slim es la compra lógica, y si sale menos que la Pro, la diferencia rinde más en juegos o en un segundo control.
 
 > Tip: si estás pensando en cambiar la tele, mirá nuestra guía de [Smart TV 50 pulgadas](/posts/smart-tv-50-pulgadas-cual-conviene-comprar). Una buena tele 4K mejora la experiencia en cualquier PS5.
 
@@ -82,16 +82,16 @@ En Mercado Libre y otras tiendas pueden ser más bajos o más altos según el ve
 
 ## Veredicto: cuál conviene
 
-- **PS5 Slim:** la mejor opción para la mayoría. Juega todo el catálogo, cuesta bastante menos y, si comprás discos, la versión estándar con lectora es la más práctica.
+- **PS5 Slim:** la mejor opción para la mayoría. Juega todo el catálogo y, cuando cuesta menos que la Pro, la diferencia de precio se puede aprovechar en juegos. Si comprás discos, la versión estándar con lectora es la más práctica.
 - **PS5 Pro:** conviene si tenés tele 4K (mejor si es de 120 Hz), jugás muchos lanzamientos exigentes y valorás los 2 TB de almacenamiento. Si no se dan esas condiciones, estás pagando una diferencia que no vas a notar tanto.
 
 ## Productos recomendados
 
-Los precios cambian seguido, así que **confirmá el precio, la versión, el vendedor y el stock en la publicación** antes de comprar:
+Estos son los precios de contado que mostraba Mercado Libre el **09/12/2026**. **Pueden cambiar en cualquier momento**, así que revisalos antes de comprar:
 
-- [Sony PlayStation 5 Slim Digital blanca](https://www.mercadolibre.com.ar/consola-sony-playstation-5-slim-blanco-4k-825-gb-digital/p/MLA29001054) — Precio: confirmalo en la publicación
-- [Sony PlayStation 5 Pro CFI-7020 2 TB Digital blanca](https://www.mercadolibre.com.ar/sony-playstation-5-pro-pro-cfi-7020-2tb-digital-color-blanco-2024/p/MLA41975964) — Precio: confirmalo en la publicación
+- [PS5 Slim Digital 825 GB + GTA 6 (combo)](https://meli.la/1w13Dup) — $3.215.000 de contado (09/12/2026) · Vende: Tienda oficial Soy Gamer · Precio al momento de publicar
+- [Sony PlayStation 5 Pro CFI-7020 2 TB Digital blanca](https://meli.la/1zzwnEM) — $3.190.999 de contado (09/12/2026) · Vende: jlbdigital (MercadoLíder) · Precio al momento de publicar
 
-Por qué estas dos: son las versiones digitales de cada consola, así la comparación es pareja (ninguna trae lectora). En la **PS5 Slim Digital**, revisá cuánto almacenamiento trae la unidad que te venden. La **PS5 Pro CFI-7020** es el modelo de 2 TB.
+Ojo con el combo de la Slim: incluye el juego GTA 6, así que su precio no es comparable con el de la consola sola. Por qué estas dos: son las versiones digitales de cada consola, así la comparación es pareja (ninguna trae lectora). La **PS5 Slim Digital** de este combo trae 825 GB. La **PS5 Pro CFI-7020** es el modelo de 2 TB.
 
 *Este sitio puede recibir una comisión por compras realizadas a través de algunos enlaces, sin costo extra para vos.*
