@@ -945,24 +945,22 @@
   ],
   "parlante-karaoke-con-microfono-cual-conviene-comprar": [
     {
-      "producto": "JBL PartyBox Encore 2 con 2 micrófonos inalámbricos (negro)",
-      "precio_10_12_2026": "a confirmar (no verificado en ML; no publicado como precio de ML en el post). Referencia fuera de ML: jbl.com.ar (tienda oficial JBL Argentina) 10/12/2026 $1.199.999 (antes $1.539.999)",
-      "url": "https://www.mercadolibre.com.ar/parlante-portatil-jbl-partybox-jbl-encore-2/p/MLA60253157",
-      "pagina": "https://www.mercadolibre.com.ar/parlante-portatil-jbl-partybox-jbl-encore-2/p/MLA60253157",
-      "estado": "ML_LINK_PENDING",
-      "seller": "a confirmar (no visible sin navegador)",
-      "stock": "a confirmar",
-      "nota": "ML_LINK_PENDING: verificar en el navegador que el ganador sea Nuevo, tienda oficial o MercadoLíder, con stock y que incluya los 2 micrófonos (no confundir con Encore Essential); si no califica, elegir otra publicación de Encore 2 que sí. Generar meli.la con la barra de Afiliados y reemplazar url acá y en el post, agregando precio de contado del día. ML redirige curl a account-verification. Ficha (snippet WebSearch): Nuevo, +100 vendidos, 5.0 con 61 opiniones, 41% OFF. Specs oficiales jbl.com.ar: 100 W RMS, hasta 15 h, 2 mics inalámbricos digitales (10 h, alcance <=30 m), IPX4, BT 5.4, Auracast, entrada mic/guitarra, 6,4 kg, 31,95 x 33,86 x 26,3 cm."
+      "producto": "JBL PartyBox On-the-go 2 con micrófono y luces (negro)",
+      "precio_10_12_2026": "$699.999 de contado; ML lo marca antes a $1.292.999 (45% OFF)",
+      "url": "https://meli.la/1esAB3c",
+      "estado": "OK",
+      "seller": "Tienda oficial JBL",
+      "stock": "en stock",
+      "nota": "Reemplaza al producto premium original del post. Título publicación: \"Parlante Jbl Partybox On-the-go 2 Con Micrófono Y Luces Negro\". meli.la verificado con curl GET 10/12/2026: 301 a /social/fn20250910144059 con matt_tool=59878850. Specs publicación: 1 micrófono incluido (inalámbrico según fotos), 100 W RMS, 2 parlantes full-range estéreo, batería 15 h, carga 3,5 h, BT, luces. Ficha oficial JBL (specsheet versión 1 mic): 1 mic inalámbrico digital con eco, IPX4, manija y correa, aux + USB-C, BT 5.4, Auracast, 6,36 kg."
     },
     {
-      "producto": "Parlante karaoke Gadnic XBS12 (PARL0012) con micrófono, negro",
-      "precio_10_12_2026": "a confirmar (no verificado en ML; no publicado en el post)",
-      "url": "https://www.mercadolibre.com.ar/parlante-portatil-bluetooth-karaoke-gadnic-microfono-aux-usb-color-negro/p/MLA15485873",
-      "pagina": "https://www.mercadolibre.com.ar/parlante-portatil-bluetooth-karaoke-gadnic-microfono-aux-usb-color-negro/p/MLA15485873",
-      "estado": "ML_LINK_PENDING",
-      "seller": "a confirmar (ideal Tienda oficial Gadnic)",
-      "stock": "a confirmar",
-      "nota": "ML_LINK_PENDING: verificar Nuevo, tienda oficial o MercadoLíder, con stock; generar meli.la con la barra de Afiliados y reemplazar url acá y en el post, agregando precio de contado del día. Ficha (snippet WebSearch): Nuevo, +500 vendidos. Specs publicación ML: woofer 8\", 2450 W PMPO, 1 micrófono con cable, BT, USB/SD, aux 3,5 mm, entrada mic 6,5 mm/guitarra, batería 7,4 V 1800 mAh ~3 h, luces LED, control remoto, 24 x 35 x 18 cm."
+      "producto": "Parlante karaoke Oyitty X10 de 10\" con micrófono inalámbrico",
+      "precio_10_12_2026": "$145.200 de contado; ML lo marca antes a $220.000 (34% OFF)",
+      "url": "https://meli.la/26rf4YK",
+      "estado": "OK",
+      "seller": "MARKET247 (MercadoLíder)",
+      "stock": "en stock",
+      "nota": "Reemplaza al producto económico original del post. Título publicación: \"Parlante Portatil 10 Inalambrico Potente Bluetooth Karaoke\". meli.la verificado con curl GET 10/12/2026: 301 a /social/fn20250910144059 con matt_tool=59878850. Specs publicación: 1 micrófono inalámbrico incluido, 2 entradas de micrófono, woofer 10\", 50 W RMS (500 W PMPO), batería 12V 4.5Ah ~5-6 h según volumen, carga 6 h, BT, RCA, USB, SD, radio, efecto de voz, ruedas y manija, control remoto, 220V o batería; sin luces LED."
     }
   ]
 }

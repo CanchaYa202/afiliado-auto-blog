@@ -1,25 +1,27 @@
 ---
 title: "Parlante karaoke con micrófono: cuál conviene comprar para las fiestas (2026)"
-description: "¿JBL PartyBox o un parlante karaoke barato? Qué mirar (micrófonos, potencia real, batería y entradas) y dos opciones que convienen en Argentina."
+description: "¿JBL PartyBox o un parlante karaoke económico? Qué mirar (micrófonos, potencia real, batería y entradas) y dos opciones que convienen en Argentina: el JBL PartyBox On-the-go 2 y el Oyitty X10."
 date: 2026-12-10
 tags: ["tech", "guía de compra", "audio", "fiestas"]
-products: ["JBL PartyBox Encore 2", "Parlante karaoke Gadnic XBS12"]
+products: ["JBL PartyBox On-the-go 2", "Parlante karaoke Oyitty X10 de 10\""]
 ---
 
 Diciembre en Argentina es sinónimo de juntadas: la cena de fin de año del trabajo, Navidad con la familia, Año Nuevo en la terraza y algún cumpleaños en el medio. Y siempre aparece alguien que quiere cantar. Un **parlante karaoke con micrófono** resuelve la música y el show en un solo equipo, pero hay modelos de todos los precios y la diferencia no está solo en la marca. En esta guía te contamos qué mirar para no pagar de más (ni quedarte corto) y cuáles son las dos opciones que nos parecen más razonables hoy.
 
 ## La respuesta corta
 
-- **Si querés un equipo que dure años y suene bien en el patio o el quincho**, apuntá a un parlante de fiesta de marca con micrófonos inalámbricos, como el **JBL PartyBox Encore 2**. Trae dos micrófonos, batería larga y potencia real declarada en RMS.
-- **Si es para jugar en casa, con chicos o de vez en cuando**, un parlante karaoke económico como el **Gadnic XBS12** alcanza: trae micrófono (con cable), Bluetooth, luces y batería. Eso sí, ajustá las expectativas de potencia y autonomía.
+- **Si querés un equipo de marca que suene bien en el patio o el quincho**, apuntá a un parlante de fiesta como el **[JBL PartyBox On-the-go 2](https://meli.la/1esAB3c)**. Trae **un micrófono inalámbrico**, batería de hasta 15 horas y potencia declarada en RMS. Está a **$699.999 de contado (10/12/2026)**; ML lo marca antes a $1.292.999 (45% OFF). Vende: Tienda oficial JBL.
+- **Si es para jugar en casa, con chicos o de vez en cuando**, un parlante karaoke económico como el **[Oyitty X10 de 10"](https://meli.la/26rf4YK)** alcanza: trae **un micrófono inalámbrico**, woofer de 10", Bluetooth, ruedas y manija, y funciona con batería o enchufado. Está a **$145.200 de contado (10/12/2026)**; ML lo marca antes a $220.000 (34% OFF). Vende: MARKET247 (MercadoLíder).
 
 ## Qué mirar antes de comprar
 
-### 1. Micrófonos: cuántos, y si son inalámbricos
+### 1. Micrófonos: cuántos trae, si son inalámbricos y cuántas entradas tiene
 
-Es lo primero que define la experiencia. Con **dos micrófonos** se pueden hacer duetos y nadie se pelea por el turno. Los **inalámbricos** te dejan moverte por el living o el patio sin tropezar con cables; los **con cable** son más simples y no necesitan carga, pero te atan al parlante.
+Es lo primero que define la experiencia. Los **inalámbricos** te dejan moverte por el living o el patio sin tropezar con cables; los **con cable** son más simples y no necesitan carga, pero te atan al parlante.
 
-Fijate también si el micrófono tiene **batería propia** y cuánto dura: no sirve de mucho un parlante con 15 horas si el micrófono se apaga a mitad de la noche.
+Fijate **cuántos micrófonos vienen en la caja**. Muchas veces es uno solo, y si te gusta cantar a dúo vas a necesitar sumar otro. Para eso, mirá si el equipo tiene **entradas de micrófono** (o si acepta un segundo micrófono inalámbrico). Con **dos micrófonos** se pueden hacer duetos y nadie se pelea por el turno.
+
+Revisá también si el micrófono tiene **batería propia** y cuánto dura: no sirve de mucho un parlante con 15 horas si el micrófono se apaga a mitad de la noche.
 
 ### 2. Potencia: RMS no es lo mismo que PMPO
 
@@ -37,50 +39,58 @@ Además de Bluetooth, sirven:
 
 - **Entrada para micrófono o guitarra (6,3/6,5 mm):** para sumar un micrófono propio o tocar en vivo.
 - **USB o micro SD:** para reproducir música sin depender del celular.
-- **Auxiliar 3,5 mm:** para conectar una notebook o una tele.
+- **Auxiliar 3,5 mm o RCA:** para conectar una notebook o una tele.
 - **Conexión entre parlantes:** algunos modelos se pueden emparejar con otro igual para sonido estéreo o para cubrir más espacio.
 
 ### 5. Controles de voz y efectos
 
-Los controles de **eco, graves y agudos** para el micrófono hacen mucha diferencia en cómo suena la voz.
+Los controles de **eco, graves y agudos** para el micrófono, o los efectos de voz, hacen mucha diferencia en cómo suena cuando cantás.
 
-### 6. Tamaño, peso y resistencia
+### 6. Tamaño, peso y traslado
 
-Un parlante de fiesta grande suena más, pero también pesa más. Si lo vas a llevar a la costa o a la casa de un amigo, mirá el **peso** y que tenga **manija**. Para el patio, un grado de protección contra salpicaduras (por ejemplo **IPX4**) te da tranquilidad si se cae un vaso.
+Un parlante de fiesta grande suena más, pero también pesa más. Si lo vas a llevar a la costa o a la casa de un amigo, mirá el **peso** y que tenga **manija**, **correa** o **ruedas**. Para el patio, un grado de protección contra salpicaduras (por ejemplo **IPX4**) te da tranquilidad si se cae un vaso.
 
 ## Las dos opciones que recomendamos
 
-### JBL PartyBox Encore 2: el que conviene si lo vas a usar mucho
+### JBL PartyBox On-the-go 2: el de marca para usar mucho
 
-Según la ficha oficial de JBL Argentina, el **PartyBox Encore 2** tiene:
+Según la publicación de Mercado Libre, el **[JBL PartyBox On-the-go 2](https://meli.la/1esAB3c)** tiene:
 
 - **100 W RMS** de potencia.
-- **Hasta 15 horas** de reproducción (según JBL, la batería se puede reemplazar).
-- **Dos micrófonos inalámbricos digitales** incluidos, con controles de **eco, graves y agudos**, hasta **10 horas** de uso y alcance de hasta 30 metros.
-- Protección **IPX4** contra salpicaduras.
-- **Bluetooth 5.4**, entradas **auxiliar y USB-C**, y **entrada de micrófono/guitarra**.
-- **Auracast**, para combinarlo con otro parlante compatible y tener sonido estéreo.
-- Luces sincronizadas con la música y app JBL PartyBox.
-- **6,4 kg** de peso y unos 32 x 34 x 26 cm.
+- **2 parlantes full-range estéreo**.
+- **Batería de hasta 15 horas**, con carga completa en **3,5 horas**.
+- **1 micrófono incluido**; en las fotos de la publicación se ve inalámbrico.
+- **Bluetooth** y **luces**.
 
-**Para quién es:** para quien hace juntadas seguido, tiene patio o quincho, y quiere un equipo que sirva tanto para karaoke como para musicalizar una fiesta. Que traiga dos micrófonos inalámbricos de fábrica es un diferencial real.
+La ficha oficial de JBL de la versión con un micrófono coincide en lo principal y suma algunos datos, **según JBL**:
 
-**A tener en cuenta:** no es barato. Como referencia, la tienda oficial de JBL Argentina lo publicaba el 10/12/2026 a $1.199.999 (oferta, con precio anterior de $1.539.999). En Mercado Libre **consultá el precio actual**: puede variar según el vendedor. Ojo también con no confundirlo con el **PartyBox Encore Essential**, que es otra versión: fijate en la publicación que diga "Encore 2" y que incluya los dos micrófonos.
+- El micrófono incluido es **inalámbrico digital**, con **eco** incorporado, y tiene un alcance de hasta **30 metros**.
+- Es **IPX4** (resistente a salpicaduras) y trae **manija y correa de hombro** para llevarlo.
+- Tiene entradas **auxiliar y USB-C**, Bluetooth 5.4, **Auracast** para conectarlo con otros parlantes JBL compatibles y app JBL PartyBox.
+- Pesa **6,36 kg**.
 
-### Gadnic XBS12: la alternativa barata para jugar en casa
+**Precio:** $699.999 de contado (10/12/2026). ML lo marca antes a $1.292.999 (45% OFF). Vende: Tienda oficial JBL.
 
-El **parlante karaoke Gadnic XBS12** es un equipo económico pensado para uso hogareño. Según la publicación de Mercado Libre:
+**Para quién es:** para quien hace juntadas seguido, tiene patio o quincho, y quiere un equipo de marca que sirva tanto para karaoke como para musicalizar una fiesta.
 
-- **Woofer de 8 pulgadas** y potencia declarada de **2450 W PMPO** (ver arriba: no es potencia RMS).
-- **Un micrófono con cable** incluido, con regulador de volumen de micrófono, graves y agudos.
-- **Bluetooth**, **USB/SD**, entrada **auxiliar 3,5 mm** y entrada de **micrófono de 6,5 mm** (también para guitarra).
-- **Batería de litio de 1800 mAh**, con unas **3 horas** de uso aproximado, y opción de usarlo enchufado.
-- **Luces LED**, **control remoto**, función **grabar** y botón de prioridad de micrófono.
-- Medidas de unos 24 x 35 x 18 cm.
+**A tener en cuenta:** esta publicación trae **un solo micrófono**, no dos. Si querés cantar a dúo, vas a tener que sumar otro micrófono: según JBL hay un micrófono inalámbrico compatible que se vende por separado.
 
-**Para quién es:** para cumpleaños infantiles, karaoke en el living o como primer equipo si no querés gastar mucho. Por precio, suele estar muy por debajo de un parlante de fiesta de marca (consultá el precio actual en la publicación).
+### Oyitty X10 de 10": la alternativa económica para jugar en casa
 
-**A tener en cuenta:** el micrófono es con cable y viene uno solo, así que para duetos tenés que sumar otro micrófono. Las 3 horas de batería alcanzan para un rato, no para toda la noche: si la fiesta es larga, dejalo enchufado.
+El **[parlante karaoke Oyitty X10 de 10"](https://meli.la/26rf4YK)** es un equipo económico pensado para uso hogareño. Según la publicación de Mercado Libre:
+
+- **Woofer de 10 pulgadas** y potencia declarada de **50 W RMS** (500 W PMPO).
+- **Un micrófono inalámbrico incluido** y **2 entradas de micrófono**.
+- **Bluetooth**, **RCA**, **USB** y **SD**, además de **radio**.
+- **Batería de 12V 4.5Ah**, con unas **5 a 6 horas** de uso según el volumen y unas **6 horas** de carga. También se puede usar enchufado a **220V**.
+- **Efecto de voz**, **control remoto**, **ruedas y manija** para trasladarlo.
+- La publicación aclara que **no tiene luces LED**.
+
+**Precio:** $145.200 de contado (10/12/2026). ML lo marca antes a $220.000 (34% OFF). Vende: MARKET247 (MercadoLíder).
+
+**Para quién es:** para cumpleaños infantiles, karaoke en el living o como primer equipo si no querés gastar mucho. Las ruedas y la manija ayudan a moverlo de un ambiente a otro.
+
+**A tener en cuenta:** viene **un solo micrófono**, pero tiene **2 entradas de micrófono**, así que para duetos podés sumar otro. Tampoco tiene luces, si eso es importante para la fiesta. Y como en cualquier equipo de este segmento, fijate en la potencia RMS y no en el PMPO.
 
 ## ¿Y los micrófonos con parlante incorporado?
 
@@ -95,14 +105,14 @@ En Mercado Libre vas a ver muchos **micrófonos karaoke con parlante adentro** (
 
 ## Veredicto: cuál conviene
 
-- **JBL PartyBox Encore 2:** la opción para quien hace juntadas seguido y quiere un equipo completo, con dos micrófonos inalámbricos, 15 horas de batería y potencia real.
-- **Gadnic XBS12:** la opción económica para karaoke en casa o con chicos, aceptando un micrófono con cable y poca autonomía.
+- **JBL PartyBox On-the-go 2:** la opción de marca para quien hace juntadas seguido y quiere un equipo con micrófono inalámbrico, hasta 15 horas de batería, potencia real declarada y protección contra salpicaduras.
+- **Oyitty X10 de 10":** la opción económica para karaoke en casa o con chicos, con micrófono inalámbrico, woofer de 10", 2 entradas de micrófono y ruedas, aceptando que no tiene luces.
 
 ## Productos recomendados
 
 Los precios cambian seguido, así que **confirmá el precio, el vendedor y el stock en la publicación** antes de comprar:
 
-- [JBL PartyBox Encore 2 con 2 micrófonos inalámbricos](https://www.mercadolibre.com.ar/parlante-portatil-jbl-partybox-jbl-encore-2/p/MLA60253157) — Precio: confirmalo en la publicación
-- [Parlante karaoke Gadnic XBS12 con micrófono](https://www.mercadolibre.com.ar/parlante-portatil-bluetooth-karaoke-gadnic-microfono-aux-usb-color-negro/p/MLA15485873) — Precio: confirmalo en la publicación
+- [JBL PartyBox On-the-go 2 con micrófono y luces (negro)](https://meli.la/1esAB3c) — $699.999 de contado (10/12/2026) · Vende: Tienda oficial JBL · Precio al momento de publicar
+- [Parlante karaoke Oyitty X10 de 10" con micrófono inalámbrico](https://meli.la/26rf4YK) — $145.200 de contado (10/12/2026) · Vende: MARKET247 (MercadoLíder) · Precio al momento de publicar
 
 *Este sitio puede recibir una comisión por compras realizadas a través de algunos enlaces, sin costo extra para vos.*
