@@ -942,5 +942,27 @@
       "stock": "en stock",
       "nota": "Verificado en el navegador el 09/12/2026: PS5 Pro CFI-7020 2 TB Digital blanca, Nuevo, en stock, jlbdigital (MercadoLíder), $3.190.999 de contado, sin precio tachado. meli.la generado con la barra de Afiliados; curl GET 301 a /social con matt_tool=59878850. Specs Sony: 16,7 TFLOPS, 16 GB GDDR6 576 GB/s + 2 GB DDR5, Wi-Fi 7, sin lectora (CFI-ZDD1 aparte)."
     }
+  ],
+  "parlante-karaoke-con-microfono-cual-conviene-comprar": [
+    {
+      "producto": "JBL PartyBox Encore 2 con 2 micrófonos inalámbricos (negro)",
+      "precio_10_12_2026": "a confirmar (no verificado en ML; no publicado como precio de ML en el post). Referencia fuera de ML: jbl.com.ar (tienda oficial JBL Argentina) 10/12/2026 $1.199.999 (antes $1.539.999)",
+      "url": "https://www.mercadolibre.com.ar/parlante-portatil-jbl-partybox-jbl-encore-2/p/MLA60253157",
+      "pagina": "https://www.mercadolibre.com.ar/parlante-portatil-jbl-partybox-jbl-encore-2/p/MLA60253157",
+      "estado": "ML_LINK_PENDING",
+      "seller": "a confirmar (no visible sin navegador)",
+      "stock": "a confirmar",
+      "nota": "ML_LINK_PENDING: verificar en el navegador que el ganador sea Nuevo, tienda oficial o MercadoLíder, con stock y que incluya los 2 micrófonos (no confundir con Encore Essential); si no califica, elegir otra publicación de Encore 2 que sí. Generar meli.la con la barra de Afiliados y reemplazar url acá y en el post, agregando precio de contado del día. ML redirige curl a account-verification. Ficha (snippet WebSearch): Nuevo, +100 vendidos, 5.0 con 61 opiniones, 41% OFF. Specs oficiales jbl.com.ar: 100 W RMS, hasta 15 h, 2 mics inalámbricos digitales (10 h, alcance <=30 m), IPX4, BT 5.4, Auracast, entrada mic/guitarra, 6,4 kg, 31,95 x 33,86 x 26,3 cm."
+    },
+    {
+      "producto": "Parlante karaoke Gadnic XBS12 (PARL0012) con micrófono, negro",
+      "precio_10_12_2026": "a confirmar (no verificado en ML; no publicado en el post)",
+      "url": "https://www.mercadolibre.com.ar/parlante-portatil-bluetooth-karaoke-gadnic-microfono-aux-usb-color-negro/p/MLA15485873",
+      "pagina": "https://www.mercadolibre.com.ar/parlante-portatil-bluetooth-karaoke-gadnic-microfono-aux-usb-color-negro/p/MLA15485873",
+      "estado": "ML_LINK_PENDING",
+      "seller": "a confirmar (ideal Tienda oficial Gadnic)",
+      "stock": "a confirmar",
+      "nota": "ML_LINK_PENDING: verificar Nuevo, tienda oficial o MercadoLíder, con stock; generar meli.la con la barra de Afiliados y reemplazar url acá y en el post, agregando precio de contado del día. Ficha (snippet WebSearch): Nuevo, +500 vendidos. Specs publicación ML: woofer 8\", 2450 W PMPO, 1 micrófono con cable, BT, USB/SD, aux 3,5 mm, entrada mic 6,5 mm/guitarra, batería 7,4 V 1800 mAh ~3 h, luces LED, control remoto, 24 x 35 x 18 cm."
+    }
   ]
 }
