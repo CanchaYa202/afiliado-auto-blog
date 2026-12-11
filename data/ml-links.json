@@ -966,23 +966,25 @@
   "poco-x8-pro-vs-motorola-edge-70-fusion-cual-conviene": [
     {
       "producto": "Xiaomi Poco X8 Pro 8 GB / 256 GB, verde (versión global)",
-      "precio_11_12_2026": "a confirmar (no verificado en ML; no publicado en el post). Referencia fuera de ML: soloprecio.com.ar 11/12/2026, 8/256 desde $847.000 (VentaConcretada)",
-      "url": "https://www.mercadolibre.com.ar/celular-xiaomi-poco-x8-pro-8gb-ram-256gb-rom-dual-sim-659-amoled-dimensity-8500-ultra-green/p/MLA66896529",
+      "precio_11_12_2026": "no publicado (sin oferta de tienda oficial o MercadoLíder verificada al 11/12)",
+      "url": "https://listado.mercadolibre.com.ar/poco-x8-pro_NoIndex_True_Tienda_all",
       "pagina": "https://www.mercadolibre.com.ar/celular-xiaomi-poco-x8-pro-8gb-ram-256gb-rom-dual-sim-659-amoled-dimensity-8500-ultra-green/p/MLA66896529",
-      "estado": "ML_LINK_PENDING",
-      "seller": "a confirmar (snippet WebSearch: bareydigital, +1000 ventas; MercadoLíder según otra publicación del mismo vendedor)",
+      "estado": "sin_link_afiliado",
+      "seller": "sin vendedor calificado verificado al 11/12",
       "stock": "a confirmar (snippet: stock disponible)",
-      "nota": "ML_LINK_PENDING: verificar en el navegador Nuevo, vendedor MercadoLíder o tienda oficial, con stock, y meses de garantía (es versión global importada, sin tienda oficial Xiaomi). Confirmar si incluye cargador. Generar meli.la con la barra de Afiliados y reemplazar url acá y en el post, agregando precio de contado del día. ML redirige curl a captcha/web-risk-verification. Alternativa: MLA67646524 (blanco 8/256, bareydigital MercadoLíder, 2 disponibles). Specs (mi.com/GSMArena): Dimensity 8500-Ultra, 6,59\" AMOLED 1.5K 120 Hz 3500 nits, 50 MP IMX882 OIS + 8 MP UW, frontal 20 MP, 6500 mAh, 100 W, IP68 (IP69/IP69K según versión), marco aluminio, ~201 g, 8,4 mm, dual nano-SIM, Android 16 HyperOS 3."
+      "nota": "Sin link de afiliado: no se pudo verificar un meli.la que apunte a una oferta de tienda oficial o MercadoLíder. Las ofertas por defecto del catálogo son de vendedores no calificados; Tienda oficial Dreemo tiene 1 unidad a $1.299.999 pero no se pudo confirmar que el link compartido apunte a ella. El post enlaza el listado de ML filtrado por tiendas oficiales (no es link de afiliado). Es versión global importada: revisar vendedor y garantía. Specs (mi.com/GSMArena): Dimensity 8500-Ultra, 6,59\" AMOLED 1.5K 120 Hz 3500 nits, 50 MP IMX882 OIS + 8 MP UW, frontal 20 MP, 6500 mAh, 100 W, IP68 (IP69/IP69K según versión), marco aluminio, ~201 g, 8,4 mm, dual nano-SIM, Android 16 HyperOS 3."
     },
     {
       "producto": "Motorola Edge 70 Fusion 12 GB / 256 GB, Pantone Country Air",
-      "precio_11_12_2026": "a confirmar (no verificado en ML; no publicado en el post). Snippet ML: 23% OFF. Precio de lanzamiento oficial Motorola AR (02/2026): $899.999",
-      "url": "https://www.mercadolibre.com.ar/motorola-edge-70-fusion-12-256gb-dual-sim-country-air/p/MLA80106770",
+      "precio_11_12_2026": "$1.095.622 (Tienda oficial Mercado Libre; ML antes $1.299.999)",
+      "url": "https://meli.la/1n3Gb43",
       "pagina": "https://www.mercadolibre.com.ar/motorola-edge-70-fusion-12-256gb-dual-sim-country-air/p/MLA80106770",
-      "estado": "ML_LINK_PENDING",
-      "seller": "a confirmar (snippet WebSearch: Tienda oficial Mercado Libre, Full)",
+      "estado": "ok",
+      "seller": "Tienda oficial Mercado Libre",
       "stock": "a confirmar (snippet: +50 disponibles)",
-      "nota": "ML_LINK_PENDING: verificar Nuevo, tienda oficial, con stock; generar meli.la con la barra de Afiliados y reemplazar url acá y en el post, agregando precio de contado del día. La sección 'Lo que tenés que saber' de la publicación dice Dimensity 6020+ (error de la ficha; Motorola declara Snapdragon 7s Gen 3). Alternativa: MLA66526630 (8/256 azul, Tienda oficial GAME SENSE). Specs Motorola AR: Snapdragon 7s Gen 3, 6,78\" Extreme AMOLED curva 1.5K 144 Hz 5200 nits, 50 MP LYTIA 710 OIS + 13 MP UW/macro, frontal 32 MP 4K, 5200 mAh, 68 W, IP68/IP69 + MIL-STD-810H, Gorilla Glass 7i, 177 g, 7,21 mm, nano-SIM + eSIM, Android 16."
+      "nota": "meli.la/1n3Gb43 verificado con curl: 301 a /social/fn20250910144059 con matt_tool=59878850 (11/12). Oferta compartida: Tienda oficial Mercado Libre, Nuevo, $1.095.622 de contado, ML lo marca antes a $1.299.999, 12 meses de garantía de fábrica. La sección 'Lo que tenés que saber' de la publicación dice Dimensity 6020+ (error de la ficha; Motorola declara Snapdragon 7s Gen 3). Specs Motorola AR: Snapdragon 7s Gen 3, 6,78\" Extreme AMOLED curva 1.5K 144 Hz 5200 nits, 50 MP LYTIA 710 OIS + 13 MP UW/macro, frontal 32 MP 4K, 5200 mAh, 68 W, IP68/IP69 + MIL-STD-810H, Gorilla Glass 7i, 177 g, 7,21 mm, nano-SIM + eSIM, Android 16.",
+      "condicion": "Nuevo",
+      "garantia": "12 meses de garantía de fábrica"
     }
   ]
 }

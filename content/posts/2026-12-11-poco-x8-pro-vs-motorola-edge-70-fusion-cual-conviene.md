@@ -101,7 +101,7 @@ Nuestra recomendación general: para la mayoría de la gente que usa el celular 
 
 Los precios cambian seguido, así que **confirmá el precio, el vendedor y el stock en la publicación** antes de comprar:
 
-- [Xiaomi Poco X8 Pro 8 GB / 256 GB, verde (versión global)](https://www.mercadolibre.com.ar/celular-xiaomi-poco-x8-pro-8gb-ram-256gb-rom-dual-sim-659-amoled-dimensity-8500-ultra-green/p/MLA66896529) — Precio: confirmalo en la publicación
-- [Motorola Edge 70 Fusion 12 GB / 256 GB, Pantone Country Air](https://www.mercadolibre.com.ar/motorola-edge-70-fusion-12-256gb-dual-sim-country-air/p/MLA80106770) — Precio: confirmalo en la publicación
+- [Xiaomi Poco X8 Pro 8 GB / 256 GB (versión global): ver publicaciones en tiendas oficiales en Mercado Libre](https://listado.mercadolibre.com.ar/poco-x8-pro_NoIndex_True_Tienda_all) — sin oferta de tienda oficial o MercadoLíder verificada al 11/12: revisá vendedor y garantía antes de comprar (es versión global importada)
+- [Motorola Edge 70 Fusion 12 GB / 256 GB, Pantone Country Air](https://meli.la/1n3Gb43) — $1.095.622 en Tienda oficial Mercado Libre al 11/12 (ML lo marca antes a $1.299.999). Precio al momento de publicar.
 
 *Este sitio puede recibir una comisión por compras realizadas a través de algunos enlaces, sin costo extra para vos.*
