@@ -990,25 +990,25 @@
   "perfumes-arabes-para-regalar-lattafa-armaf-al-haramain-cual-conviene": [
     {
       "producto": "Lattafa Khamrah EDP 100 ml",
-      "precio_12_12_2026": "no publicado (precio no legible: ML bloquea curl/WebFetch con verificación de cuenta)",
-      "url": "https://www.mercadolibre.com.ar/lattafa-khamrah-edp-100ml/p/MLA47815850",
+      "precio_12_12_2026": "$107.941,50 contado (ML antes $126.990)",
+      "url": "https://meli.la/2E9SYpi",
       "pagina": "https://www.mercadolibre.com.ar/lattafa-khamrah-edp-100ml/p/MLA47815850",
-      "estado": "ML_LINK_PENDING",
-      "seller": "IMPORTADOSZONANORTE (MercadoLíder Platinum, según snippet de búsqueda)",
-      "stock": "a confirmar (snippet: 2 disponibles)",
+      "estado": "OK",
+      "seller": "LATTAFa_OFICIAL (MercadoLíder)",
+      "stock": "25 disponibles",
       "condicion": "Nuevo",
-      "nota": "ML_LINK_PENDING: generar meli.la en el generador oficial apuntando a la oferta de IMPORTADOSZONANORTE (u otra tienda oficial/MercadoLíder) y reemplazar la URL de la página de producto en el post. Datos leídos de snippets de búsqueda 12/12: +100 vendidos, 4.8 (26). Ficha: EDP 100 ml, Emiratos Árabes Unidos, notas bergamota, canela, dátiles, nuez moscada, praliné, haba tonka, tuberosa, vainilla. Se descartó MLA22845568 (más opiniones) porque su mejor oferta según Precialo es USBELMONTUSAARF con envío internacional."
+      "nota": "Oferta por defecto de /p/MLA47815850 sin stock; link generado desde publicación suelta de LATTAFa_OFICIAL. Tarjeta: Perfume Unisex Lattafa Khamrah Edp 100 Ml."
     },
     {
       "producto": "Armaf Club de Nuit Intense Man EDT 105 ml",
-      "precio_12_12_2026": "no publicado (precio no legible: ML bloquea curl/WebFetch con verificación de cuenta)",
-      "url": "https://www.mercadolibre.com.ar/armaf-club-de-nuit-intense-man-105ml/p/MLA7917167",
-      "pagina": "https://www.mercadolibre.com.ar/armaf-club-de-nuit-intense-man-105ml/p/MLA7917167",
-      "estado": "ML_LINK_PENDING",
-      "seller": "Scents of the Royals (MercadoLíder Platinum, según snippet de búsqueda)",
-      "stock": "a confirmar (snippet: stock disponible)",
+      "precio_12_12_2026": "$52.931 contado (sin precio anterior)",
+      "url": "https://meli.la/1Kzao7X",
+      "pagina": "https://www.mercadolibre.com.ar/perfume-armaf-club-de-nuit-intense-men-105ml/p/MLA49538948",
+      "estado": "OK",
+      "seller": "gardenfume1 (MercadoLíder)",
+      "stock": "1 disponible",
       "condicion": "Nuevo",
-      "nota": "ML_LINK_PENDING: generar meli.la en el generador oficial apuntando a la oferta de Scents of the Royals y reemplazar la URL en el post. Snippet 12/12: +50 mil vendidos, 4.7 (39146 opiniones), envío gratis, hace Factura A. Ficha: EDT 105 ml, 2015, notas limón, piña, bergamota, grosella negra / abedul, jazmín, rosa / almizcle, ámbar, pachulí, vainilla."
+      "nota": "Default de /p/MLA7917167 no calificaba (saboundjianjavier). Link desde default de /p/MLA49538948. Tarjeta: Perfume Armaf Club De Nuit Intense Men 105ml, $52.931."
     }
   ]
 }

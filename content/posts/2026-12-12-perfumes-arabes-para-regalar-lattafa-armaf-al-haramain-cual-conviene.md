@@ -6,12 +6,12 @@ tags: ["cuidado personal", "guía de compra", "regalos", "navidad"]
 products: ["Lattafa Khamrah EDP 100 ml", "Armaf Club de Nuit Intense Man EDT 105 ml"]
 ---
 
-Si estás buscando un regalo para Navidad o Reyes, seguro te cruzaste con los **perfumes árabes**: Lattafa, Armaf, Al Haramain y compañía están en todos lados, desde TikTok hasta las publicaciones más vendidas de Mercado Libre. La promesa es tentadora: frascos grandes, aromas intensos y un perfil parecido al de fragancias de diseñador o de nicho que cuestan varias veces más. Pero ¿valen la pena? ¿Cuál conviene regalar? Y, sobre todo, ¿cómo hacés para no terminar comprando una falsificación? Acá te lo contamos sin vueltas.
+Si estás buscando un regalo para Navidad o Reyes, seguro te cruzaste con los **perfumes árabes**: Lattafa, Armaf, Al Haramain y compañía están en todos lados, desde TikTok hasta Mercado Libre. La promesa es tentadora: frascos grandes, aromas intensos y un perfil parecido al de fragancias de diseñador o de nicho que cuestan varias veces más. Pero ¿valen la pena? ¿Cuál conviene regalar? Y, sobre todo, ¿cómo hacés para no terminar comprando una falsificación? Acá te lo contamos sin vueltas.
 
 ## La respuesta corta
 
-- **Si querés un regalo unisex, dulce y especiado**, el **[Lattafa Khamrah EDP 100 ml](https://www.mercadolibre.com.ar/lattafa-khamrah-edp-100ml/p/MLA47815850)** es de los más populares: es Eau de Parfum, lanzado en 2022, con notas de canela, dátiles, praliné y vainilla. Ideal para alguien a quien le gustan los aromas "golosos".
-- **Si es para un hombre y buscás algo más fresco y versátil**, el **[Armaf Club de Nuit Intense Man EDT 105 ml](https://www.mercadolibre.com.ar/armaf-club-de-nuit-intense-man-105ml/p/MLA7917167)** es un clásico desde 2015: abre con limón, piña y bergamota y termina en almizcle, ámbar y pachulí. Su publicación en Mercado Libre supera los 50 mil vendidos.
+- **Si querés un regalo unisex, dulce y especiado**, el **[Lattafa Khamrah EDP 100 ml](https://meli.la/2E9SYpi)** es de los más populares: es Eau de Parfum, lanzado en 2022, con notas de canela, dátiles, praliné y vainilla. Ideal para alguien a quien le gustan los aromas "golosos".
+- **Si es para un hombre y buscás algo más fresco y versátil**, el **[Armaf Club de Nuit Intense Man EDT 105 ml](https://meli.la/1Kzao7X)** es un clásico desde 2015: abre con limón, piña y bergamota y termina en almizcle, ámbar y pachulí.
 
 Los precios cambian mucho de un día para el otro (y entre vendedores), así que **revisá el precio actualizado en cada publicación** antes de decidir.
 
@@ -64,14 +64,14 @@ Muchas perfumerías venden **decants** (muestras de 5 o 10 ml): sirven para sabe
 - **Tipo:** Eau de Parfum, 100 ml, lanzado en 2022.
 - **Notas (según la ficha):** salida de canela, nuez moscada y bergamota; corazón de dátiles, praliné y nardo; fondo de vainilla, haba tonka y ámbar, entre otras.
 - **Para quién:** alguien a quien le gusten los aromas dulces, cálidos e intensos, para salir de noche o para los meses fríos.
-- **Ojo:** en la publicación que elegimos el vendedor (IMPORTADOSZONANORTE, MercadoLíder Platinum) tenía pocas unidades disponibles, así que confirmá el stock.
+- **Dónde:** la publicación que elegimos la vende LATTAFa_OFICIAL (MercadoLíder).
 
 ### Armaf Club de Nuit Intense Man EDT 105 ml: el clásico masculino
 
 - **Tipo:** Eau de Toilette, 105 ml, lanzado en 2015.
 - **Notas (según la ficha):** salida de limón, piña, bergamota y grosella negra; corazón de abedul, jazmín y rosa; fondo de almizcle, ámbar, pachulí y vainilla.
 - **Para quién:** un hombre que quiera un perfume versátil para el trabajo y las salidas, con un perfil frutal-amaderado que se usa todo el año.
-- **Dato:** la publicación tiene más de 50 mil vendidos y una calificación de 4,7 sobre 5 con más de 39 mil opiniones. Vende Scents of the Royals (MercadoLíder Platinum).
+- **Dónde:** la publicación que elegimos la vende gardenfume1 (MercadoLíder).
 
 ## Veredicto: cuál conviene
 
@@ -83,7 +83,7 @@ Y sea cual sea tu elección: **nuevo, sellado y de un vendedor confiable**.
 
 Los precios cambian seguido, así que **confirmá el precio, el vendedor y el stock en la publicación** antes de comprar:
 
-- [Lattafa Khamrah EDP 100 ml](https://www.mercadolibre.com.ar/lattafa-khamrah-edp-100ml/p/MLA47815850) — Vende: IMPORTADOSZONANORTE (MercadoLíder Platinum) · Precio a confirmar en la publicación
-- [Armaf Club de Nuit Intense Man EDT 105 ml](https://www.mercadolibre.com.ar/armaf-club-de-nuit-intense-man-105ml/p/MLA7917167) — Vende: Scents of the Royals (MercadoLíder Platinum) · Precio a confirmar en la publicación
+- [Lattafa Khamrah EDP 100 ml](https://meli.la/2E9SYpi) — Vende: LATTAFa_OFICIAL (MercadoLíder) · $107.941,50 de contado al 12/12/2026 (ML lo marca antes a $126.990)
+- [Armaf Club de Nuit Intense Man EDT 105 ml](https://meli.la/1Kzao7X) — Vende: gardenfume1 (MercadoLíder) · $52.931 de contado al 12/12/2026
 
 *Este sitio puede recibir una comisión por compras realizadas a través de algunos enlaces, sin costo extra para vos.*
