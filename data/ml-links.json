@@ -986,5 +986,29 @@
       "condicion": "Nuevo",
       "garantia": "12 meses de garantía de fábrica"
     }
+  ],
+  "perfumes-arabes-para-regalar-lattafa-armaf-al-haramain-cual-conviene": [
+    {
+      "producto": "Lattafa Khamrah EDP 100 ml",
+      "precio_12_12_2026": "no publicado (precio no legible: ML bloquea curl/WebFetch con verificación de cuenta)",
+      "url": "https://www.mercadolibre.com.ar/lattafa-khamrah-edp-100ml/p/MLA47815850",
+      "pagina": "https://www.mercadolibre.com.ar/lattafa-khamrah-edp-100ml/p/MLA47815850",
+      "estado": "ML_LINK_PENDING",
+      "seller": "IMPORTADOSZONANORTE (MercadoLíder Platinum, según snippet de búsqueda)",
+      "stock": "a confirmar (snippet: 2 disponibles)",
+      "condicion": "Nuevo",
+      "nota": "ML_LINK_PENDING: generar meli.la en el generador oficial apuntando a la oferta de IMPORTADOSZONANORTE (u otra tienda oficial/MercadoLíder) y reemplazar la URL de la página de producto en el post. Datos leídos de snippets de búsqueda 12/12: +100 vendidos, 4.8 (26). Ficha: EDP 100 ml, Emiratos Árabes Unidos, notas bergamota, canela, dátiles, nuez moscada, praliné, haba tonka, tuberosa, vainilla. Se descartó MLA22845568 (más opiniones) porque su mejor oferta según Precialo es USBELMONTUSAARF con envío internacional."
+    },
+    {
+      "producto": "Armaf Club de Nuit Intense Man EDT 105 ml",
+      "precio_12_12_2026": "no publicado (precio no legible: ML bloquea curl/WebFetch con verificación de cuenta)",
+      "url": "https://www.mercadolibre.com.ar/armaf-club-de-nuit-intense-man-105ml/p/MLA7917167",
+      "pagina": "https://www.mercadolibre.com.ar/armaf-club-de-nuit-intense-man-105ml/p/MLA7917167",
+      "estado": "ML_LINK_PENDING",
+      "seller": "Scents of the Royals (MercadoLíder Platinum, según snippet de búsqueda)",
+      "stock": "a confirmar (snippet: stock disponible)",
+      "condicion": "Nuevo",
+      "nota": "ML_LINK_PENDING: generar meli.la en el generador oficial apuntando a la oferta de Scents of the Royals y reemplazar la URL en el post. Snippet 12/12: +50 mil vendidos, 4.7 (39146 opiniones), envío gratis, hace Factura A. Ficha: EDT 105 ml, 2015, notas limón, piña, bergamota, grosella negra / abedul, jazmín, rosa / almizcle, ámbar, pachulí, vainilla."
+    }
   ]
 }
