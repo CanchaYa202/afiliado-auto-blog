@@ -1010,5 +1010,27 @@
       "condicion": "Nuevo",
       "nota": "Default de /p/MLA7917167 no calificaba (saboundjianjavier). Link desde default de /p/MLA49538948. Tarjeta: Perfume Armaf Club De Nuit Intense Men 105ml, $52.931."
     }
+  ],
+  "silla-gamer-vs-silla-de-oficina-ergonomica-cual-conviene": [
+    {
+      "producto": "Silla gamer Corsair TC100 Relaxed (tela, negro/gris) CF-9010052-WW",
+      "precio_13_12_2026": "a confirmar (no verificado en ML; no publicado en el post). Snippet WebSearch: 7% OFF",
+      "url": "https://www.mercadolibre.com.ar/silla-gamer-corsair-tc100-relaxed-textil-grisnegro-color-negro/p/MLA23863834",
+      "pagina": "https://www.mercadolibre.com.ar/silla-gamer-corsair-tc100-relaxed-textil-grisnegro-color-negro/p/MLA23863834",
+      "estado": "ML_LINK_PENDING",
+      "seller": "a confirmar (snippet WebSearch no muestra vendedor de la oferta por defecto)",
+      "stock": "a confirmar",
+      "nota": "ML_LINK_PENDING: verificar en el navegador Nuevo, vendedor MercadoLíder o tienda oficial, con stock y garantía; generar meli.la con la barra de Afiliados y reemplazar url acá y en el post, agregando precio de contado del día. ML redirige curl/WebFetch a login/account-verification. Snippet ficha: Nuevo, +500 vendidos, 4.9 (156 opiniones). Specs (ficha/descripción Corsair): tela perforada, reclina 90°-160°, apoyabrazos 2D, almohadón lumbar + almohada cervical, 120 kg, usuario hasta 188 cm, pistón clase 4. Alternativa: variante negro/negro CF-9010051-WW."
+    },
+    {
+      "producto": "Silla de oficina ergonómica Dyvan 259 (malla, negro)",
+      "precio_13_12_2026": "a confirmar (no verificado en ML; no publicado en el post). Snippet WebSearch: 59% OFF",
+      "url": "https://www.mercadolibre.com.ar/silla-sillon-oficina-ergonomica-escritorio-pc-dyvan-259-negro-goma/p/MLA65899328",
+      "pagina": "https://www.mercadolibre.com.ar/silla-sillon-oficina-ergonomica-escritorio-pc-dyvan-259-negro-goma/p/MLA65899328",
+      "estado": "ML_LINK_PENDING",
+      "seller": "a confirmar (snippet WebSearch: Tienda oficial de Dyvan)",
+      "stock": "a confirmar",
+      "nota": "ML_LINK_PENDING: verificar Nuevo, tienda oficial Dyvan, con stock y garantía; generar meli.la con la barra de Afiliados y reemplazar url acá y en el post, agregando precio de contado del día. Snippet ficha: Nuevo, +5 vendidos, 4.4 (67 opiniones). Specs descripción: respaldo mesh, apoyacabeza ajustable, soporte lumbar, reclina hasta 130°, 120 kg, asiento 50x50 cm. Alternativa: Dyvan Oxford MLA65310703 (mesh, 100 kg, sin reclinación, apoyabrazos fijos)."
+    }
   ]
 }
