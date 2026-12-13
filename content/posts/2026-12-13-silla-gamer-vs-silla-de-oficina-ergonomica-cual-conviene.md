@@ -62,9 +62,9 @@ En los dos mundos hay modelos de todo tipo de precio. Ojo con un detalle: en el 
 - **Extras:** almohadón lumbar de espuma y almohada cervical desmontable.
 - **Capacidad:** hasta 120 kg; Corsair la recomienda para personas de hasta 188 cm.
 - **Pistón:** clase 4, según la descripción de la publicación.
-- **Para quién:** alguien que juega y trabaja en la misma silla, y quiere poder reclinarse a fondo. Es de una marca conocida de periféricos gamer y, en la publicación, tiene muchas opiniones con buena calificación.
+- **Para quién:** alguien que juega y trabaja en la misma silla, y quiere poder reclinarse a fondo. Es de una marca conocida de periféricos gamer; la publicación que elegimos la vende la Tienda oficial SHOPPING NET.
 
-👉 **[Ver la Corsair TC100 Relaxed en Mercado Libre](https://www.mercadolibre.com.ar/silla-gamer-corsair-tc100-relaxed-textil-grisnegro-color-negro/p/MLA23863834)**
+👉 **[Ver la Corsair TC100 Relaxed en Mercado Libre](https://meli.la/1kRuNSS)**
 
 ### Silla de oficina ergonómica Dyvan 259 (malla): la opción fresca para home office
 
@@ -75,7 +75,7 @@ En los dos mundos hay modelos de todo tipo de precio. Ojo con un detalle: en el 
 - **Medidas declaradas:** asiento de 50 cm de ancho y 50 cm de profundidad.
 - **Para quién:** quien trabaja o estudia muchas horas, prioriza la frescura en verano y no necesita reclinarse casi horizontal. La vende la tienda oficial de Dyvan en Mercado Libre.
 
-👉 **[Ver la Dyvan 259 en Mercado Libre](https://www.mercadolibre.com.ar/silla-sillon-oficina-ergonomica-escritorio-pc-dyvan-259-negro-goma/p/MLA65899328)**
+👉 **[Ver la Dyvan 259 en Mercado Libre](https://meli.la/2nRUtYj)**
 
 ## Veredicto: cuál conviene
 
@@ -89,7 +89,7 @@ Y sea cual sea tu elección: **nueva, de un vendedor confiable y con garantía**
 
 Los precios cambian seguido, así que **confirmá el precio, el vendedor y el stock en la publicación** antes de comprar:
 
-- [Silla gamer Corsair TC100 Relaxed (tela, negro/gris)](https://www.mercadolibre.com.ar/silla-gamer-corsair-tc100-relaxed-textil-grisnegro-color-negro/p/MLA23863834) — Precio: confirmalo en la publicación
-- [Silla de oficina ergonómica Dyvan 259 (malla, negro)](https://www.mercadolibre.com.ar/silla-sillon-oficina-ergonomica-escritorio-pc-dyvan-259-negro-goma/p/MLA65899328) — Precio: confirmalo en la publicación
+- [Silla gamer Corsair TC100 Relaxed (tela, negro/gris)](https://meli.la/1kRuNSS) — Vende: Tienda oficial SHOPPING NET · $565.000 de contado al 13/12/2026
+- [Silla de oficina ergonómica Dyvan 259 (malla, negro)](https://meli.la/2nRUtYj) — Vende: Tienda oficial Dyvan · $222.898 de contado al 13/12/2026 (ML lo marca antes a $548.736)
 
 *Este sitio puede recibir una comisión por compras realizadas a través de algunos enlaces, sin costo extra para vos.*
