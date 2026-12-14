@@ -67,7 +67,7 @@ Elegimos dos protectores faciales de marcas dermocosméticas conocidas, con much
 - **Presentación:** 50 ml.
 - **Opiniones:** la publicación muestra más de 50 mil vendidos y más de 12 mil opiniones y una calificación de 4,9 sobre 5 al momento de escribir esta guía. Lo vende la **Tienda oficial Isdin** (MercadoLíder Platinum).
 
-👉 **[Ver el ISDIN Fusion Water Magic en Mercado Libre](https://www.mercadolibre.com.ar/isdin-fusion-water-magic-spf-50/p/MLA26916726)**
+👉 **[Ver el ISDIN Fusion Water Magic en Mercado Libre](https://meli.la/1QsLkep)**
 
 ### La Roche-Posay Anthelios UVMune 400 crema hidratante FPS 50+: para piel normal a seca y sensible
 
@@ -75,10 +75,10 @@ Elegimos dos protectores faciales de marcas dermocosméticas conocidas, con much
 - **Textura:** crema que, según la marca, hidrata durante 24 horas; está pensada para **piel normal a seca**.
 - **Para quién:** la marca la indica para piel sensible o intolerante al sol. Es no comedogénica y su fórmula está pensada para no irritar los ojos.
 - **Extras:** resistente al agua, al sudor y a la arena, según la descripción.
-- **Presentación:** 50 ml. La línea tiene versión con y sin color: **confirmá en la publicación cuál estás comprando** antes de pagar.
+- **Presentación:** 50 ml. La línea tiene versión con y sin color: el link de abajo va a la versión **con color** (para piel seca).
 - **Vendedor:** la vende la **Tienda oficial La Roche-Posay** (MercadoLíder Platinum).
 
-👉 **[Ver el La Roche-Posay Anthelios UVMune 400 en Mercado Libre](https://www.mercadolibre.com.ar/protector-solar-la-roche-posay-anthelios-uvmune-400-50fps-en-crema-50ml/p/MLA58897902)**
+👉 **[Ver el La Roche-Posay Anthelios UVMune 400 en Mercado Libre](https://meli.la/1T5ns21)**
 
 **¿Y si tenés piel grasa y preferís La Roche-Posay?** La marca tiene una versión **Oil Control** fluida de la misma línea Anthelios UVMune 400, pensada para piel grasa y sensible. Es una alternativa válida si el ISDIN no te convence.
 
@@ -94,7 +94,7 @@ Y sea cual sea tu elección: **comprá productos nuevos, sellados y de tiendas o
 
 Los precios de los protectores cambian seguido (y suelen tener descuentos en verano), así que **confirmá el precio, el vendedor y el stock en la publicación** antes de comprar:
 
-- [Protector solar facial ISDIN Fusion Water Magic FPS 50 (50 ml)](https://www.mercadolibre.com.ar/isdin-fusion-water-magic-spf-50/p/MLA26916726) — Vende: Tienda oficial Isdin · Precio: confirmalo en la publicación
-- [Protector solar facial La Roche-Posay Anthelios UVMune 400 crema FPS 50+ (50 ml)](https://www.mercadolibre.com.ar/protector-solar-la-roche-posay-anthelios-uvmune-400-50fps-en-crema-50ml/p/MLA58897902) — Vende: Tienda oficial La Roche-Posay · Precio: confirmalo en la publicación
+- [Protector solar facial ISDIN Fusion Water Magic FPS 50 (50 ml)](https://meli.la/1QsLkep) — Vende: Tienda oficial Isdin · $50.065 de contado (ML lo marca antes a $83.440). Precio al 14/12/2026
+- [Protector solar facial La Roche-Posay Anthelios UVMune 400 crema FPS 50+ con color (50 ml)](https://meli.la/1T5ns21) — Vende: Tienda oficial La Roche-Posay · $49.104,64 de contado (ML lo marca antes a $83.420). Precio al 14/12/2026
 
 *Este sitio puede recibir una comisión por compras realizadas a través de algunos enlaces, sin costo extra para vos.*
