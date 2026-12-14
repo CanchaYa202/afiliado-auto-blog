@@ -1032,5 +1032,27 @@
       "stock": "+10 disponibles",
       "nota": "Oferta por defecto de /p/MLA65899328. Tarjeta: Silla Sillon Oficina Ergonomica Escritorio Pc Dyvan 259 Negro Goma, $222.898."
     }
+  ],
+  "protector-solar-facial-cual-conviene-segun-tu-tipo-de-piel": [
+    {
+      "producto": "Protector solar facial ISDIN Fusion Water Magic FPS 50 (invisible, 50 ml)",
+      "precio_14_12_2026": "a confirmar (no verificado en ML; no publicado en el post). Snippet WebSearch: 34% OFF",
+      "url": "https://www.mercadolibre.com.ar/isdin-fusion-water-magic-spf-50/p/MLA26916726",
+      "pagina": "https://www.mercadolibre.com.ar/isdin-fusion-water-magic-spf-50/p/MLA26916726",
+      "estado": "ML_LINK_PENDING",
+      "seller": "a confirmar (snippet WebSearch: Tienda oficial Isdin, MercadoLíder Platinum, Full)",
+      "stock": "a confirmar (snippet WebSearch: +50 disponibles)",
+      "nota": "ML_LINK_PENDING: verificar en el navegador Nuevo, Tienda oficial Isdin (o MercadoLíder), con stock; generar meli.la con la barra de Afiliados y reemplazar url acá y en el post, agregando precio de contado del día. ML redirige curl a account-verification y WebFetch da 403. Snippet ficha: Nuevo, +50 mil vendidos, 4.9 (12923 opiniones), gel crema, invisible, FPS 50+, 50 ml. Descripción ISDIN: base acuosa, oil-free, no comedogénico, resistente al agua, Wet Skin, Safe-Eye Tech. Alternativa: Fusion Water toque seco MLA19509077 (default: Tienda oficial Farma Plus)."
+    },
+    {
+      "producto": "Protector solar facial La Roche-Posay Anthelios UVMune 400 crema hidratante FPS 50+ (50 ml)",
+      "precio_14_12_2026": "a confirmar (no verificado en ML; no publicado en el post). Snippet WebSearch: 42% OFF",
+      "url": "https://www.mercadolibre.com.ar/protector-solar-la-roche-posay-anthelios-uvmune-400-50fps-en-crema-50ml/p/MLA58897902",
+      "pagina": "https://www.mercadolibre.com.ar/protector-solar-la-roche-posay-anthelios-uvmune-400-50fps-en-crema-50ml/p/MLA58897902",
+      "estado": "ML_LINK_PENDING",
+      "seller": "a confirmar (snippet WebSearch: Tienda oficial La Roche Posay, MercadoLíder Platinum)",
+      "stock": "a confirmar",
+      "nota": "ML_LINK_PENDING: verificar Nuevo, tienda oficial La Roche-Posay, con stock; confirmar si la oferta por defecto es con o sin color; generar meli.la y reemplazar url acá y en el post, agregando precio de contado del día. Snippet ficha: Nuevo, +500 vendidos, 4.8 (63). Descripción: FPS 50+ / PPD 46, Mexoryl 400, hidratación 24 h, piel normal a seca, sensible, no comedogénico, resistente al agua. Alternativas: MLA16048298 (misma crema, otra ficha, +1000 vendidos) y Oil Control fluido MLA23459911 (piel grasa)."
+    }
   ]
 }
