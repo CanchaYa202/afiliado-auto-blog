@@ -49,7 +49,7 @@ Cómo calcularlo:
 
 ## Los dos equipos que elegimos
 
-Elegimos un equipo de cada tipo, de marcas conocidas y vendidos en Mercado Libre por tiendas oficiales. **No pusimos precios** porque no los pudimos confirmar al momento de escribir: revisalos en la publicación.
+Elegimos un equipo de cada tipo, de marcas conocidas, vendidos en Mercado Libre por una tienda oficial o un vendedor MercadoLíder. Los precios de abajo son de contado al 15/12/2026: revisalos en la publicación.
 
 ### Para pileta de lona o estructural chica: bomba filtrante Intex 28604 (cartucho tipo A)
 
@@ -58,21 +58,21 @@ Elegimos un equipo de cada tipo, de marcas conocidas y vendidos en Mercado Libre
 - **Cartucho:** usa el **cartucho tipo A** de Intex, que es fácil de conseguir como repuesto. La publicación recomienda revisarlo seguido y cambiarlo cada 2 semanas.
 - **Conexión:** mangueras de **32 mm**, el estándar de muchas piletas estructurales.
 - **Ojo con el tamaño:** distintas fuentes dan un volumen máximo diferente para este modelo. Con la regla de las 6 a 8 horas, lo razonable es usarla en piletas de **hasta unos 10.000 litros**, y mejor si es menos.
-- **Vendedor:** la publicación que elegimos es de la **Tienda oficial de Intex**.
+- **Vendedor:** la publicación que elegimos es de **Dr Línea Blanca** (MercadoLíder Platinum). Nuevo, con stock.
 - **Un detalle de las opiniones:** un comprador comenta que, si la pileta no es Intex, puede que necesites **adaptadores** para las conexiones. Revisalo antes de comprar.
 
-👉 **[Ver la bomba filtrante Intex 28604 en Mercado Libre](https://www.mercadolibre.com.ar/bomba-filtrante-equipo-portatil-pileta-intex-filtro-tipo-a/p/MLA20041198)**
+👉 **[Ver la bomba filtrante Intex 28604 en Mercado Libre](https://meli.la/1SDkx6U)**
 
 ### Para pileta de material o fibra: filtro de arena Vulcano VC-30
 
 - **Qué es:** filtro de arena de la marca argentina Vulcano, para **piletas residenciales de hasta 50.000 litros**, según el fabricante.
 - **Válvula:** **multiválvula de 6 vías**, con las funciones de filtrado, retrolavado, desagote, enjuague, recirculado y cierre.
-- **Carga:** según Vulcano, lleva **49,5 kg de material filtrante**, que en general se compra aparte. Confirmalo en la publicación antes de comprar.
+- **Carga:** según Vulcano, lleva **49,5 kg de material filtrante**. La descripción de la publicación no indica que la traiga: **la arena se compra aparte**.
 - **Construcción:** tanque soplado de polietileno en una sola pieza, según la descripción.
 - **Bomba:** se vende **sin bomba**. La propia publicación indica que es compatible con las bombas Vulcano de 1/2 HP (BAS 050, BAE 050, BAT 050 y BAP 050).
-- **Opiniones:** la publicación muestra una calificación de **4,8 sobre 5 con más de 300 opiniones**, y la vende la **Tienda oficial MULTIMAKS**.
+- **Vendedor:** lo vende **Todo Pampa Tienda Online** (Tienda oficial, MercadoLíder Platinum). Nuevo, con stock.
 
-👉 **[Ver el filtro de arena Vulcano VC-30 en Mercado Libre](https://www.mercadolibre.com.ar/vulcano-vc-30-filtro-de-arena-para-pileta/p/MLA15476961)**
+👉 **[Ver el filtro de arena Vulcano VC-30 en Mercado Libre](https://meli.la/1C7Emqs)**
 
 ## Antes de comprar, chequeá esto
 
@@ -91,7 +91,7 @@ Ningún filtro hace magia solo: hacelo andar todos los días, mantené el cloro 
 
 Los precios de los equipos de pileta cambian mucho en temporada, así que **confirmá el precio, el vendedor y el stock en la publicación** antes de comprar:
 
-- [Bomba filtrante Intex 28604 con cartucho tipo A (2.006 L/h)](https://www.mercadolibre.com.ar/bomba-filtrante-equipo-portatil-pileta-intex-filtro-tipo-a/p/MLA20041198) — Vende: Tienda oficial de Intex · Precio: consultalo en la publicación
-- [Filtro de arena Vulcano VC-30 para piletas de hasta 50.000 litros](https://www.mercadolibre.com.ar/vulcano-vc-30-filtro-de-arena-para-pileta/p/MLA15476961) — Vende: Tienda oficial MULTIMAKS · Precio: consultalo en la publicación
+- [Bomba filtrante Intex 28604 con cartucho tipo A (2.006 L/h)](https://meli.la/1SDkx6U) — Vende: Dr Línea Blanca (MercadoLíder Platinum) · $84.999 de contado (ML lo marca antes a $161.944). Precio al 15/12/2026
+- [Filtro de arena Vulcano VC-30 para piletas de hasta 50.000 litros](https://meli.la/1C7Emqs) — Vende: Todo Pampa Tienda Online (Tienda oficial, MercadoLíder Platinum) · $181.526 de contado. Precio al 15/12/2026
 
 *Este sitio puede recibir una comisión por compras realizadas a través de algunos enlaces, sin costo extra para vos.*
