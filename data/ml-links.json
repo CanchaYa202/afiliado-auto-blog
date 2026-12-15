@@ -1054,5 +1054,27 @@
       "stock": "+50 disponibles",
       "nota": "Oferta por defecto: con Color. meli.la verificado 301 matt_tool=59878850; tarjeta social: Por La Roche-Posay, $49.104."
     }
+  ],
+  "bomba-y-filtro-para-pileta-arena-o-cartucho-cual-conviene": [
+    {
+      "producto": "Bomba filtrante Intex 28604 con cartucho tipo A (2.006 L/h, 45 W, mangueras 32 mm)",
+      "precio_15_12_2026": "a confirmar (no verificado en ML; no publicado en el post). Snippet WebSearch: 17% OFF",
+      "url": "https://www.mercadolibre.com.ar/bomba-filtrante-equipo-portatil-pileta-intex-filtro-tipo-a/p/MLA20041198",
+      "pagina": "https://www.mercadolibre.com.ar/bomba-filtrante-equipo-portatil-pileta-intex-filtro-tipo-a/p/MLA20041198",
+      "estado": "ML_LINK_PENDING",
+      "seller": "a confirmar (snippet WebSearch: Tienda oficial de Intex)",
+      "stock": "a confirmar",
+      "nota": "ML_LINK_PENDING: verificar en el navegador Nuevo, Tienda oficial Intex (o MercadoLíder), con stock; generar meli.la con la barra de Afiliados y reemplazar url acá y en el post, agregando precio de contado del día. ML redirige curl a account-verification y WebFetch da 403. Snippet ficha: Nuevo, +100 vendidos, 4.8 (23), modelo 28604, 220V, 45 W, caudal 2,01 m3/h, no autocebante, sin temporizador. Volumen máximo varía según fuente (8.418 / 10.000 / 13.600 L): el post no lo afirma. Alternativa: MLAU235865904 (misma bomba, Tienda oficial Intex)."
+    },
+    {
+      "producto": "Filtro de arena Vulcano VC-30 de 6 vías para piletas de hasta 50.000 L (sin bomba)",
+      "precio_15_12_2026": "a confirmar (no verificado en ML; no publicado en el post). Snippet WebSearch: 11% OFF",
+      "url": "https://www.mercadolibre.com.ar/vulcano-vc-30-filtro-de-arena-para-pileta/p/MLA15476961",
+      "pagina": "https://www.mercadolibre.com.ar/vulcano-vc-30-filtro-de-arena-para-pileta/p/MLA15476961",
+      "estado": "ML_LINK_PENDING",
+      "seller": "a confirmar (snippet WebSearch: Tienda oficial MULTIMAKS)",
+      "stock": "a confirmar (snippet WebSearch: ÚLTIMAS 4 UNIDADES)",
+      "nota": "ML_LINK_PENDING: verificar Nuevo, Tienda oficial MULTIMAKS (o MercadoLíder), con stock suficiente (snippet decía últimas 4 unidades); confirmar si incluye carga filtrante (Vulcano: 49,5 kg); generar meli.la y reemplazar url acá y en el post, agregando precio de contado. Snippet ficha: 4.8 (306 opiniones), 50.000 L, 6 vías, polietileno; compatible con bombas Vulcano BAS/BAE/BAT/BAP 050. Alternativa bomba: Vulcano BAE050 /p/MLA64157565. Alternativa filtro: Vulcano VC-200 TOP MLA15469380 (piletas grandes)."
+    }
   ]
 }
