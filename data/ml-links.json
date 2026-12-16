@@ -1076,5 +1076,27 @@
       "stock": "3 disponibles",
       "nota": "meli.la verificado 301 matt_tool=59878850. Nuevo. La descripción no indica que incluya la carga de arena: se compra aparte."
     }
+  ],
+  "smart-tv-55-pulgadas-samsung-lg-tcl-philips-cual-conviene": [
+    {
+      "producto": "Smart TV Samsung 55\" Crystal UHD DU7000 (UN55DU7000GCZB)",
+      "precio_16_12_2026": "a confirmar (no verificado en ML; no publicado en el post). Referencias sin fecha de snippets: $803.299 (ofertas ML, 19% OFF) / $849.999 (calculadoraml)",
+      "url": "https://www.mercadolibre.com.ar/smart-tv-un55du7000gczb-du7000-55-crystal-negro-samsung/p/MLA47373646",
+      "pagina": "https://www.mercadolibre.com.ar/smart-tv-un55du7000gczb-du7000-55-crystal-negro-samsung/p/MLA47373646",
+      "estado": "ML_LINK_PENDING",
+      "seller": "a confirmar (snippet WebSearch de listado: 'Por Mercado Libre')",
+      "stock": "a confirmar",
+      "nota": "ML_LINK_PENDING: verificar en el navegador Nuevo, vendedor Mercado Libre/tienda oficial o MercadoLíder, con stock; generar meli.la con la barra de Afiliados y reemplazar url acá y en el post, agregando precio de contado del día. ML redirige curl a account-verification. Specs tomadas de fichas Samsung/ICBC Mall/cpttecno: 4K, PurColor, HDR10+, Tizen, 3 HDMI, 1 USB, BT, Ethernet, ALLM/HGiG, 123,4 cm ancho. Ojo: no confundir con CU7000 (otro producto)."
+    },
+    {
+      "producto": "Smart TV TCL 55\" QLED 55C655 Google TV",
+      "precio_16_12_2026": "a confirmar (no verificado en ML; no publicado en el post). mejorescompras.com.ar: $1.650.000 al 21/11/2026, mediana $1.499.998",
+      "url": "https://www.mercadolibre.com.ar/smart-tv-tcl-55c655-55-4k-qled/p/MLA36559233",
+      "pagina": "https://www.mercadolibre.com.ar/smart-tv-tcl-55c655-55-4k-qled/p/MLA36559233",
+      "estado": "ML_LINK_PENDING",
+      "seller": "a confirmar (snippets de listado: Naldo, ProntoTec, Trendy deals; también existe la publicación 'Tcl Qled 55c655 Uhd Google Tv-rv' Por TCL tienda oficial, ID de catálogo no encontrado)",
+      "stock": "a confirmar (mejorescompras 21/11: 'puede que ahora no tenga stock')",
+      "nota": "ML_LINK_PENDING: verificar Nuevo, tienda oficial TCL o MercadoLíder, con stock; si MLA36559233 no tiene stock, usar la publicación de la Tienda oficial TCL ('Tcl Qled 55c655 Uhd Google Tv-rv'). Generar meli.la y reemplazar url acá y en el post. Specs de la descripción ML (Megatone/Trendy deals) y tcl.com/ar: QLED, Dolby Vision, HDR10+, Atmos, Onkyo 2.1 2x10W+15W, 60 Hz + VRR/DLG 120 Hz, 3 HDMI (uno 2.1 eARC), BT 5.0, VESA 300x300, 122,4 cm, origen Argentina, pie central."
+    }
   ]
 }
