@@ -78,7 +78,7 @@ Según las fichas de Samsung y de los vendedores:
 
 **Ideal para:** el que quiere una tele de 55" sin vueltas para series, fútbol y streaming.
 
-👉 **[Ver el Samsung DU7000 55" en Mercado Libre](https://www.mercadolibre.com.ar/smart-tv-un55du7000gczb-du7000-55-crystal-negro-samsung/p/MLA47373646)**
+👉 **[Ver el Samsung DU7000 55" en Mercado Libre](https://meli.la/1agufg7)**
 
 ### TCL QLED 55C655 Google TV
 
@@ -96,7 +96,7 @@ Según la ficha del producto y la de TCL:
 
 **Ideal para:** el que mira mucho Netflix o Disney+ en 4K, o quiere jugar sin gastar en un gama alta.
 
-👉 **[Ver el TCL 55C655 en Mercado Libre](https://www.mercadolibre.com.ar/smart-tv-tcl-55c655-55-4k-qled/p/MLA36559233)**
+*Al 16/12/2026 el TCL 55C655 de 55" no tiene stock nuevo en Mercado Libre. Si reaparece, conviene comprarlo en la tienda oficial de TCL o a un vendedor MercadoLíder.*
 
 ## Antes de comprar, chequeá esto
 
@@ -113,7 +113,7 @@ Según la ficha del producto y la de TCL:
 
 Los precios de los televisores cambian mucho con las promociones de fin de año, así que **confirmá el precio, el vendedor y el stock en la publicación** antes de comprar:
 
-- [Smart TV Samsung 55" Crystal UHD DU7000 (UN55DU7000GCZB)](https://www.mercadolibre.com.ar/smart-tv-un55du7000gczb-du7000-55-crystal-negro-samsung/p/MLA47373646) — Precio: consultalo en la publicación
-- [Smart TV TCL 55" QLED 55C655 Google TV](https://www.mercadolibre.com.ar/smart-tv-tcl-55c655-55-4k-qled/p/MLA36559233) — Precio: consultalo en la publicación
+- [Smart TV Samsung 55" Crystal UHD DU7000 (UN55DU7000GCZB)](https://meli.la/1agufg7) — $959.999 de contado al 16/12/2026 (ML lo marca antes a $1.099.999, 12% OFF). Vende: Tienda oficial CPT Oficina
+- Smart TV TCL 55" QLED 55C655 Google TV — sin stock nuevo en Mercado Libre al 16/12/2026
 
 *Este sitio puede recibir una comisión por compras realizadas a través de algunos enlaces, sin costo extra para vos.*
