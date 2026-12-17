@@ -1102,23 +1102,23 @@
   "asistencia-al-viajero-cual-conviene-assist-card-universal-assistance-o-tarjeta": [
     {
       "producto": "Valija Carry On American Tourister Skyland Semi Rigida Expandible Candado TSA 8 Ruedas Rosa",
-      "precio_17_12_2026": "a confirmar (no verificado en ML; no publicado en el post). Referencias: EligiBien $131.770 al 11/12/2026; listado de la Tienda oficial Samsonite en ML (snippet sin fecha) $148.490 (45% OFF)",
-      "url": "https://www.mercadolibre.com.ar/valija-carry-on-american-tourister-skyland-semi-rigida-expandible-candado-tsa-8-ruedas-rosa/p/MLA69985226",
+      "precio_17_12_2026": "$148.490 de contado (antes $269.990, 45% OFF)",
+      "url": "https://meli.la/1yszV6R",
       "pagina": "https://www.mercadolibre.com.ar/valija-carry-on-american-tourister-skyland-semi-rigida-expandible-candado-tsa-8-ruedas-rosa/p/MLA69985226",
-      "estado": "ML_LINK_PENDING",
-      "seller": "a confirmar (la Tienda oficial Samsonite en ML lista este modelo; verificar que sea la oferta por defecto del /p/)",
-      "stock": "a confirmar",
-      "nota": "ML_LINK_PENDING: ML redirige curl/WebFetch a account-verification. Verificar en el navegador Nuevo, Tienda oficial Samsonite o MercadoLíder, con stock; generar meli.la con la barra de Afiliados y reemplazar url acá y en el post, agregando precio de contado del día. ID de catálogo MLA69985226 tomado de EligiBien (4,9★, +100 vendidos). Specs del título: semi-rígida, expandible, candado TSA, 8 ruedas. Si hay variante negra con stock, se puede usar."
+      "estado": "OK",
+      "seller": "Tienda oficial Samsonite",
+      "stock": "+10 disponibles",
+      "nota": "17/12: meli.la generado con Compartir; publicación MLA3356608662, Nuevo. 301 matt_tool=59878850 verificado."
     },
     {
       "producto": "Valija American Tourister Aspen Deep Black S Negro (carry on rígida)",
-      "precio_17_12_2026": "a confirmar (no verificado en ML; no publicado en el post). Referencia: EligiBien $131.660 al 13/12/2026 (rango registrado $124.960-$153.990)",
-      "url": "https://www.mercadolibre.com.ar/valija-american-tourister-aspen-deep-black-s-negro/p/MLA45120456",
+      "precio_17_12_2026": "sin stock",
+      "url": "",
       "pagina": "https://www.mercadolibre.com.ar/valija-american-tourister-aspen-deep-black-s-negro/p/MLA45120456",
-      "estado": "ML_LINK_PENDING",
-      "seller": "a confirmar (la Tienda oficial Samsonite en ML vende la línea Aspen carry on)",
-      "stock": "a confirmar",
-      "nota": "ML_LINK_PENDING: verificar Nuevo, Tienda oficial Samsonite o MercadoLíder, con stock; confirmar que la ficha indique candado TSA (el post lo afirma según los títulos de la línea Aspen en la tienda oficial). Generar meli.la y reemplazar url acá y en el post. ID de catálogo MLA45120456 tomado de EligiBien (4,9★, +1000 vendidos)."
+      "estado": "SIN_STOCK",
+      "seller": "ninguno que cumpla",
+      "stock": "sin stock",
+      "nota": "17/12: /p/ dice \"Este producto no está disponible\"; solo hay talles Grande y Mediana. Candado TSA confirmado en la ficha. Sin link en el post."
     }
   ]
 }

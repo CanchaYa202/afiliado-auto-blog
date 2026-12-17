@@ -82,7 +82,7 @@ Además del tope general, mirá los **sublímites**: muchos planes tienen un má
 Ya que hablamos de equipaje de mano, dos valijas de cabina de **American Tourister** (marca del grupo Samsonite) que se venden en Mercado Libre y que traen **candado TSA**, para que la aduana de Estados Unidos pueda abrirlas sin romperlas:
 
 - **American Tourister Skyland (carry on):** según la publicación, es **semi-rígida, expandible, con candado TSA y 8 ruedas**.
-- **American Tourister Aspen (talle S, Deep Black):** de **cubierta rígida**, con candado TSA.
+- **American Tourister Aspen (talle S, Deep Black):** de **cubierta rígida**, con candado TSA. Hoy no tiene stock en Mercado Libre en el talle S.
 
 Antes de comprar, **compará las medidas de la ficha con las que permite tu aerolínea** para cabina, porque cambian según la compañía y la tarifa.
 
@@ -92,9 +92,9 @@ Antes de comprar, **compará las medidas de la ficha con las que permite tu aero
 
 ## Productos recomendados
 
-Los precios cambian seguido y no pudimos verificarlos el día de publicación: **confirmá precio, vendedor y stock en la publicación** antes de comprar.
+Precios verificados el 17/12/2026; cambian seguido, así que **confirmá precio, vendedor y stock en la publicación** antes de comprar.
 
-- [Valija Carry On American Tourister Skyland semi-rígida expandible con candado TSA, 8 ruedas](https://www.mercadolibre.com.ar/valija-carry-on-american-tourister-skyland-semi-rigida-expandible-candado-tsa-8-ruedas-rosa/p/MLA69985226) — Precio: consultalo en la publicación
-- [Valija American Tourister Aspen Deep Black S (rígida, carry on)](https://www.mercadolibre.com.ar/valija-american-tourister-aspen-deep-black-s-negro/p/MLA45120456) — Precio: consultalo en la publicación
+- [Valija Carry On American Tourister Skyland semi-rígida expandible con candado TSA, 8 ruedas](https://meli.la/1yszV6R) — $148.490 de contado al 17/12/2026 (ML la marca antes a $269.990, 45% OFF). Vende: Tienda oficial Samsonite
+- Valija American Tourister Aspen Deep Black S (rígida, carry on) — sin stock en Mercado Libre al 17/12/2026
 
 *Este sitio puede recibir una comisión por compras realizadas a través de algunos enlaces, sin costo extra para vos.*
