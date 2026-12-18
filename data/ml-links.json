@@ -1120,5 +1120,21 @@
       "stock": "sin stock",
       "nota": "17/12: /p/ dice \"Este producto no está disponible\"; solo hay talles Grande y Mediana. Candado TSA confirmado en la ficha. Sin link en el post."
     }
+  ],
+  "arrancador-de-bateria-portatil-para-auto-cual-conviene-gadnic-lusqtoff-noco": [
+    {
+      "producto": "Power Bank Jump Starter Gadnic 10000 mAh 12V (400 A pico)",
+      "url": "https://www.mercadolibre.com.ar/power-bank-arrancador-de-auto-moto-gadnic-jump-starter-10000mah-led-puerto-5v2a-carga-simultanea-maxima-400a-12v/p/MLA46001493",
+      "pagina": "https://www.mercadolibre.com.ar/power-bank-arrancador-de-auto-moto-gadnic-jump-starter-10000mah-led-puerto-5v2a-carga-simultanea-maxima-400a-12v/p/MLA46001493",
+      "estado": "ML_LINK_PENDING",
+      "nota": "Pendiente generar meli.la con Barra de afiliados en navegador y confirmar precio de contado, vendedor (Tienda oficial/MercadoLíder) y stock."
+    },
+    {
+      "producto": "NOCO Boost XL GB50 1500A 12V Arrancador de Batería Portátil",
+      "url": "https://www.mercadolibre.com.ar/noco-boost-xl-gb50-1500a-12v-arrancador-de-bateria-portatil/p/MLA46016105",
+      "pagina": "https://www.mercadolibre.com.ar/noco-boost-xl-gb50-1500a-12v-arrancador-de-bateria-portatil/p/MLA46016105",
+      "estado": "ML_LINK_PENDING",
+      "nota": "Pendiente generar meli.la con Barra de afiliados en navegador y confirmar precio de contado, vendedor (Tienda oficial/MercadoLíder) y stock."
+    }
   ]
 }
