@@ -1124,17 +1124,23 @@
   "arrancador-de-bateria-portatil-para-auto-cual-conviene-gadnic-lusqtoff-noco": [
     {
       "producto": "Power Bank Jump Starter Gadnic 10000 mAh 12V (400 A pico)",
-      "url": "https://www.mercadolibre.com.ar/power-bank-arrancador-de-auto-moto-gadnic-jump-starter-10000mah-led-puerto-5v2a-carga-simultanea-maxima-400a-12v/p/MLA46001493",
+      "url": "https://meli.la/1wnZx5w",
       "pagina": "https://www.mercadolibre.com.ar/power-bank-arrancador-de-auto-moto-gadnic-jump-starter-10000mah-led-puerto-5v2a-carga-simultanea-maxima-400a-12v/p/MLA46001493",
-      "estado": "ML_LINK_PENDING",
-      "nota": "Pendiente generar meli.la con Barra de afiliados en navegador y confirmar precio de contado, vendedor (Tienda oficial/MercadoLíder) y stock."
+      "estado": "OK",
+      "nota": "18/12: meli.la generado con Compartir; Nuevo, oferta por defecto. 301 matt_tool=59878850 verificado.",
+      "seller": "Tienda oficial Gadnic",
+      "stock": "+50 disponibles",
+      "precio_18_12_2026": "$75.999 de contado (ML lo marca antes a $144.599, 47% OFF)"
     },
     {
       "producto": "NOCO Boost XL GB50 1500A 12V Arrancador de Batería Portátil",
-      "url": "https://www.mercadolibre.com.ar/noco-boost-xl-gb50-1500a-12v-arrancador-de-bateria-portatil/p/MLA46016105",
+      "url": "https://meli.la/1eUQ6rW",
       "pagina": "https://www.mercadolibre.com.ar/noco-boost-xl-gb50-1500a-12v-arrancador-de-bateria-portatil/p/MLA46016105",
-      "estado": "ML_LINK_PENDING",
-      "nota": "Pendiente generar meli.la con Barra de afiliados en navegador y confirmar precio de contado, vendedor (Tienda oficial/MercadoLíder) y stock."
+      "estado": "OK",
+      "nota": "18/12: meli.la generado con Compartir; Nuevo, oferta por defecto, vendedor bajo encabezado Tienda oficial con tilde azul. 301 matt_tool=59878850 verificado.",
+      "seller": "Tienda oficial EL BAZAR DIGITAL",
+      "stock": "+5 disponibles",
+      "precio_18_12_2026": "$762.179 de contado (sin precio anterior mostrado)"
     }
   ]
 }

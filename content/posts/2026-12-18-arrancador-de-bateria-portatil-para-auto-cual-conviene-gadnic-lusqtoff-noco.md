@@ -66,7 +66,7 @@ Según la ficha oficial de Gadnic (modelo BC000064):
 
 **Ideal para:** el que maneja un auto chico o mediano naftero (o moto) y busca un respaldo económico.
 
-👉 **[Ver el Gadnic Jump Starter 10.000 mAh en Mercado Libre](https://www.mercadolibre.com.ar/power-bank-arrancador-de-auto-moto-gadnic-jump-starter-10000mah-led-puerto-5v2a-carga-simultanea-maxima-400a-12v/p/MLA46001493)**
+👉 **[Ver el Gadnic Jump Starter 10.000 mAh en Mercado Libre](https://meli.la/1wnZx5w)**
 
 ### 2. NOCO Boost XL GB50 (1.500 A, 12 V)
 
@@ -83,7 +83,7 @@ Según la ficha oficial de NOCO:
 
 **Ideal para:** quien tiene pickup, SUV diésel, hace ruta seguido o prioriza un equipo durable sin quedarse corto.
 
-👉 **[Ver el NOCO Boost XL GB50 1500 A en Mercado Libre](https://www.mercadolibre.com.ar/noco-boost-xl-gb50-1500a-12v-arrancador-de-bateria-portatil/p/MLA46016105)**
+👉 **[Ver el NOCO Boost XL GB50 1500 A en Mercado Libre](https://meli.la/1eUQ6rW)**
 
 ## Veredicto
 
@@ -91,9 +91,9 @@ Según la ficha oficial de NOCO:
 
 ## Productos recomendados
 
-Los precios y la disponibilidad en Mercado Libre cambian seguido, así que **confirmá el precio de contado, el vendedor (Tienda oficial o MercadoLíder) y el stock** en la publicación antes de comprar:
+Precios verificados el 18/12/2026. Los precios y la disponibilidad en Mercado Libre cambian seguido, así que **confirmá el precio de contado, el vendedor (Tienda oficial o MercadoLíder) y el stock** en la publicación antes de comprar:
 
-- [Power Bank Jump Starter Gadnic 10.000 mAh 12 V (400 A)](https://www.mercadolibre.com.ar/power-bank-arrancador-de-auto-moto-gadnic-jump-starter-10000mah-led-puerto-5v2a-carga-simultanea-maxima-400a-12v/p/MLA46001493) — compacto, ideal para autos nafteros y motos.
-- [NOCO Boost XL GB50 1.500 A 12 V](https://www.mercadolibre.com.ar/noco-boost-xl-gb50-1500a-12v-arrancador-de-bateria-portatil/p/MLA46016105) — alta potencia para nafta hasta 7,0 L y diésel hasta 4,5 L, carcasa IP65.
+- [Power Bank Jump Starter Gadnic 10.000 mAh 12 V (400 A)](https://meli.la/1wnZx5w) — compacto, ideal para autos nafteros y motos. $75.999 de contado al 18/12/2026 (ML lo marca antes a $144.599, 47% OFF). Vende: Tienda oficial Gadnic
+- [NOCO Boost XL GB50 1.500 A 12 V](https://meli.la/1eUQ6rW) — alta potencia para nafta hasta 7,0 L y diésel hasta 4,5 L, carcasa IP65. $762.179 de contado al 18/12/2026. Vende: Tienda oficial EL BAZAR DIGITAL
 
 *Este sitio puede recibir una comisión por compras realizadas a través de algunos enlaces, sin costo extra para vos.*
