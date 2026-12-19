@@ -57,7 +57,7 @@ Ideal si querés resolver alarma y verificación visual en una sola compra, sin 
 
 **Ideal para:** departamentos, PH o casas chicas/medianas donde querés alarma y video desde el celular en una sola compra.
 
-👉 **[Ver el Kit Alarma Domiciliaria Gadnic WiFi GSM 4G en Mercado Libre](https://www.mercadolibre.com.ar/kit-alarma-domiciliaria-gadnic-wifi-gsm-4g-con-8-sensores-2-camaras-fhd-sirena-110-db-control-remoto/p/MLA72075438)**
+👉 **[Ver el Kit Alarma Domiciliaria Gadnic WiFi GSM 4G en Mercado Libre](https://meli.la/2BxoLxT)**
 
 ---
 
@@ -75,7 +75,7 @@ La opción más sólida si priorizás señal cifrada, respaldo eléctrico y marg
 
 **Ideal para:** casas medianas o grandes, usuarios de Hik-Connect o quienes priorizan estabilidad ante cortes de luz e interferencias.
 
-👉 **[Ver el Kit Hikvision AX Home WiFi + 4G 16 Zonas en Mercado Libre](https://www.mercadolibre.com.ar/kit-panel-alarma-wifi-4g-ax-home-hikvision-16-zonas-sensor/p/MLA43987591)**
+👉 **[Ver el Kit Hikvision AX Home WiFi + 4G 16 Zonas en Mercado Libre](https://meli.la/1QRXRRh)**
 
 ## Veredicto
 
@@ -83,9 +83,9 @@ La opción más sólida si priorizás señal cifrada, respaldo eléctrico y marg
 
 ## Productos recomendados
 
-Los precios y la disponibilidad en Mercado Libre cambian seguido, así que **confirmá el precio actualizado de contado, el vendedor (Tienda oficial o MercadoLíder) y el stock** en la publicación antes de comprar:
+Precios verificados el 19/12/2026. Los precios y la disponibilidad en Mercado Libre cambian seguido, así que **confirmá el precio actualizado de contado, el vendedor (Tienda oficial o MercadoLíder) y el stock** en la publicación antes de comprar:
 
-- [Kit Alarma Domiciliaria Gadnic WiFi GSM 4G con Sensores, 2 Cámaras FHD y Sirena 110 dB](https://www.mercadolibre.com.ar/kit-alarma-domiciliaria-gadnic-wifi-gsm-4g-con-8-sensores-2-camaras-fhd-sirena-110-db-control-remoto/p/MLA72075438) — combo completo listo para instalar con sensores, sirena y 2 cámaras motorizadas 1080p.
-- [Kit Panel de Alarma Hikvision AX Home WiFi + 4G 16 Zonas (DS-PA201PS-Kit-16WB)](https://www.mercadolibre.com.ar/kit-panel-alarma-wifi-4g-ax-home-hikvision-16-zonas-sensor/p/MLA43987591) — central semi-profesional sin abono con protocolo Tri-X AES-128, batería de hasta 12 h y app Hik-Connect.
+- [Kit Alarma Domiciliaria Gadnic WiFi GSM 4G con Sensores, 2 Cámaras FHD y Sirena 110 dB](https://meli.la/2BxoLxT) — combo completo listo para instalar con sensores, sirena y 2 cámaras motorizadas 1080p. $385.804,09 de contado al 19/12/2026 (ML lo marca antes a $644.399, 40% OFF). Vende: Tienda oficial Bidcom
+- [Kit Panel de Alarma Hikvision AX Home WiFi + 4G 16 Zonas (DS-PA201PS-Kit-16WB)](https://meli.la/1QRXRRh) — central semi-profesional sin abono con protocolo Tri-X AES-128, batería de hasta 12 h y app Hik-Connect. $354.000 de contado al 19/12/2026 (ML lo marca antes a $402.295, 12% OFF). Vende: Tienda oficial TODOSEGURIDAD
 
 *Este sitio puede recibir una comisión por compras realizadas a través de algunos enlaces, sin costo extra para vos.*

@@ -1143,20 +1143,26 @@
       "precio_18_12_2026": "$762.179 de contado (sin precio anterior mostrado)"
     }
   ],
-  "links": [
+  "alarma-domiciliaria-wifi-sin-abono-mensual-cual-conviene-gadnic-hikvision-tuya": [
     {
       "producto": "Kit Alarma Domiciliaria Gadnic WiFi GSM 4G Con 8 Sensores 2 Camaras FHD Sirena 110 dB + Control Remoto",
-      "url": "https://www.mercadolibre.com.ar/kit-alarma-domiciliaria-gadnic-wifi-gsm-4g-con-8-sensores-2-camaras-fhd-sirena-110-db-control-remoto/p/MLA72075438",
+      "url": "https://meli.la/2BxoLxT",
       "pagina": "https://www.mercadolibre.com.ar/kit-alarma-domiciliaria-gadnic-wifi-gsm-4g-con-8-sensores-2-camaras-fhd-sirena-110-db-control-remoto/p/MLA72075438",
-      "estado": "ML_LINK_PENDING",
-      "nota": "19/12: pendiente generar meli.la con Barra de afiliados en navegador y confirmar precio de contado, vendedor (Tienda oficial/MercadoLíder) y stock."
+      "estado": "OK",
+      "nota": "19/12: meli.la generado con Compartir; Nuevo, oferta por defecto (publicación MLA1817041999). 301 matt_tool=59878850 verificado.",
+      "seller": "Tienda oficial Bidcom (MercadoLíder Platinum)",
+      "stock": "+50 disponibles",
+      "precio_19_12_2026": "$385.804,09 de contado (ML lo marca antes a $644.399, 40% OFF)"
     },
     {
       "producto": "Kit Panel Alarma Wifi 4G Ax Home Hikvision 16 Zonas + Sensor (DS-PA201PS-Kit-16WB)",
-      "url": "https://www.mercadolibre.com.ar/kit-panel-alarma-wifi-4g-ax-home-hikvision-16-zonas-sensor/p/MLA43987591",
+      "url": "https://meli.la/1QRXRRh",
       "pagina": "https://www.mercadolibre.com.ar/kit-panel-alarma-wifi-4g-ax-home-hikvision-16-zonas-sensor/p/MLA43987591",
-      "estado": "ML_LINK_PENDING",
-      "nota": "19/12: pendiente generar meli.la con Barra de afiliados en navegador y confirmar precio de contado, vendedor (Tienda oficial/MercadoLíder) y stock."
+      "estado": "OK",
+      "nota": "19/12: meli.la generado con Compartir; Nuevo, oferta por defecto (publicación MLA2043444032). 301 matt_tool=59878850 verificado.",
+      "seller": "Tienda oficial TODOSEGURIDAD (MercadoLíder Platinum)",
+      "stock": "disponible (envío Full)",
+      "precio_19_12_2026": "$354.000 de contado (ML lo marca antes a $402.295, 12% OFF)"
     }
   ]
 }
