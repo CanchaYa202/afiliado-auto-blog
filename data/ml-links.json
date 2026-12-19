@@ -1142,5 +1142,21 @@
       "stock": "+5 disponibles",
       "precio_18_12_2026": "$762.179 de contado (sin precio anterior mostrado)"
     }
+  ],
+  "links": [
+    {
+      "producto": "Kit Alarma Domiciliaria Gadnic WiFi GSM 4G Con 8 Sensores 2 Camaras FHD Sirena 110 dB + Control Remoto",
+      "url": "https://www.mercadolibre.com.ar/kit-alarma-domiciliaria-gadnic-wifi-gsm-4g-con-8-sensores-2-camaras-fhd-sirena-110-db-control-remoto/p/MLA72075438",
+      "pagina": "https://www.mercadolibre.com.ar/kit-alarma-domiciliaria-gadnic-wifi-gsm-4g-con-8-sensores-2-camaras-fhd-sirena-110-db-control-remoto/p/MLA72075438",
+      "estado": "ML_LINK_PENDING",
+      "nota": "19/12: pendiente generar meli.la con Barra de afiliados en navegador y confirmar precio de contado, vendedor (Tienda oficial/MercadoLíder) y stock."
+    },
+    {
+      "producto": "Kit Panel Alarma Wifi 4G Ax Home Hikvision 16 Zonas + Sensor (DS-PA201PS-Kit-16WB)",
+      "url": "https://www.mercadolibre.com.ar/kit-panel-alarma-wifi-4g-ax-home-hikvision-16-zonas-sensor/p/MLA43987591",
+      "pagina": "https://www.mercadolibre.com.ar/kit-panel-alarma-wifi-4g-ax-home-hikvision-16-zonas-sensor/p/MLA43987591",
+      "estado": "ML_LINK_PENDING",
+      "nota": "19/12: pendiente generar meli.la con Barra de afiliados en navegador y confirmar precio de contado, vendedor (Tienda oficial/MercadoLíder) y stock."
+    }
   ]
 }
