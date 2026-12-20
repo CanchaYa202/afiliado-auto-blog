@@ -1168,17 +1168,23 @@
   "monitor-portatil-usb-c-notebook-teletrabajo-cual-conviene-arzopa-asus-gadnic": [
     {
       "producto": "Monitor Portátil Gadnic 15,6″ Funda Soporte FHD IPS (USB-C + Mini HDMI)",
-      "url": "ML_LINK_PENDING",
+      "url": "https://meli.la/1ZrwhZC",
       "pagina": "https://www.mercadolibre.com.ar/monitor-portatil-gadnic-156-funda-soporte-fhd-multiple-conexion-ligero-pantalla-compacta/p/MLA46957012",
-      "estado": "ML_LINK_PENDING",
-      "nota": "20/12: pendiente generar meli.la con Barra de afiliados en navegador y confirmar precio de contado, vendedor (Tienda oficial/MercadoLíder) y stock."
+      "estado": "OK",
+      "nota": "20/12: meli.la generado con Compartir; Nuevo, oferta por defecto (Mejor precio). 301 matt_tool=59878850 verificado.",
+      "seller": "Tienda oficial Bidcom (MercadoLíder Platinum)",
+      "stock": "+50 disponibles",
+      "precio_20_12_2026": "$155.699,99 de contado (ML lo marca antes a $316.649, 50% OFF)"
     },
     {
       "producto": "Monitor Portátil Arzopa Z1FC 16,1″ 144 Hz FHD IPS (USB-C + Mini HDMI)",
-      "url": "ML_LINK_PENDING",
-      "pagina": "https://www.mercadolibre.com.ar/monitor-portatil-arzopa-z1fc-161-144hz-fhd-ips/p/MLA48169378",
-      "estado": "ML_LINK_PENDING",
-      "nota": "20/12: pendiente generar meli.la con Barra de afiliados en navegador y confirmar precio de contado, vendedor (Tienda oficial/MercadoLíder) y stock."
+      "url": "https://meli.la/2XvpmHM",
+      "pagina": "https://www.mercadolibre.com.ar/monitor-portatil-gamer-ips-arzopa-z1fc-de-161-y-144-hz-negro/p/MLA46016089",
+      "estado": "OK",
+      "nota": "20/12: meli.la generado con Compartir; Nuevo, oferta por defecto (redirigió desde /p/MLA48169378). 301 matt_tool=59878850 verificado.",
+      "seller": "Tienda oficial DEL MUNDO A TUS MANOS (MercadoLíder Platinum)",
+      "stock": "disponible",
+      "precio_20_12_2026": "$667.099 de contado (sin precio anterior mostrado)"
     }
   ]
 }

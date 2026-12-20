@@ -44,10 +44,10 @@ El tamaño ideal depende de cuánto lo movés y qué notebook usás todos los d�
 Si hoy tuviera que elegir dos opciones concretas y bien diferenciadas para teletrabajo en Argentina, iría por una de estas dos según tu presupuesto y exigencia de pantalla:
 
 > **Opción práctica para teletrabajo diario (kit completo):**
-> - [Monitor Portátil Gadnic 15,6″ Full HD IPS con Funda Soporte](https://www.mercadolibre.com.ar/monitor-portatil-gadnic-156-funda-soporte-fhd-multiple-conexion-ligero-pantalla-compacta/p/MLA46957012) — Pantalla IPS 1920×1080 de 60 Hz, 220 cd/m², 2 puertos USB-C + 1 mini HDMI, parlantes integrados y caja muy completa (trae funda soporte, cable USB-C, cable mini HDMI y cargador 5V/3A). Ideal si trabajás en interiores y querés una segunda pantalla lista para enchufar sin comprar accesorios aparte.
+> - [Monitor Portátil Gadnic 15,6″ Full HD IPS con Funda Soporte](https://meli.la/1ZrwhZC) — Pantalla IPS 1920×1080 de 60 Hz, 220 cd/m², 2 puertos USB-C + 1 mini HDMI, parlantes integrados y caja muy completa (trae funda soporte, cable USB-C, cable mini HDMI y cargador 5V/3A). Ideal si trabajás en interiores y querés una segunda pantalla lista para enchufar sin comprar accesorios aparte.
 
 > **Mejor pantalla, soporte integrado y fluidez (16,1″ y 144 Hz):**
-> - [Monitor Portátil Arzopa Z1FC 16,1″ Full HD IPS 144 Hz](https://www.mercadolibre.com.ar/monitor-portatil-arzopa-z1fc-161-144hz-fhd-ips/p/MLA48169378) — Panel IPS de 16,1″ con 300 nits de brillo, contraste 1000:1, 106 % sRGB y 144 Hz en un cuerpo metálico de ~780 g con pie kickstand integrado (horizontal y vertical), 2 USB-C + mini HDMI y cables incluidos. La mejor elección si trabajás en ambientes luminosos, necesitás mejores colores o también lo vas a usar para gaming.
+> - [Monitor Portátil Arzopa Z1FC 16,1″ Full HD IPS 144 Hz](https://meli.la/2XvpmHM) — Panel IPS de 16,1″ con 300 nits de brillo, contraste 1000:1, 106 % sRGB y 144 Hz en un cuerpo metálico de ~780 g con pie kickstand integrado (horizontal y vertical), 2 USB-C + mini HDMI y cables incluidos. La mejor elección si trabajás en ambientes luminosos, necesitás mejores colores o también lo vas a usar para gaming.
 
 *(Antes de confirmar la compra, verificá en la publicación el precio actualizado, la reputación del vendedor —preferentemente tienda oficial o MercadoLíder— y si ofrece cuotas sin interés.)*
 
