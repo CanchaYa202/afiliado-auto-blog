@@ -65,10 +65,10 @@ No cobra mantenimiento mensual, pero tiene **USD 5 de emisión** y una **comisi�
 Si vas a pagar todo el día con el celular (Apple Pay, Google Pay y Pix) y llevar una tarjeta física de respaldo, estos dos accesorios prácticos resuelven los dos problemas más comunes en viaje:
 
 > **Para mantener el celular siempre con carga en cualquier país:**
-> - [Adaptador de Viaje Universal Inpro 25W GaN III](https://www.mercadolibre.com.ar/adaptador-de-viaje-universal-travel-adaptor-25w-inpro/p/MLA63914562) — Adaptador universal de viaje con tecnología GaN III de 25W, útil para enchufar en distintos países sin cargar varios adaptadores sueltos y mantener el teléfono listo para pagos contactless y Pix.
+> - [Adaptador de Viaje Universal Inpro 25W GaN III](https://meli.la/1vxJKMi) — Adaptador universal de viaje con tecnología GaN III de 25W, útil para enchufar en distintos países sin cargar varios adaptadores sueltos y mantener el teléfono listo para pagos contactless y Pix.
 
 > **Para proteger pasaporte, efectivo y tarjeta física de respaldo:**
-> - [Porta Valor Samsonite de Viaje con Seguridad RFID Antirrobo (Negro)](https://www.mercadolibre.com.ar/porta-valor-samsonite-de-viaje-con-seguridad-rfid-antirobo-negro-liso/p/MLA49748734) — Porta valor de viaje Samsonite con seguridad RFID antirrobo en color negro liso, práctico para llevar documentación, dólares y tu tarjeta física resguardados en aeropuertos y traslados.
+> - [Porta Valor Samsonite de Viaje con Seguridad RFID Antirrobo (Negro)](https://meli.la/1LPFR9b) — Porta valor de viaje Samsonite con seguridad RFID antirrobo en color negro liso, práctico para llevar documentación, dólares y tu tarjeta física resguardados en aeropuertos y traslados.
 
 *(Antes de confirmar la compra, verificá en la publicación el precio actualizado, el stock y que el vendedor sea tienda oficial o MercadoLíder.)*
 

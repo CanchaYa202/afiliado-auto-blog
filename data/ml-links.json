@@ -1190,17 +1190,23 @@
   "tarjeta-prepaga-viajar-al-exterior-argentina-astropay-belo-prex-takenos-cual-conviene": [
     {
       "producto": "Adaptador de Viaje Universal Inpro 25W GaN III",
-      "url": "https://www.mercadolibre.com.ar/adaptador-de-viaje-universal-travel-adaptor-25w-inpro/p/MLA63914562",
+      "url": "https://meli.la/1vxJKMi",
       "pagina": "https://www.mercadolibre.com.ar/adaptador-de-viaje-universal-travel-adaptor-25w-inpro/p/MLA63914562",
-      "estado": "ML_LINK_PENDING",
-      "nota": "21/12: ML bloqueó WebFetch (403). Pendiente generar meli.la con Barra de afiliados en navegador y confirmar precio de contado, vendedor (Tienda oficial Inpro / MercadoLíder) y stock."
+      "estado": "OK",
+      "nota": "21/12: meli.la generado con Compartir; Nuevo, oferta por defecto. 301 matt_tool=59878850 verificado.",
+      "seller": "Tienda oficial Inpro (ELECTRO RUTA 3)",
+      "stock": "+10 disponibles",
+      "precio_21_12_2026": "$65.549,99 de contado (ML lo marca antes a $69.000, 5% OFF)"
     },
     {
       "producto": "Porta Valor Samsonite de Viaje con Seguridad RFID Antirrobo (Negro)",
-      "url": "https://www.mercadolibre.com.ar/porta-valor-samsonite-de-viaje-con-seguridad-rfid-antirobo-negro-liso/p/MLA49748734",
+      "url": "https://meli.la/1LPFR9b",
       "pagina": "https://www.mercadolibre.com.ar/porta-valor-samsonite-de-viaje-con-seguridad-rfid-antirobo-negro-liso/p/MLA49748734",
-      "estado": "ML_LINK_PENDING",
-      "nota": "21/12: ML bloqueó WebFetch (403). Pendiente generar meli.la con Barra de afiliados en navegador y confirmar precio de contado, vendedor (Tienda oficial / MercadoLíder) y stock."
+      "estado": "OK",
+      "nota": "21/12: meli.la generado con Compartir; Nuevo, oferta por defecto. 301 matt_tool=59878850 verificado.",
+      "seller": "TODOIOBJETOS (MercadoLíder)",
+      "stock": "disponible (envío Full)",
+      "precio_21_12_2026": "$38.399,99 de contado (ML lo marca antes a $46.314, 17% OFF)"
     }
   ]
 }
