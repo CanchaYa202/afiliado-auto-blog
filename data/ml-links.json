@@ -1186,5 +1186,21 @@
       "stock": "disponible",
       "precio_20_12_2026": "$667.099 de contado (sin precio anterior mostrado)"
     }
+  ],
+  "tarjeta-prepaga-viajar-al-exterior-argentina-astropay-belo-prex-takenos-cual-conviene": [
+    {
+      "producto": "Adaptador de Viaje Universal Inpro 25W GaN III",
+      "url": "https://www.mercadolibre.com.ar/adaptador-de-viaje-universal-travel-adaptor-25w-inpro/p/MLA63914562",
+      "pagina": "https://www.mercadolibre.com.ar/adaptador-de-viaje-universal-travel-adaptor-25w-inpro/p/MLA63914562",
+      "estado": "ML_LINK_PENDING",
+      "nota": "21/12: ML bloqueó WebFetch (403). Pendiente generar meli.la con Barra de afiliados en navegador y confirmar precio de contado, vendedor (Tienda oficial Inpro / MercadoLíder) y stock."
+    },
+    {
+      "producto": "Porta Valor Samsonite de Viaje con Seguridad RFID Antirrobo (Negro)",
+      "url": "https://www.mercadolibre.com.ar/porta-valor-samsonite-de-viaje-con-seguridad-rfid-antirobo-negro-liso/p/MLA49748734",
+      "pagina": "https://www.mercadolibre.com.ar/porta-valor-samsonite-de-viaje-con-seguridad-rfid-antirobo-negro-liso/p/MLA49748734",
+      "estado": "ML_LINK_PENDING",
+      "nota": "21/12: ML bloqueó WebFetch (403). Pendiente generar meli.la con Barra de afiliados en navegador y confirmar precio de contado, vendedor (Tienda oficial / MercadoLíder) y stock."
+    }
   ]
 }
