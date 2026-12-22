@@ -73,10 +73,10 @@ Incluso con la franquicia de USD 400, hay cinco casos donde **comprar localmente
 Si traés tecnología o pequeños electrodomésticos desde Estados Unidos —o querés cuidar equipos importados sin garantía local—, estos dos accesorios en Mercado Libre Argentina resuelven los dos problemas eléctricos más frecuentes:
 
 > **Para usar equipos importados de 110V (EE. UU.) en la red argentina de 220V:**
-> - [Transformador 220V a 110V 1000W Autotransformador Universal](https://www.mercadolibre.com.ar/transformador-220v-110v-1000w-autotransformador-universal/p/MLA65106382) — Autotransformador reductor de 220V a 110V (50/60 Hz) con hasta 1.000 W de potencia máxima soportada. Útil para equipos comprados en Estados Unidos que no son bivolt (chequeá siempre que el consumo del aparato en watts sea menor a la capacidad del transformador).
+> - [Transformador 220V a 110V 1000W Autotransformador Universal](https://meli.la/2mzF21W) — Autotransformador reductor de 220V a 110V (50/60 Hz) con hasta 1.000 W de potencia máxima soportada. Útil para equipos comprados en Estados Unidos que no son bivolt (chequeá siempre que el consumo del aparato en watts sea menor a la capacidad del transformador).
 
 > **Para proteger notebooks, monitores, consolas y electrónica sensible ante picos de tensión:**
-> - [Estabilizador de Voltaje TRV Micro Volt L 1200VA (4 tomas)](https://www.mercadolibre.com.ar/estabilizador-de-voltaje-trv-micro-volt-l-1200va-4-tomas-negro-led-pc-tv/p/MLA22629147) — Estabilizador de tensión con 1200 VA de potencia pico, 4 tomas y alarma sonora por sobrecarga, pensado para computadoras, notebooks, monitores, consolas de videojuegos y módems. Una inversión chica para resguardar equipos importados o sin garantía local.
+> - [Estabilizador de Voltaje TRV Micro Volt L 1200VA (4 tomas)](https://meli.la/2ECbxuR) — Estabilizador de tensión con 1200 VA de potencia pico, 4 tomas y alarma sonora por sobrecarga, pensado para computadoras, notebooks, monitores, consolas de videojuegos y módems. Una inversión chica para resguardar equipos importados o sin garantía local.
 
 *(Antes de confirmar la compra, verificá en la publicación el precio actualizado, el stock y que el vendedor sea tienda oficial o MercadoLíder.)*
 

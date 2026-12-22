@@ -1212,17 +1212,23 @@
   "comprar-en-el-exterior-por-courier-privado-vs-comprar-en-argentina-impuestos-y-cuando-conviene": [
     {
       "producto": "Transformador 220V a 110V 1000W Autotransformador Universal",
-      "url": "ML_LINK_PENDING",
+      "url": "https://meli.la/2mzF21W",
       "pagina": "https://www.mercadolibre.com.ar/transformador-220v-110v-1000w-autotransformador-universal/p/MLA65106382",
-      "estado": "ML_LINK_PENDING",
-      "nota": "22/12: pendiente verificar stock/precio/vendedor MercadoLíder o Tienda Oficial y generar link meli.la en navegador (Barra de afiliados)."
+      "estado": "OK",
+      "nota": "22/12: meli.la generado con Compartir; Nuevo, oferta por defecto. 301 matt_tool=59878850 verificado.",
+      "seller": "Tienda oficial Trafolec",
+      "stock": "+25 disponibles (envío Full)",
+      "precio_22_12_2026": "$95.962 de contado (ML lo marca antes a $120.000, 20% OFF)"
     },
     {
       "producto": "Estabilizador de Voltaje TRV Micro Volt L 1200VA 4 Tomas",
-      "url": "ML_LINK_PENDING",
+      "url": "https://meli.la/2ECbxuR",
       "pagina": "https://www.mercadolibre.com.ar/estabilizador-de-voltaje-trv-micro-volt-l-1200va-4-tomas-negro-led-pc-tv/p/MLA22629147",
-      "estado": "ML_LINK_PENDING",
-      "nota": "22/12: pendiente verificar stock/precio/vendedor MercadoLíder o Tienda Oficial y generar link meli.la en navegador (Barra de afiliados)."
+      "estado": "OK",
+      "nota": "22/12: meli.la generado con Compartir; Nuevo, oferta por defecto. 301 matt_tool=59878850 verificado.",
+      "seller": "Tienda oficial Trv Electronics (MercadoLíder Platinum)",
+      "stock": "+50 disponibles (envío Full)",
+      "precio_22_12_2026": "$47.548,15 de contado (sin precio anterior mostrado)"
     }
   ]
 }
