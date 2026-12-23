@@ -1234,17 +1234,23 @@
   "modo-vs-mercado-pago-vs-cuenta-dni-pagar-con-qr-reintegros-argentina-cual-conviene": [
     {
       "producto": "Cargador Portátil Xiaomi Power Bank 22.5W 10000 mAh (Azul)",
-      "url": "https://www.mercadolibre.com.ar/cargador-portatil-xiaomi-power-bank-225w-10000-mah-color-azul/p/MLA61060410",
+      "url": "https://meli.la/2TZTFV6",
       "pagina": "https://www.mercadolibre.com.ar/cargador-portatil-xiaomi-power-bank-225w-10000-mah-color-azul/p/MLA61060410",
-      "estado": "ML_LINK_PENDING",
-      "nota": "23/12: ML_LINK_PENDING — pendiente generar link oficial meli.la con Barra de afiliados y confirmar precio, stock y reputación del vendedor (MercadoLíder/Tienda Oficial)."
+      "estado": "OK",
+      "nota": "23/12: meli.la generado con Compartir; Nuevo, oferta por defecto. 301 matt_tool=59878850 verificado.",
+      "seller": "Tienda oficial Electro World Group (MercadoLíder Platinum)",
+      "stock": "+25 disponibles",
+      "precio_23_12_2026": "$53.252,03 de contado (ML lo marca antes a $79.999, 33% OFF)"
     },
     {
-      "producto": "Tarjetero RFID Minimalista de Aluminio para 10 Tarjetas (Negro Fibra de Carbono)",
-      "url": "https://www.mercadolibre.com.ar/tarjetero-rfid-de-10-tarjetas-minimalista-billetera-aluminio-color-negro-diseno-de-la-tela-fibra-de-carbono/p/MLA52289957",
-      "pagina": "https://www.mercadolibre.com.ar/tarjetero-rfid-de-10-tarjetas-minimalista-billetera-aluminio-color-negro-diseno-de-la-tela-fibra-de-carbono/p/MLA52289957",
-      "estado": "ML_LINK_PENDING",
-      "nota": "23/12: ML_LINK_PENDING — pendiente generar link oficial meli.la con Barra de afiliados y confirmar precio, stock y reputación del vendedor (MercadoLíder/Tienda Oficial)."
+      "producto": "Billetera Tarjetero de Aluminio Minimalista con Bloqueo RFID (Negro)",
+      "url": "https://meli.la/2Tm8qud",
+      "pagina": "https://www.mercadolibre.com.ar/billetera-tarjetero-aluminio-minimalista-para-12-tarjetas-antirrobo-metalico-automatico-pop-up-elastico-bloq-rfid-negro/p/MLA64966974",
+      "estado": "OK",
+      "nota": "23/12: reemplaza al tarjetero MLA52289957 (no disponible). Título ML dice 12 tarjetas, ficha dice 6 divisiones: no publicar capacidad. 301 matt_tool=59878850 verificado.",
+      "seller": "Tienda oficial DLP Importaciones (MercadoLíder Platinum)",
+      "stock": "+5 disponibles (envío Full)",
+      "precio_23_12_2026": "$37.999,05 de contado (ML lo marca antes a $39.999, 5% OFF)"
     }
   ]
 }

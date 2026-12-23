@@ -3,7 +3,7 @@ title: "MODO vs Mercado Pago vs Cuenta DNI: cuál conviene para pagar con QR y a
 description: "Comparativa entre MODO, Mercado Pago y Cuenta DNI para pagar con QR en Argentina: cómo funciona el QR interoperable, dónde rinden más los reintegros y cómo combinarlas."
 date: 2026-12-23
 tags: ["finanzas personales", "guía de compra", "billeteras virtuales"]
-products: ["Cargador Portátil Xiaomi Power Bank 22.5W 10000 mAh", "Tarjetero RFID Minimalista de Aluminio para 10 Tarjetas"]
+products: ["Cargador Portátil Xiaomi Power Bank 22.5W 10000 mAh", "Billetera Tarjetero de Aluminio Minimalista con Bloqueo RFID"]
 ---
 
 Pagar con código QR desde el celular ya es la norma en supermercados, comercios de barrio, farmacias y transporte público en Argentina. Pero qué app abrís en la caja importa: entre **MODO**, **Mercado Pago** y **Cuenta DNI** hay diferencias concretas en cómo acreditan los descuentos, qué medios de pago admiten y en qué rubros te hacen ahorrar más cada mes.
@@ -70,10 +70,10 @@ Lo más rentable no es casarse con una sola, sino **darle un rol claro a cada ap
 Si pagás casi todo desde el celular con QR, estos dos accesorios en Mercado Libre Argentina resuelven los dos imprevistos más comunes en la caja:
 
 > **Para no quedarte sin batería justo al pagar:**
-> - [Cargador Portátil Xiaomi Power Bank 22.5W 10000 mAh (Azul)](https://www.mercadolibre.com.ar/cargador-portatil-xiaomi-power-bank-225w-10000-mah-color-azul/p/MLA61060410) — Batería externa compacta de 10.000 mAh con carga rápida de hasta 22,5 W, puerto USB-C bidireccional y tres salidas simultáneas. Cómoda para llevar encima todo el día.
+> - [Cargador Portátil Xiaomi Power Bank 22.5W 10000 mAh (Azul)](https://meli.la/2TZTFV6) — Batería externa compacta de 10.000 mAh con carga rápida de hasta 22,5 W, puerto USB-C bidireccional y tres salidas simultáneas. Cómoda para llevar encima todo el día.
 
 > **Para llevar tus tarjetas de respaldo y el DNI protegidos:**
-> - [Tarjetero RFID Minimalista de Aluminio para 10 Tarjetas (Negro Fibra de Carbono)](https://www.mercadolibre.com.ar/tarjetero-rfid-de-10-tarjetas-minimalista-billetera-aluminio-color-negro-diseno-de-la-tela-fibra-de-carbono/p/MLA52289957) — Billetera slim de aluminio con bloqueo RFID para tarjetas contactless y capacidad para hasta 10 tarjetas. Ideal si ya casi no cargás efectivo pero necesitás tener débito, crédito y DNI a mano.
+> - [Billetera Tarjetero de Aluminio Minimalista con Bloqueo RFID (Negro)](https://meli.la/2Tm8qud) — Tarjetero slim de aluminio, de 1 cm de espesor, con protección RFID para tarjetas contactless y clip elástico para billetes. Ideal si ya casi no usás efectivo pero necesitás tener débito, crédito y DNI a mano.
 
 *(Antes de confirmar la compra, verificá en la publicación el precio actualizado, el stock y que el vendedor sea tienda oficial o MercadoLíder.)*
 
