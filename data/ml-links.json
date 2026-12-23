@@ -1230,5 +1230,21 @@
       "stock": "+50 disponibles (envío Full)",
       "precio_22_12_2026": "$47.548,15 de contado (sin precio anterior mostrado)"
     }
+  ],
+  "modo-vs-mercado-pago-vs-cuenta-dni-pagar-con-qr-reintegros-argentina-cual-conviene": [
+    {
+      "producto": "Cargador Portátil Xiaomi Power Bank 22.5W 10000 mAh (Azul)",
+      "url": "https://www.mercadolibre.com.ar/cargador-portatil-xiaomi-power-bank-225w-10000-mah-color-azul/p/MLA61060410",
+      "pagina": "https://www.mercadolibre.com.ar/cargador-portatil-xiaomi-power-bank-225w-10000-mah-color-azul/p/MLA61060410",
+      "estado": "ML_LINK_PENDING",
+      "nota": "23/12: ML_LINK_PENDING — pendiente generar link oficial meli.la con Barra de afiliados y confirmar precio, stock y reputación del vendedor (MercadoLíder/Tienda Oficial)."
+    },
+    {
+      "producto": "Tarjetero RFID Minimalista de Aluminio para 10 Tarjetas (Negro Fibra de Carbono)",
+      "url": "https://www.mercadolibre.com.ar/tarjetero-rfid-de-10-tarjetas-minimalista-billetera-aluminio-color-negro-diseno-de-la-tela-fibra-de-carbono/p/MLA52289957",
+      "pagina": "https://www.mercadolibre.com.ar/tarjetero-rfid-de-10-tarjetas-minimalista-billetera-aluminio-color-negro-diseno-de-la-tela-fibra-de-carbono/p/MLA52289957",
+      "estado": "ML_LINK_PENDING",
+      "nota": "23/12: ML_LINK_PENDING — pendiente generar link oficial meli.la con Barra de afiliados y confirmar precio, stock y reputación del vendedor (MercadoLíder/Tienda Oficial)."
+    }
   ]
 }
