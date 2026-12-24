@@ -1256,17 +1256,23 @@
   "kamado-ceramico-vs-horno-pizzero-a-gas-portatil-patio-balcon-cual-conviene": [
     {
       "producto": "Parrilla Ahumador Tromen Kamado 18\" Cerámica Negra con Tapa y Mesa Auxiliar",
-      "url": "https://www.mercadolibre.com.ar/parrilla-ahumador-tromen-kamado-18-ceramica-negra-con-tapa-y-mesa-auxiliar/p/MLA65066603",
+      "url": "https://meli.la/1EFkPU6",
       "pagina": "https://www.mercadolibre.com.ar/parrilla-ahumador-tromen-kamado-18-ceramica-negra-con-tapa-y-mesa-auxiliar/p/MLA65066603",
-      "estado": "ML_LINK_PENDING",
-      "nota": "24/12: pendiente verificar precio, stock y reputación del vendedor en navegador y generar link oficial meli.la con la Barra de afiliados."
+      "estado": "OK",
+      "nota": "24/12: meli.la generado con Compartir; Nuevo, oferta por defecto (Mejor precio). Área de cocción 37,5 cm según ficha. 301 matt_tool=59878850 verificado.",
+      "seller": "Tienda oficial Tromen",
+      "stock": "+10 disponibles",
+      "precio_24_12_2026": "$1.838.549 de contado"
     },
     {
-      "producto": "Ooni Koda 12 Horno de Encimera a Gas Portátil (GLP)",
-      "url": "https://www.mercadolibre.com.ar/ooni-pizza-ovens-koda-12-horno-de-encimera-a-gas-glp-negrogris/p/MLA19320242",
-      "pagina": "https://www.mercadolibre.com.ar/ooni-pizza-ovens-koda-12-horno-de-encimera-a-gas-glp-negrogris/p/MLA19320242",
-      "estado": "ML_LINK_PENDING",
-      "nota": "24/12: pendiente verificar precio, stock, regulador y reputación del vendedor en navegador y generar link oficial meli.la con la Barra de afiliados."
+      "producto": "Horno a Gas Portátil Scatola Pizzaioli",
+      "url": "https://meli.la/1q2snXW",
+      "pagina": "https://www.mercadolibre.com.ar/horno-a-gas-portatil-pizzaioli/up/MLAU397393403",
+      "estado": "OK",
+      "nota": "24/12: reemplaza al Ooni Koda 12 MLA19320242 (no disponible). La publicación no aclara regulador. 301 matt_tool=59878850 verificado.",
+      "seller": "SCATOLA OFICIAL (MercadoLíder)",
+      "stock": "+5 disponibles",
+      "precio_24_12_2026": "$1.172.999,99 de contado (ML lo marca antes a $1.329.000, 11% OFF)"
     }
   ]
 }
