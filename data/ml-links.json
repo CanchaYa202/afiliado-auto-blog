@@ -1274,5 +1274,21 @@
       "stock": "+5 disponibles",
       "precio_24_12_2026": "$1.172.999,99 de contado (ML lo marca antes a $1.329.000, 11% OFF)"
     }
+  ],
+  "gimbal-estabilizador-celular-3-ejes-dji-osmo-mobile-vs-insta360-flow-vs-zhiyun-cual-conviene": [
+    {
+      "producto": "DJI Osmo Mobile 7 (Estabilizador 3 Ejes Plegable con Trípode Integrado)",
+      "url": "ML_LINK_PENDING",
+      "pagina": "https://www.mercadolibre.com.ar/dji-osmo-mobile-7-estabilizador-para-celular-gimbal-3-ejes-plegable-300g-tripode-integrado/p/MLA46092344",
+      "estado": "ML_LINK_PENDING",
+      "nota": "25/12: pendiente generar meli.la con Barra de afiliados y verificar precio/stock/vendedor en navegador."
+    },
+    {
+      "producto": "Insta360 Flow 2 Pro (Gimbal Estabilizador 3 Ejes con Deep Track 4.0 y Apple DockKit)",
+      "url": "ML_LINK_PENDING",
+      "pagina": "https://www.mercadolibre.com.ar/insta360-flow-2-pro-gimbal-estabilizador-avanzado-color-blanco/p/MLA47597015",
+      "estado": "ML_LINK_PENDING",
+      "nota": "25/12: pendiente generar meli.la con Barra de afiliados y verificar precio/stock/vendedor en navegador."
+    }
   ]
 }
