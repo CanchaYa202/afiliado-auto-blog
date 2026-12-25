@@ -1277,18 +1277,24 @@
   ],
   "gimbal-estabilizador-celular-3-ejes-dji-osmo-mobile-vs-insta360-flow-vs-zhiyun-cual-conviene": [
     {
-      "producto": "DJI Osmo Mobile 7 (Estabilizador 3 Ejes Plegable con Trípode Integrado)",
-      "url": "ML_LINK_PENDING",
-      "pagina": "https://www.mercadolibre.com.ar/dji-osmo-mobile-7-estabilizador-para-celular-gimbal-3-ejes-plegable-300g-tripode-integrado/p/MLA46092344",
-      "estado": "ML_LINK_PENDING",
-      "nota": "25/12: pendiente generar meli.la con Barra de afiliados y verificar precio/stock/vendedor en navegador."
+      "producto": "DJI Osmo Mobile 7 (Estabilizador 3 Ejes, Gris)",
+      "url": "https://meli.la/25m7UZ8",
+      "pagina": "https://www.mercadolibre.com.ar/dji-estabilizador-osmo-mobile-7-profesional-7ma-gen-3-ejes/up/MLAU3112670312",
+      "estado": "OK",
+      "nota": "25/12: reemplaza a MLA46092344 (vendedor ÓPALO, sin Tienda oficial ni MercadoLíder a la vista, última unidad). Nuevo. 301 matt_tool=59878850 verificado.",
+      "seller": "Tienda oficial Bidcom",
+      "stock": "+50 disponibles",
+      "precio_25_12_2026": "$325.999 de contado (ML lo marca antes a $483.349, 32% OFF)"
     },
     {
-      "producto": "Insta360 Flow 2 Pro (Gimbal Estabilizador 3 Ejes con Deep Track 4.0 y Apple DockKit)",
-      "url": "ML_LINK_PENDING",
-      "pagina": "https://www.mercadolibre.com.ar/insta360-flow-2-pro-gimbal-estabilizador-avanzado-color-blanco/p/MLA47597015",
-      "estado": "ML_LINK_PENDING",
-      "nota": "25/12: pendiente generar meli.la con Barra de afiliados y verificar precio/stock/vendedor en navegador."
+      "producto": "Insta360 Flow 2 Pro Standard Bundle (Gris piedra)",
+      "url": "https://meli.la/2PvbLrc",
+      "pagina": "https://www.mercadolibre.com.ar/insta360-flow-2-pro-standard-bundle-stone-gray-color-gris/p/MLA50159668",
+      "estado": "OK",
+      "nota": "25/12: reemplaza a MLA47597015 (no disponible). Nuevo, oferta por defecto (Mejor precio). 301 matt_tool=59878850 verificado.",
+      "seller": "Tienda oficial Mercado Libre",
+      "stock": "+5 disponibles",
+      "precio_25_12_2026": "$310.954,91 de contado (ML lo marca antes a $451.999, 31% OFF)"
     }
   ]
 }

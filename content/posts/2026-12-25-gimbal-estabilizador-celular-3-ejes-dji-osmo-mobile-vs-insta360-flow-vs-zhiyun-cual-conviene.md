@@ -72,10 +72,10 @@ Si usás teléfonos pesados con lentes acoplables o micrófonos encima, el **Zhi
 Estos dos modelos disponibles en Mercado Libre Argentina cubren los dos perfiles principales:
 
 > **Si buscás un gimbal liviano, simple y confiable para viajes (Android o iPhone):**
-> - [DJI Osmo Mobile 7 (Estabilizador 3 Ejes Plegable con Trípode Integrado)](https://www.mercadolibre.com.ar/dji-osmo-mobile-7-estabilizador-para-celular-gimbal-3-ejes-plegable-300g-tripode-integrado/p/MLA46092344) — Estabilizador plegable de 3 ejes de unos 300 g con trípode integrado de 67 mm, abrazadera magnética y batería de 3.350 mAh (hasta 10 horas). Soporta teléfonos de 170 a 300 g.
+> - [DJI Osmo Mobile 7 (Estabilizador 3 Ejes, Gris)](https://meli.la/25m7UZ8) — Estabilizador plegable de 3 ejes de unos 300 g con trípode integrado de 67 mm, abrazadera magnética y batería de 3.350 mAh (hasta 10 horas). Soporta teléfonos de 170 a 300 g.
 
 > **Si grabás con iPhone o querés un todo-en-uno con seguimiento nativo y varilla integrada:**
-> - [Insta360 Flow 2 Pro (Gimbal Estabilizador 3 Ejes con Deep Track 4.0 y Apple DockKit)](https://www.mercadolibre.com.ar/insta360-flow-2-pro-gimbal-estabilizador-avanzado-color-blanco/p/MLA47597015) — Gimbal plegable de 3 ejes con trípode y palo selfie integrados, seguimiento panorámico de 360°, Deep Track 4.0 y soporte Apple DockKit. Admite celulares de 130 a 300 g y hasta 10 horas de uso.
+> - [Insta360 Flow 2 Pro Standard Bundle (Gris piedra)](https://meli.la/2PvbLrc) — Gimbal plegable de 3 ejes con trípode y palo selfie integrados, seguimiento panorámico de 360°, Deep Track 4.0 y soporte Apple DockKit. Admite celulares de 130 a 300 g y hasta 10 horas de uso.
 
 *(Antes de confirmar la compra, verificá en la publicación el precio actualizado, el stock, los accesorios incluidos y que el vendedor sea tienda oficial o MercadoLíder.)*
 
