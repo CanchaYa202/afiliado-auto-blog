@@ -1296,5 +1296,21 @@
       "stock": "+5 disponibles",
       "precio_25_12_2026": "$310.954,91 de contado (ML lo marca antes a $451.999, 31% OFF)"
     }
+  ],
+  "hub-usb-c-multipuerto-docking-station-notebook-home-office-ugreen-baseus-anker-tp-link-cual-conviene": [
+    {
+      "producto": "Hub USB-C TP-Link UH9120C 9 en 1 (HDMI 4K@60Hz, RJ45 Gigabit, SD/microSD, PD 100W)",
+      "url": "ML_LINK_PENDING",
+      "pagina": "https://www.mercadolibre.com.ar/hub-tp-link-uh9120c-hub-usb-c-9-en-1-con-puerto-hdmi-4k60hz-ranuras-para-sd-y-microsd-y-carga-rapida/p/MLA47008695",
+      "estado": "ML_LINK_PENDING",
+      "nota": "26/12: pendiente generar meli.la con Barra de afiliados y verificar precio/stock/vendedor en navegador."
+    },
+    {
+      "producto": "Hub USB-C Ugreen UNO 6 en 1 (HDMI 4K@60Hz, 10 Gbps, Carga PD 100W)",
+      "url": "ML_LINK_PENDING",
+      "pagina": "https://www.mercadolibre.com.ar/hub-usb-c-ugreen-uno-6-en-1-con-hdmi-4k-y-carga-pd-100w-plateado/p/MLA41736945",
+      "estado": "ML_LINK_PENDING",
+      "nota": "26/12: pendiente generar meli.la con Barra de afiliados y verificar precio/stock/vendedor en navegador."
+    }
   ]
 }
