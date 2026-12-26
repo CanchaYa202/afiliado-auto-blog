@@ -1300,17 +1300,23 @@
   "hub-usb-c-multipuerto-docking-station-notebook-home-office-ugreen-baseus-anker-tp-link-cual-conviene": [
     {
       "producto": "Hub USB-C TP-Link UH9120C 9 en 1 (HDMI 4K@60Hz, RJ45 Gigabit, SD/microSD, PD 100W)",
-      "url": "ML_LINK_PENDING",
+      "url": "https://meli.la/2vd2Le8",
       "pagina": "https://www.mercadolibre.com.ar/hub-tp-link-uh9120c-hub-usb-c-9-en-1-con-puerto-hdmi-4k60hz-ranuras-para-sd-y-microsd-y-carga-rapida/p/MLA47008695",
-      "estado": "ML_LINK_PENDING",
-      "nota": "26/12: pendiente generar meli.la con Barra de afiliados y verificar precio/stock/vendedor en navegador."
+      "estado": "verificado",
+      "seller": "TENDEX (MercadoLíder)",
+      "stock": "2 disponibles (Nuevo)",
+      "precio_26_12_2026": "$115.943",
+      "nota": "Verificado 26/12/2026 en navegador: oferta principal Mejor precio, Nuevo, 2 disponibles, TENDEX (MercadoLíder, +10 mil ventas)."
     },
     {
       "producto": "Hub USB-C Ugreen UNO 6 en 1 (HDMI 4K@60Hz, 10 Gbps, Carga PD 100W)",
-      "url": "ML_LINK_PENDING",
-      "pagina": "https://www.mercadolibre.com.ar/hub-usb-c-ugreen-uno-6-en-1-con-hdmi-4k-y-carga-pd-100w-plateado/p/MLA41736945",
-      "estado": "ML_LINK_PENDING",
-      "nota": "26/12: pendiente generar meli.la con Barra de afiliados y verificar precio/stock/vendedor en navegador."
+      "url": "https://meli.la/2UuLoHr",
+      "pagina": "https://www.mercadolibre.com.ar/hub-usb-c-ugreen-uno-6-en-1-con-hdmi-4k-y-carga-pd-100w-plateado/p/MLA41736945?pdp_filters=item_id:MLA1511348355",
+      "estado": "verificado",
+      "seller": "FARODEHOGAR (MercadoLíder)",
+      "stock": "+25 disponibles (Nuevo)",
+      "precio_26_12_2026": "$78.539 (antes $121.799, 35% OFF)",
+      "nota": "Verificado 26/12/2026 en navegador: reemplaza la oferta original de SHOPPING NET (quedaba 1 unidad). Mismo modelo, vendido por FARODEHOGAR (MercadoLíder, +10 mil ventas)."
     }
   ]
 }

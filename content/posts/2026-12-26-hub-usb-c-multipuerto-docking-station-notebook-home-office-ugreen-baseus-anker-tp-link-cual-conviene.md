@@ -84,10 +84,10 @@ Si necesitás conectar dos o tres monitores, el **Baseus Spacemate 11 en 1** vie
 Estos dos modelos disponibles en Mercado Libre Argentina cubren los dos perfiles principales de home office y trabajo móvil:
 
 > **Si buscás un hub completo para tu escritorio fijo (monitor 4K@60Hz, cable de red, 4 puertos USB y lector de tarjetas):**
-> - [Hub USB-C TP-Link UH9120C 9 en 1 (HDMI 4K@60Hz, RJ45 Gigabit, SD/microSD, PD 100W)](https://www.mercadolibre.com.ar/hub-tp-link-uh9120c-hub-usb-c-9-en-1-con-puerto-hdmi-4k60hz-ranuras-para-sd-y-microsd-y-carga-rapida/p/MLA47008695) — Convierte un puerto USB-C en 9 conexiones: HDMI 4K a 60 Hz, Ethernet Gigabit de 1 Gbps, 3× USB-A + 1× USB-C (5 Gbps), ranuras SD/microSD UHS-I y carga pass-through PD de hasta 100 W.
+> - [Hub USB-C TP-Link UH9120C 9 en 1 (HDMI 4K@60Hz, RJ45 Gigabit, SD/microSD, PD 100W)](https://meli.la/2vd2Le8) — Convierte un puerto USB-C en 9 conexiones: HDMI 4K a 60 Hz, Ethernet Gigabit de 1 Gbps, 3× USB-A + 1× USB-C (5 Gbps), ranuras SD/microSD UHS-I y carga pass-through PD de hasta 100 W.
 
 > **Si priorizás portabilidad y transferencia rápida a 10 Gbps (ideal para SSD externos y notebooks modernas):**
-> - [Hub USB-C Ugreen UNO 6 en 1 (HDMI 4K@60Hz, 10 Gbps, Carga PD 100W)](https://www.mercadolibre.com.ar/hub-usb-c-ugreen-uno-6-en-1-con-hdmi-4k-y-carga-pd-100w-plateado/p/MLA41736945) — Hub compacto de aluminio con HDMI 4K a 60 Hz, entrada PD 100 W y 4 puertos USB 3.2 Gen 2 de hasta 10 Gbps (2× USB-C y 2× USB-A), compatible con Windows, macOS y Linux.
+> - [Hub USB-C Ugreen UNO 6 en 1 (HDMI 4K@60Hz, 10 Gbps, Carga PD 100W)](https://meli.la/2UuLoHr) — Hub compacto de aluminio con HDMI 4K a 60 Hz, entrada PD 100 W y 4 puertos USB 3.2 Gen 2 de hasta 10 Gbps (2× USB-C y 2× USB-A), compatible con Windows, macOS y Linux.
 
 *(Antes de confirmar la compra, verificá en la publicación el precio actualizado, el stock y que el vendedor sea tienda oficial o MercadoLíder.)*
 
