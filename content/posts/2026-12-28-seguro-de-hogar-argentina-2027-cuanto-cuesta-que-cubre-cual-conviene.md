@@ -80,10 +80,10 @@ Antes de firmar, revisá tres cosas en las condiciones: **franquicias** (lo que 
 El seguro te cubre cuando el problema ya pasó. Estas dos compras apuntan a prevenir los dos siniestros más comunes del hogar, robos y daños eléctricos, y a tener registro si algo ocurre:
 
 > **Para vigilar tu casa desde el celular y tener grabaciones si hay un robo:**
-> - [Cámara TP-Link Tapo C200 WiFi interior Full HD 360°](https://meli.la/2pMLUoR) — Cámara de interior con giro 360°, visión nocturna infrarroja, detección de movimiento, audio bidireccional y alarma desde la app Tapo. Precio visto el 22/11/2026: $49.199.
+> - [Cámara TP-Link Tapo C200 WiFi interior Full HD 360°](https://meli.la/2pMLUoR) — Cámara de interior con giro 360°, visión nocturna infrarroja, detección de movimiento, audio bidireccional y alarma desde la app Tapo. Precio visto el 28/12/2026: $51.979 de contado (ML la marca antes a $70.000, 25% OFF).
 
 > **Para proteger la PC, la TV o el router de las variaciones de tensión:**
-> - [Estabilizador de Voltaje TRV Micro Volt L 1200VA 4 Tomas](https://meli.la/2ECbxuR) — Estabilizador de 1200 VA con 4 tomas e indicador LED, pensado para PC y TV. Precio visto el 22/12/2026: $47.548,15 de contado.
+> - [Estabilizador de Voltaje TRV Micro Volt L 1200VA 4 Tomas](https://meli.la/2ECbxuR) — Estabilizador de 1200 VA con 4 tomas e indicador LED, pensado para PC y TV. Precio visto el 28/12/2026: $47.548,15 de contado.
 
 *(Antes de confirmar la compra, verificá en la publicación el precio actualizado, el stock y que el vendedor sea tienda oficial o MercadoLíder.)*
 
