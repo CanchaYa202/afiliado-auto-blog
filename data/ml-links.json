@@ -1366,19 +1366,23 @@
   "seguro-de-caucion-vs-garantia-propietaria-alquiler-argentina-2027-cual-conviene": [
     {
       "producto": "Combo mudanza Market Paper: 30 cajas de cartón + 2 cintas de embalar",
-      "url": "ML_LINK_PENDING",
+      "url": "https://meli.la/1F1FP44",
       "pagina": "https://www.mercadolibre.com.ar/combo-mudanza-caja-carton-30-unidades-2-cintas-embalar-mudanza-market-paper/p/MLA36051540",
-      "estado": "ML_LINK_PENDING",
-      "nota": "29/12: pendiente generar meli.la y verificar precio/stock/vendedor y condición en navegador. Precialo informa venta por MARKET PAPER."
+      "estado": "OK",
+      "nota": "29/12: meli.la generado y verificado (301). Nuevo, variante por defecto 30 cajas 30x30x40 cm.",
+      "seller": "Tienda oficial MARKET PAPER",
+      "stock": "+50 disponibles",
+      "precio_29_12_2026": "$31.349 de contado (antes $32.999, 5% OFF)"
     },
     {
       "producto": "Taladro percutor Bosch GSB 13 RE 750 W, mandril 13 mm (caja de cartón)",
       "url": "https://meli.la/2Dbzq64",
       "pagina": "https://www.mercadolibre.com.ar/taladro-percutor-13mm-bosch-gsb13re-750w-color-azul-frecuencia-220/p/MLA34286067",
       "estado": "OK",
-      "seller": "Tienda oficial Central de herramientas",
-      "stock": "a reconfirmar (disponible el 07/12/2026)",
-      "nota": "29/12: meli.la reusado del registro del 07/12. Precio, stock, condición y vendedor a reconfirmar."
+      "seller": "FERMAG LITORAL (MercadoLíder)",
+      "stock": "2 disponibles",
+      "nota": "29/12: verificado en navegador. La oferta por defecto pasó de Tienda oficial Central de herramientas a FERMAG LITORAL (MercadoLíder), quedan 2 unidades. Reconfirmar pronto.",
+      "precio_29_12_2026": "$162.925 de contado (antes $171.500, 5% OFF)"
     }
   ]
 }

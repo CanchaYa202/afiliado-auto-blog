@@ -83,7 +83,7 @@ Antes de cerrar números, sumá todos los gastos de entrada: primer mes, depósi
 Una vez resuelta la garantía, viene la mudanza. Comprá solamente lo que te falte; si podés reutilizar cajas o pedir herramientas prestadas, mejor todavía.
 
 > **Para embalar tus cosas y separarlas por ambiente:**
-> - [Combo mudanza Market Paper: 30 cajas de cartón + 2 cintas de embalar](https://www.mercadolibre.com.ar/combo-mudanza-caja-carton-30-unidades-2-cintas-embalar-mudanza-market-paper/p/MLA36051540) — Incluye cajas de cartón corrugado en tres medidas (10 de 20x20x20 cm, 10 de 40x30x30 cm y 10 de 60x40x40 cm) y dos cintas de embalar. Consultá el precio actualizado en la publicación.
+> - [Combo mudanza Market Paper: 30 cajas de cartón + 2 cintas de embalar](https://meli.la/1F1FP44) — 30 cajas de cartón y dos cintas de embalar para la mudanza. Revisá en la publicación las medidas disponibles. Consultá el precio actualizado en la publicación.
 
 > **Para armar muebles o colocar cortinas, si el contrato y el propietario lo permiten:**
 > - [Taladro percutor Bosch GSB 13 RE 750 W](https://meli.la/2Dbzq64) — Taladro eléctrico de 750 W con mandril de 13 mm. Antes de perforar una pared alquilada, revisá las condiciones de tu contrato. Consultá el precio actualizado en la publicación.
