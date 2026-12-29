@@ -1362,5 +1362,23 @@
       "precio_28_12_2026": "$47.548,15 de contado",
       "nota": "Verificado en Chrome 28/12/2026: oferta por defecto Nuevo, +25 disponibles (FULL), Tienda oficial Trv Electronics. Link 301 matt_tool=59878850."
     }
+  ],
+  "seguro-de-caucion-vs-garantia-propietaria-alquiler-argentina-2027-cual-conviene": [
+    {
+      "producto": "Combo mudanza Market Paper: 30 cajas de cartón + 2 cintas de embalar",
+      "url": "ML_LINK_PENDING",
+      "pagina": "https://www.mercadolibre.com.ar/combo-mudanza-caja-carton-30-unidades-2-cintas-embalar-mudanza-market-paper/p/MLA36051540",
+      "estado": "ML_LINK_PENDING",
+      "nota": "29/12: pendiente generar meli.la y verificar precio/stock/vendedor y condición en navegador. Precialo informa venta por MARKET PAPER."
+    },
+    {
+      "producto": "Taladro percutor Bosch GSB 13 RE 750 W, mandril 13 mm (caja de cartón)",
+      "url": "https://meli.la/2Dbzq64",
+      "pagina": "https://www.mercadolibre.com.ar/taladro-percutor-13mm-bosch-gsb13re-750w-color-azul-frecuencia-220/p/MLA34286067",
+      "estado": "OK",
+      "seller": "Tienda oficial Central de herramientas",
+      "stock": "a reconfirmar (disponible el 07/12/2026)",
+      "nota": "29/12: meli.la reusado del registro del 07/12. Precio, stock, condición y vendedor a reconfirmar."
+    }
   ]
 }
