@@ -1388,18 +1388,23 @@
   "mini-pc-vs-notebook-home-office-cual-conviene": [
     {
       "producto": "Mini PC Beelink SER5 Ryzen 5 5500U, 16 GB RAM, 480 GB SSD",
-      "url": "ML_LINK_PENDING",
-      "pagina": "https://www.mercadolibre.com.ar/mini-pc-beelink-ser5-ryzen-5-5500u-16-gb-ram-480-gb-ssd/p/MLA2097845939",
-      "estado": "ML_LINK_PENDING",
-      "seller": "GLOVALY (MercadoLíder), según resultado de búsqueda",
-      "nota": "30/12/2026: Mercado Libre devolvió 403. Resultado indexado indica GLOVALY (MercadoLíder) y stock disponible. Falta generar meli.la y confirmar precio actual, stock, condición nuevo y vendedor."
+      "url": "https://meli.la/1ssWtrt",
+      "pagina": "https://www.mercadolibre.com.ar/mini-pc-beelink-ser5-ryzen-5-5500u-16gb-480gb-lan-25g-para-trabajo-estudio-oficina/p/MLA81572123",
+      "estado": "OK",
+      "seller": "Tienda oficial AMMAZY",
+      "nota": "30/12: la página original MLA2097845939 la vendía GLOVALY (envío internacional, sin Tienda oficial ni MercadoLíder visible); se cambió a otra página del mismo modelo. meli.la verificado (301).",
+      "stock": "4 disponibles",
+      "precio_30_12_2026": "$1.329.905 de contado (antes $1.399.900, 5% OFF)"
     },
     {
       "producto": "Notebook Lenovo V15 G4 AMN Ryzen 5 7520U, 16 GB, 512 GB",
-      "url": "https://meli.la/2sY3L7B",
-      "pagina": "https://www.mercadolibre.com.ar/notebook-lenovo-v15-g4-amn-con-ryzen-5-16gb-de-ram-y-512gb-ssd/p/MLA45121052",
+      "url": "https://meli.la/1Ke5nz4",
+      "pagina": "https://www.mercadolibre.com.ar/notebook-lenovo-v15-g4-amn-ryzen-5-7520-16gb-512gb-ssd-w11h/up/MLAU3797719223",
       "estado": "OK",
-      "nota": "30/12/2026: meli.la reutilizado del registro del 29/10/2026. Mercado Libre devolvió 403; falta confirmar precio actual, stock, condición nuevo y vendedor."
+      "nota": "30/12: el link anterior https://meli.la/2sY3L7B (MLA45121052) tenía la última unidad; se cambió a otra página del mismo modelo con Windows 11 Home. meli.la verificado (301).",
+      "seller": "Tienda oficial FEFOTEC",
+      "stock": "+10 disponibles",
+      "precio_30_12_2026": "$1.749.685,56 de contado (antes $2.011.132, 13% OFF)"
     }
   ]
 }

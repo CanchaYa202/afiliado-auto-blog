@@ -70,8 +70,8 @@ Prestá atención a las publicaciones **barebone**: suelen venderse sin memoria 
 
 Estos dos equipos tienen 16 GB de RAM y representan cada una de las alternativas. Los datos surgen de las publicaciones y fichas técnicas consultadas; no son el resultado de una prueba propia.
 
-- [Mini PC Beelink SER5 Ryzen 5 5500U, 16 GB RAM, 480 GB SSD](https://www.mercadolibre.com.ar/mini-pc-beelink-ser5-ryzen-5-5500u-16-gb-ram-480-gb-ssd/p/MLA2097845939) — Mini PC con procesador AMD Ryzen 5 5500U (6 núcleos y 12 hilos), 16 GB de RAM y SSD de 480 GB. Es una opción para un escritorio fijo si ya tenés monitor y periféricos. Antes de comprar, confirmá el sistema operativo y los puertos de esta variante.
-- [Notebook Lenovo V15 G4 AMN Ryzen 5 7520U, 16 GB RAM, 512 GB SSD](https://meli.la/2sY3L7B) — Notebook con procesador AMD Ryzen 5 7520U (4 núcleos y 8 hilos), 16 GB de RAM soldada y SSD de 512 GB. Conviene si necesitás llevar la computadora con vos. Tené en cuenta que la memoria no se puede ampliar.
+- [Mini PC Beelink SER5 Ryzen 5 5500U, 16 GB RAM, 480 GB SSD](https://meli.la/1ssWtrt) — Mini PC con procesador AMD Ryzen 5 5500U (6 núcleos y 12 hilos), 16 GB de RAM y SSD de 480 GB. Es una opción para un escritorio fijo si ya tenés monitor y periféricos. Antes de comprar, confirmá el sistema operativo y los puertos de esta variante.
+- [Notebook Lenovo V15 G4 AMN Ryzen 5 7520U, 16 GB RAM, 512 GB SSD](https://meli.la/1Ke5nz4) — Notebook con procesador AMD Ryzen 5 7520U (4 núcleos y 8 hilos), 16 GB de RAM soldada y SSD de 512 GB. Conviene si necesitás llevar la computadora con vos. Tené en cuenta que la memoria no se puede ampliar.
 
 Si te sirve alguno de los dos, entrá a la publicación para consultar el precio actualizado, el stock y las condiciones de venta.
 
