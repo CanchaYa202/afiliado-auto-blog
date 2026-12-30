@@ -1384,5 +1384,22 @@
       "nota": "29/12: verificado en navegador. La oferta por defecto pasó de Tienda oficial Central de herramientas a FERMAG LITORAL (MercadoLíder), quedan 2 unidades. Reconfirmar pronto.",
       "precio_29_12_2026": "$162.925 de contado (antes $171.500, 5% OFF)"
     }
+  ],
+  "mini-pc-vs-notebook-home-office-cual-conviene": [
+    {
+      "producto": "Mini PC Beelink SER5 Ryzen 5 5500U, 16 GB RAM, 480 GB SSD",
+      "url": "ML_LINK_PENDING",
+      "pagina": "https://www.mercadolibre.com.ar/mini-pc-beelink-ser5-ryzen-5-5500u-16-gb-ram-480-gb-ssd/p/MLA2097845939",
+      "estado": "ML_LINK_PENDING",
+      "seller": "GLOVALY (MercadoLíder), según resultado de búsqueda",
+      "nota": "30/12/2026: Mercado Libre devolvió 403. Resultado indexado indica GLOVALY (MercadoLíder) y stock disponible. Falta generar meli.la y confirmar precio actual, stock, condición nuevo y vendedor."
+    },
+    {
+      "producto": "Notebook Lenovo V15 G4 AMN Ryzen 5 7520U, 16 GB, 512 GB",
+      "url": "https://meli.la/2sY3L7B",
+      "pagina": "https://www.mercadolibre.com.ar/notebook-lenovo-v15-g4-amn-con-ryzen-5-16gb-de-ram-y-512gb-ssd/p/MLA45121052",
+      "estado": "OK",
+      "nota": "30/12/2026: meli.la reutilizado del registro del 29/10/2026. Mercado Libre devolvió 403; falta confirmar precio actual, stock, condición nuevo y vendedor."
+    }
   ]
 }
